@@ -1,1 +1,1 @@
-    <iframe src="http://www.w3schools.com"></iframe>    
+Wiki available at http://wiki.wiremod.com
