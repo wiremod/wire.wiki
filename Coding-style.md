@@ -35,3 +35,7 @@ Indentation in new files should use **two spaces**. When modifying existing file
 Your code shouldn't have trailing whitespace or no EOL at the end of file, but your editor shouldn't automatically clean up the entire file and make your diff messy. The diff should only touch the code that's actually relevant.
 
 There should be spaces after commas, between operators and inside `{ curly braces }`, but not inside `(parentheses)` or `[square brackets]`.
+
+# Other stuff
+
+* C-style operators (eg. '!', '&&') and C-style comments ('//') are banned in new code. They're a custom feature of Garry's Mod Lua, and they're ugly.
