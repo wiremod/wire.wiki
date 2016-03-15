@@ -1,3 +1,12 @@
+---
+
+### THIS PAGE IS OUTDATED, PLEASE REFER TO THE WORKING DOCUMENT ON GOOGLE DOCS:
+
+https://docs.google.com/document/d/1pnBMWcs7K5I0fzLIcbOkn0PUMfVy8S8k8uAZoYBAD3k/edit?pref=2&pli=1
+
+---
+
+
 For many years Wiremod has had no coding style standard, so it's a bit all over the place, and we've accrued plenty of ugly code. In general, [just follow the Lua style guide](http://lua-users.org/wiki/LuaStyleGuide).
 
 In brief:
