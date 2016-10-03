@@ -1011,40 +1011,6 @@ Functions specific to 2x2 matrices
 |-
 |matrix2(V2,V2) || [[Type-Matrix2.png]] || Creates a matrix with vectors by columns
 |-
-|rowMatrix2(V2,V2) || [[Type-Matrix2.png]] || Creates a matrix with vectors by rows
-|-
-|matrix2(M) || [[Type-Matrix2.png]] || Converts a 3x3 matrix into a 2x2 matrix - all (i,3) and (3,j) are omitted
-|-
-|matrix2(M4) || [[Type-Matrix2.png]] || Converts a 4x4 matrix into a 2x2 matrix - all (i,3), (i,4), (3,j) and (4,j) are omitted
-|-
-|M2:swapRows() || [[Type-Matrix2.png]] || Swaps rows
-|-
-|M2:swapColumns() || [[Type-Matrix2.png]] || Swaps columns
-|-
-|M2:setRow(N,N,N) || [[Type-Matrix2.png]] || Sets the values of a row. The first argument given specifies the row(j), the following arguments are the values 1j, 2j
-|-
-|M2:setRow(N,V2) || [[Type-Matrix2.png]] || Sets the values of a row. The first argument given specifies the row, the vector contains the values to set
-|-
-|M2:setColumn(N,N,N) || [[Type-Matrix2.png]] || Sets the values of a column. The first argument given specifies the column(i), the following arguments are the values i1, i2
-|-
-|M2:setColumn(N,V2) || [[Type-Matrix2.png]] || Sets the values of a column. The first argument given specifies the column, the vector contains the values to set
-|-
-
-====2x2 Matrix Commands====
-Functions specific to 2x2 matrices
-{|style="background:#E6E6FA"
-!align="left" width="150"| Function
-!align="left" width="60"| Returns
-!align="left" width="1000"| Description
-|-
-|identity2() || [[Type-Matrix2.png]] || Creates a 2x2 identity matrix
-|-
-|matrix2() || [[Type-Matrix2.png]] || Creates a 2x2 zero matrix
-|-
-|matrix2(N,N,N,N) || [[Type-Matrix2.png]] || Creates a matrix with values in order (i.j) of: (1,1), (1,2), (2,1), (2,2)
-|-
-|matrix2(V2,V2) || [[Type-Matrix2.png]] || Creates a matrix with vectors by columns
-|-
 |matrix2(M) || [[Type-Matrix2.png]] || Converts a 3x3 matrix into a 2x2 matrix - all (i,3) and (3,j) are omitted
 |-
 |matrix2(M4) || [[Type-Matrix2.png]] || Converts a 4x4 matrix into a 2x2 matrix - all (i,3), (i,4), (3,j) and (4,j) are omitted
