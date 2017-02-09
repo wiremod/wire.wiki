@@ -1,5 +1,5 @@
 {{TOC limit|3}}
-This wiki has been created so that everyone can contribute to the documentation, so please do.  If what you are looking for isn't listed here, use [http://www.wiremod.com/forum/expression-2-discussion-help/ this board] at the [http://www.wiremod.com Wiremod forums].
+This wiki has been created so that everyone with a github account can contribute to the documentation, so please do.  If what you are looking for isn't listed here, use [https://www.reddit.com/r/wiremod the subreddit] or the [https://discord.gg/cqJ45CT Discord server].
 ==Features==
 ===Syntax===
 The syntax in the Expression 2 will take some time to get used to, but will give you a lot of power over your expressions. Remember there is not just one way to code something, you can accomplish the same task in several ways.
@@ -171,17 +171,17 @@ If you make a guide related to E2, please feel free to add it to this list!
 *[http://www.youtube.com/UltimateWire UltimateWire's YouTube channel]
 *[http://www.youtube.com/NickMBR NickMBR's YouTube channel PT-BR]
 *[https://docs.google.com/document/d/1MNKFwi8qnF4aPPiSTw0wYixiySx7x_rQcmDNyKGKhYg/pub Revan's Expression Gate 2 Guide - The Basics]
-*[http://www.wiremod.com/forum/wiremod-tutorials/9766-e2-guide-wip.html In-depth guide by Matte]
-*[http://www.wiremod.com/forum/expression-2-discussion-help/32188-player-targeter-script.html Player Targeting E2 in detail]
-*[[Wire_Expression2:Guide|Expression 2 Guide]]
-*[[Wire_Expression2:Examples|Expression 2 Examples]]
-*[[E2 And Plugs with Buttons]]
+*[https://web.archive.org/web/20160301112345/http://www.wiremod.com/forum/expression-2-discussion-help/9766-intermediate-guide-expression-2-a.html In-depth guide by Matte]
+*[https://web.archive.org/web/20160324212824/http://www.wiremod.com/forum/expression-2-discussion-help/32188-player-targeter-script.html Player Targeting E2 in detail]
+*[[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html Expression 2 Guide]]
+*[[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index3edb.html Expression 2 Examples]]
+*[[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/indexe0aa-2.html E2 And Plugs with Buttons]]
 
 Don't see the tutorial you need here?
-Check out the [http://www.wiremod.com/forum/expression-2-discussion-help/22593-e2-all-about-tutorials-links-them-tips-making-them.html tutorial list] at the fourms.
+Check out the [https://web.archive.org/web/20160324213016/http://www.wiremod.com/forum/expression-2-discussion-help/22593-e2-all-about-tutorials-links-them-tips-making-them.html tutorial list] at the fourm archives.
 
 Still can't find the tutorial you need?
-[http://www.wiremod.com/forum/expression-2-discussion-help/ Ask for help.]
+Ask a question in [https://www.reddit.com/r/wiremod the subreddit] or the [https://discord.gg/cqJ45CT Discord server].
 
 ==Console Commands==
 {|style="background:#E6E6FA"
@@ -449,7 +449,7 @@ Create a string by wrapping the text in quotation marks, for example; "text goes
 |-
 |S:findRE(S, N) || [[Type-Number.png]] || Returns the 1st occurrence of the string S starting at N and going to the end of the string using REGEX functions, returns 0 if not found
 |-
-|S:explode(S) || [[Type-Array.png]] || Splits the string into an array, along the boundaries formed by the string S. See also [[String.Explode]]
+|S:explode(S) || [[Type-Array.png]] || Splits the string into an array, along the boundaries formed by the string S. See also [[https://wiki.garrysmod.com/page/string/Explode string.Explode]]
 |-
 |S:repeat(N) || [[Type-String.png]] || Repeats the input string N times
 |-
@@ -762,8 +762,7 @@ E:toLocal(E:pos()+E:right())   == vec(0,-1, 0)
 E:toLocal(E:pos()+E:up())      == vec(0, 0, 1)</lua></div>
 :Some entities (vehicles for instance) have differing axes.
 
-Attachment documentation at http://www.wiremod.com/forum/wiremod-tutorials/14813-e2-entity-attachment-documentation.html
-
+Attachment documentation at the [[https://web.archive.org/web/20160523170835/http://www.wiremod.com/forum/expression-2-discussion-help/14813-e2-entity-attachment-documentation.html forum archives]]
 
 ===Vector===
 Vectors are now properly implemented in the Expression 2, which means that they are as easy to work with as numbers. For those that know what vectors are, and how to use them, this is a great tool for creating many things.
@@ -838,13 +837,13 @@ Functions specific to 3D vectors
 |-
 |V4:dehomogenized() || [[Type-Vector.png]] || Converts a 3D homogeneous vector (x,y,z,w) into a 3D cartesian vector
 |-
-|pointHasContent( V, S ) || [[Type-Number.png]] || 'S' can be a string containing the last half of the CONTENTS_ enums (ie without the "CONTENTS_"). Multiple CONTENTS types can be seperated by a comma. Check: [[Enumeration_List:Contents]] for a full list. Examples: "water,solid" or "empty,transparent". The function returns 1 if any one of the types are found in the vector point.
+|pointHasContent( V, S ) || [[Type-Number.png]] || 'S' can be a string containing the last half of the CONTENTS_ enums (ie without the "CONTENTS_"). Multiple CONTENTS types can be seperated by a comma. Check: [[http://wiki.garrysmod.com/page/Enums/CONTENTS]] for a full list. Examples: "water,solid" or "empty,transparent". The function returns 1 if any one of the types are found in the vector point.
 |-
 |pointContents( V ) || [[Type-String.png]] || Returns a string with all the "content" types in the vector point, seperated by commas.
 |-
 |V:isInWorld() || [[Type-Number.png]] || Returns 1 if the position vector is within the world, 0 if not
 |-
-| || &nbsp; || These six toWorld and toLocal functions work like GLua's {{GMWikiG|LocalToWorld}} and {{GMWikiG|WorldToLocal}}, but return different things.
+|  &nbsp; || &nbsp; || These six toWorld and toLocal functions work like GLua's [[http://wiki.garrysmod.com/page/Entity/LocalToWorld Entity.LocalToWorld]] and [[http://wiki.garrysmod.com/page/Entity/WorldToLocal Entity.WorldToLocal]], but return different things.
 |-
 |toWorld(V,A,V,A) || [[Type-Vector.png]] || Returns the new position.
 |-
@@ -859,7 +858,7 @@ Functions specific to 3D vectors
 |-
 |toLocalPosAng(V,A,V,A) || [[Type-Array.png]] || Returns an array where the first index is the new position and the second index is the new angle.
 |-
-| || &nbsp; || These functions work like e:bearing(v), e:elevation(v), but don't require an entity.
+| &nbsp; || &nbsp;|| These functions work like e:bearing(v), e:elevation(v), but don't require an entity.
 |-
 |bearing(V,A,V) || [[Type-Number.png]] || Gets the bearing from the first position, at the specified angle, to the second position.
 |-
@@ -1171,7 +1170,7 @@ Operations will only return vectors/matrices of similar sizes. For example, the 
 |adj(M) || [[Type-Matrix.png]] || Returns the adjugate of a matrix (Does not work for 4x4 matrices)
 |
 |}
-''NOTE:'' To get the inverse of a matrix, simply raise the matrix to the power of -1. Use this sparingly as it can be computationally [[expensive]]! Remember that if your matrix is orthogonal (e.g. rotation matrices), the inverse is equal to the transpose, so use the transpose instead if you can.
+''NOTE:'' To get the inverse of a matrix, simply raise the matrix to the power of -1. Use this sparingly as it can be computationally expensive! Remember that if your matrix is orthogonal (e.g. rotation matrices), the inverse is equal to the transpose, so use the transpose instead if you can.
 Inverse is not available for 4x4 matrices. Instead, see usage of the inverseA(M4) function.
 
 ===Angle===
@@ -1256,7 +1255,7 @@ Tables can contain any datatype, including other tables. There is, however, a ma
 <br><br>
 Assigning one table variable to equal another will make them both refer to the same table. If you want to make a new copy of a table which will thereafter be set and retrieved from independently of the original table, you must use clone().<br>
 
-*[[Wire_Expression2:Examples#Table-RAM_by_Magos_Mechanicus|Table-RAM by Magos Mechanicus]]
+*[[https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index3edb.html#Table-RAM_.28by_Magos_Mechanicus.29 Table-RAM by Magos Mechanicus]]
 
 In the interest of brevity, some commands which have many variants are shown as a pattern. &lt;type&gt; may be substituted with the capitalized name of any supported datatype, and * is the corresponding datatype symbol. For instance, T:push&lt;type&gt;(*) can mean T:pushNumber(N), or T:pushString(S).
 {|style="background:#E6E6FA"
@@ -1565,7 +1564,7 @@ XWL here means the Wirelink input.
 |-
 | XWL[N]=X || &nbsp; || Writes the value to the memory cell specified by the index.
 |-
-|XWL:writeString(S,N,N) || &nbsp; || A helper function for using the [[Wired Console Screen]]. The string will be written to the screen in white text on black background. The number arguments specify the starting position - X/Horizontal (0-29 recommended) and Y/vertical (0-17).
+|XWL:writeString(S,N,N) || &nbsp; || A helper function for using the [[https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index348c.html Wired Console Screen]]. The string will be written to the screen in white text on black background. The number arguments specify the starting position - X/Horizontal (0-29 recommended) and Y/vertical (0-17).
 |-
 |XWL:writeString(S,N,N,N) || &nbsp; || As above, with an extra argument for the text colour. This is in the form of a 3-digit RGB code. 0 is black, while 999 is white, 900 is pure red and so on.
 |-
@@ -1683,7 +1682,7 @@ Like on real and complex numbers, on quaternions you can perform addition, subtr
 The extension also supports multiplying quaternions by vectors for the purpose of rotations. If you want to rotate vector V using quaternion Q, use this code:<br />
 V2 = vec(Q*V*inv(Q))
 
-A short guide on quaternions can be found here: [http://www.wiremod.com/forum/expression-1-2/14103-short-quaternions-guide.html]
+A short guide on quaternions can be found here: [https://web.archive.org/web/20160520180807/http://www.wiremod.com/forum/expression-2-discussion-help/14103-short-quaternions-guide.html Short quaternions guide by Fizyk]
 
 {|style="background:#E6E6FA"
 !align="left" width="150"| Function
@@ -1826,7 +1825,7 @@ Also, the chip has the ability to force itself. Forces aren't dispersed over a c
 |-
 |entity() || [[Type-Entity.png]] || Gets the entity of the expression
 |-
-|concmd(S) || [[Type-Number.png]] || Takes a string and executes it in console. Returns 1 if it succeeded and 0 if it failed.<br />The client must enable this in the console with "wire_expression2_concmd 1". "wire_expression2_concmd_whitelist" allows you to choose which commands can be used.[http://www.wiremod.com/forum/151800-post12.html]
+|concmd(S) || [[Type-Number.png]] || Takes a string and executes it in console. Returns 1 if it succeeded and 0 if it failed.<br />The client must enable this in the console with "wire_expression2_concmd 1". "wire_expression2_concmd_whitelist" allows you to choose which commands can be used.[https://web.archive.org/web/20151103183509/http://www.wiremod.com/forum/expression-2-discussion-help/15801-wire_expression2_concmd_whitelist-filters-concmd-2.html More information]
 |-
 |applyForce(V) || &nbsp; || Applies force according to the vector given (Forces independently on each axis unlike a vector thruster)
 |-
@@ -1911,7 +1910,7 @@ Timer functions are a way to trigger the expression to be run at a given time. T
 !align="left" width="60"| Returns
 !align="left" width="1000"| Description
 |-
-|runOnTick(N) || &nbsp; || If set to 1, the expression will execute once every game tick. See [[Admin#Tick]] and [[http://whisper.ausgamers.com/wiki/index.php/Tickrate]] For more information on how often this is run.
+|runOnTick(N) || &nbsp; || If set to 1, the expression will execute once every game tick. A tick is 15ms or 66.66/s by default.
 |-
 |tickClk() || [[Type-Number.png]] || Returns 1 if the current execution was caused by "runOnTick"
 |-
@@ -2944,17 +2943,17 @@ glon was removed in gmod 13. While this extension will remain available in E2, i
 !align="left" width="60"| Returns
 !align="left" width="1000"| Description
 |-
-|glonEncode(R) || [[Type-String.png]] || Encodes ''R'' into a string, using [[GLON]].
+|glonEncode(R) || [[Type-String.png]] || Encodes ''R'' into a string, using [[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/indexa16f.html GLON]].
 |-
-|glonEncode(T) || [[Type-String.png]] || Encodes ''T'' into a string, using [[GLON]].
+|glonEncode(T) || [[Type-String.png]] || Encodes ''T'' into a string, using GLON.
 |-
-|glonDecode(S) || [[Type-Array.png]] || Decodes ''S'' into an array, using [[GLON]].
+|glonDecode(S) || [[Type-Array.png]] || Decodes ''S'' into an array, using[GLON.
 |-
-|glonDecodeTable(S) || [[Type-Table.png]] || Decodes ''S'' into a table, using [[GLON]].
+|glonDecodeTable(S) || [[Type-Table.png]] || Decodes ''S'' into a table, using GLON.
 |}
 
 vON
-'''Developed by:''' E2 extension by Divran, vON by Vercas, anti-hack by !cakeThis extension is a replacement for glon in gmod 13. It does the exact same thing.
+'''Developed by:''' E2 extension by Divran, vON by Vercas, anti-hack by !cake This extension is a replacement for glon in gmod 13. It does the exact same thing.
 
 ====Commands====
 {|style="background:#E6E6FA"
@@ -3223,14 +3222,14 @@ Variables in E2 can now be assigned to scopes, unlike previous versions of E2 wh
 A global variable is one that can be accessed from every point inside the E2 code, unlike local variables which can only be accessed from inside the block they are declared.
 
 When your E2 code starts to get complex, local variables are a useful way to insure that only one block of code has access to its own set of variables. This prevents scripting errors when one block of code inadvertently modifies variables used by another block of code.
- 
+
 All variables defined as either an Input, an Output or a Peristant variable will always be in the global scope. Custom functions will run inside their own environment meaning they only have access to global variables and variables defined inside their own scopes.
 
 ====Example====
  Variable = vec(20,30,40) &#35;This is a Global variable
   
  if ( Variable ) {
-        local Variable = "Test" &#35;This is a local variable
+        local Variable = "Test" #This is a local variable
  }
 
 ===Include directive===
@@ -3244,7 +3243,7 @@ This extension allows you to split up an E2 into several files and then include 
 !align="left" width="300"| Example
 !align="left" width="1250"| Description
 |-
-| &#35;include "" || &#35;include "myincludes/file" || The include line will be the location where the referenced E2 will be executed. <br/> Note that .txt is omitted.
+| #include "" || #include "myincludes/file" || The include line will be the location where the referenced E2 will be executed. <br/> Note that .txt is omitted.
 |}
 
 Apart from global variables, everything in the included E2 is run in their own environment. Also, all of the directives, except for name and model, is merged with the main E2.
@@ -3259,7 +3258,7 @@ Due to the nature of the include directive, it can only take a constant string, 
 main.txt:
  @name Include e2 main
  
- &#35;include "lib/functions"
+ #include "lib/functions"
  
  includedFunction();
 
@@ -3271,9 +3270,9 @@ lib/functions.txt:
  }
 
 ==See Also==
-*[[Wire_Expression2:Guide|Expression 2 Guide]]
-*[http://www.wiremod.com/forum/e2-development/11698-e2-highlighting-npp.html Expression 2 syntax higlighting for Notepad++]
-*[http://www.wiremod.com/forum/expression-2-discussion-help/19467-e2edit-write-e2-anywhere.html E2Edit, a stand alone expression 2 editor. By itsbth]
+*[[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html Expression 2 Guide]]
+*[[https://web.archive.org/web/20160521002143/http://www.wiremod.com/forum/expression-2-discussion-help/11698-e2-highlighting-notepad.html Expression 2 syntax higlighting for Notepad++]]
+*[[https://web.archive.org/web/20130313203732/http://www.wiremod.com/forum/expression-1-2/19467-e2edit-write-e2-anywhere.html E2Edit, a stand alone expression 2 editor. By itsbth]]
 
 ==Credits==
 I would like to extend thanks to all of the following people who have made contributions to Expression 2 in one way or another, making it into what it is today.
