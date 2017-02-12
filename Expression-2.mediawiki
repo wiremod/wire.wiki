@@ -173,9 +173,9 @@ If you make a guide related to E2, please feel free to add it to this list!
 *[https://docs.google.com/document/d/1MNKFwi8qnF4aPPiSTw0wYixiySx7x_rQcmDNyKGKhYg/pub Revan's Expression Gate 2 Guide - The Basics]
 *[https://web.archive.org/web/20160301112345/http://www.wiremod.com/forum/expression-2-discussion-help/9766-intermediate-guide-expression-2-a.html In-depth guide by Matte]
 *[https://web.archive.org/web/20160324212824/http://www.wiremod.com/forum/expression-2-discussion-help/32188-player-targeter-script.html Player Targeting E2 in detail]
-*[[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html Expression 2 Guide]]
-*[[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index3edb.html Expression 2 Examples]]
-*[[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/indexe0aa-2.html E2 And Plugs with Buttons]]
+*[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html Expression 2 Guide]
+*[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index3edb.html Expression 2 Examples]
+*[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/indexe0aa-2.html E2 And Plugs with Buttons]
 
 Don't see the tutorial you need here?
 Check out the [https://web.archive.org/web/20160324213016/http://www.wiremod.com/forum/expression-2-discussion-help/22593-e2-all-about-tutorials-links-them-tips-making-them.html tutorial list] at the fourm archives.
@@ -449,7 +449,7 @@ Create a string by wrapping the text in quotation marks, for example; "text goes
 |-
 |S:findRE(S, N) || [[Type-Number.png]] || Returns the 1st occurrence of the string S starting at N and going to the end of the string using REGEX functions, returns 0 if not found
 |-
-|S:explode(S) || [[Type-Array.png]] || Splits the string into an array, along the boundaries formed by the string S. See also [[https://wiki.garrysmod.com/page/string/Explode string.Explode]]
+|S:explode(S) || [[Type-Array.png]] || Splits the string into an array, along the boundaries formed by the string S. See also [https://wiki.garrysmod.com/page/string/Explode string.Explode]
 |-
 |S:repeat(N) || [[Type-String.png]] || Repeats the input string N times
 |-
@@ -762,7 +762,7 @@ E:toLocal(E:pos()+E:right())   == vec(0,-1, 0)
 E:toLocal(E:pos()+E:up())      == vec(0, 0, 1)</lua></div>
 :Some entities (vehicles for instance) have differing axes.
 
-Attachment documentation at the [[https://web.archive.org/web/20160523170835/http://www.wiremod.com/forum/expression-2-discussion-help/14813-e2-entity-attachment-documentation.html forum archives]]
+Attachment documentation at the [https://web.archive.org/web/20160523170835/http://www.wiremod.com/forum/expression-2-discussion-help/14813-e2-entity-attachment-documentation.html forum archives]
 
 ===Vector===
 Vectors are now properly implemented in the Expression 2, which means that they are as easy to work with as numbers. For those that know what vectors are, and how to use them, this is a great tool for creating many things.
@@ -837,13 +837,13 @@ Functions specific to 3D vectors
 |-
 |V4:dehomogenized() || [[Type-Vector.png]] || Converts a 3D homogeneous vector (x,y,z,w) into a 3D cartesian vector
 |-
-|pointHasContent( V, S ) || [[Type-Number.png]] || 'S' can be a string containing the last half of the CONTENTS_ enums (ie without the "CONTENTS_"). Multiple CONTENTS types can be seperated by a comma. Check: [[http://wiki.garrysmod.com/page/Enums/CONTENTS]] for a full list. Examples: "water,solid" or "empty,transparent". The function returns 1 if any one of the types are found in the vector point.
+|pointHasContent( V, S ) || [[Type-Number.png]] || 'S' can be a string containing the last half of the CONTENTS_ enums (ie without the "CONTENTS_"). Multiple CONTENTS types can be seperated by a comma. Check: [http://wiki.garrysmod.com/page/Enums/CONTENTS] for a full list. Examples: "water,solid" or "empty,transparent". The function returns 1 if any one of the types are found in the vector point.
 |-
 |pointContents( V ) || [[Type-String.png]] || Returns a string with all the "content" types in the vector point, seperated by commas.
 |-
 |V:isInWorld() || [[Type-Number.png]] || Returns 1 if the position vector is within the world, 0 if not
 |-
-|  &nbsp; || &nbsp; || These six toWorld and toLocal functions work like GLua's [[http://wiki.garrysmod.com/page/Entity/LocalToWorld Entity.LocalToWorld]] and [[http://wiki.garrysmod.com/page/Entity/WorldToLocal Entity.WorldToLocal]], but return different things.
+|  &nbsp; || &nbsp; || These six toWorld and toLocal functions work like GLua's [http://wiki.garrysmod.com/page/Entity/LocalToWorld Entity.LocalToWorld] and [http://wiki.garrysmod.com/page/Entity/WorldToLocal Entity.WorldToLocal], but return different things.
 |-
 |toWorld(V,A,V,A) || [[Type-Vector.png]] || Returns the new position.
 |-
@@ -1255,7 +1255,7 @@ Tables can contain any datatype, including other tables. There is, however, a ma
 <br><br>
 Assigning one table variable to equal another will make them both refer to the same table. If you want to make a new copy of a table which will thereafter be set and retrieved from independently of the original table, you must use clone().<br>
 
-*[[https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index3edb.html#Table-RAM_.28by_Magos_Mechanicus.29 Table-RAM by Magos Mechanicus]]
+*[https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index3edb.html#Table-RAM_.28by_Magos_Mechanicus.29 Table-RAM by Magos Mechanicus]
 
 In the interest of brevity, some commands which have many variants are shown as a pattern. &lt;type&gt; may be substituted with the capitalized name of any supported datatype, and * is the corresponding datatype symbol. For instance, T:push&lt;type&gt;(*) can mean T:pushNumber(N), or T:pushString(S).
 {|style="background:#E6E6FA"
@@ -1564,7 +1564,7 @@ XWL here means the Wirelink input.
 |-
 | XWL[N]=X || &nbsp; || Writes the value to the memory cell specified by the index.
 |-
-|XWL:writeString(S,N,N) || &nbsp; || A helper function for using the [[https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index348c.html Wired Console Screen]]. The string will be written to the screen in white text on black background. The number arguments specify the starting position - X/Horizontal (0-29 recommended) and Y/vertical (0-17).
+|XWL:writeString(S,N,N) || &nbsp; || A helper function for using the [https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index348c.html Wired Console Screen]. The string will be written to the screen in white text on black background. The number arguments specify the starting position - X/Horizontal (0-29 recommended) and Y/vertical (0-17).
 |-
 |XWL:writeString(S,N,N,N) || &nbsp; || As above, with an extra argument for the text colour. This is in the form of a 3-digit RGB code. 0 is black, while 999 is white, 900 is pure red and so on.
 |-
@@ -2401,7 +2401,7 @@ To prevent overuse of these features, two console variables have been included, 
 |-
 |findInSphere(V,N) || [[Type-Number.png]] || Finds entities in a sphere around V with a radius of N, returns the number found after filtering
 |-
-|findInCone(V,V,N,N) || [[Type-Number.png]] || Like findInSphere but with a [[http://mathworld.wolfram.com/SphericalCone.html Spherical cone]], arguments are for position, direction, length, and degrees.
+|findInCone(V,V,N,N) || [[Type-Number.png]] || Like findInSphere but with a [http://mathworld.wolfram.com/SphericalCone.html Spherical cone], arguments are for position, direction, length, and degrees.
 |-
 |findInBox(V,V) || [[Type-Number.png]] || Like findInSphere but with a globally aligned box, the arguments are the diagonal corners of the box
 |-
@@ -2943,7 +2943,7 @@ glon was removed in gmod 13. While this extension will remain available in E2, i
 !align="left" width="60"| Returns
 !align="left" width="1000"| Description
 |-
-|glonEncode(R) || [[Type-String.png]] || Encodes ''R'' into a string, using [[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/indexa16f.html GLON]].
+|glonEncode(R) || [[Type-String.png]] || Encodes ''R'' into a string, using [https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/indexa16f.html GLON].
 |-
 |glonEncode(T) || [[Type-String.png]] || Encodes ''T'' into a string, using GLON.
 |-
@@ -3270,9 +3270,9 @@ lib/functions.txt:
  }
 
 ==See Also==
-*[[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html Expression 2 Guide]]
-*[[https://web.archive.org/web/20160521002143/http://www.wiremod.com/forum/expression-2-discussion-help/11698-e2-highlighting-notepad.html Expression 2 syntax higlighting for Notepad++]]
-*[[https://web.archive.org/web/20130313203732/http://www.wiremod.com/forum/expression-1-2/19467-e2edit-write-e2-anywhere.html E2Edit, a stand alone expression 2 editor. By itsbth]]
+*[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html Expression 2 Guide]
+*[https://web.archive.org/web/20160521002143/http://www.wiremod.com/forum/expression-2-discussion-help/11698-e2-highlighting-notepad.html Expression 2 syntax higlighting for Notepad++]
+*[https://web.archive.org/web/20130313203732/http://www.wiremod.com/forum/expression-1-2/19467-e2edit-write-e2-anywhere.html E2Edit, a stand alone expression 2 editor. By itsbth]
 
 ==Credits==
 I would like to extend thanks to all of the following people who have made contributions to Expression 2 in one way or another, making it into what it is today.
