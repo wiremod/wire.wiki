@@ -2311,7 +2311,7 @@ If a function doesn't return anything, the return type should be "void" or can b
     print("hi")
  }
 
-If a parameter is not a number, then you need to specify it's type using "ID:type", as in @persist/@inputs/@outputs directives.
+If a parameter is not a number, then you need to specify its type using "ID:type", as in @persist/@inputs/@outputs directives.
 
  function vector doSomethingElse(Number, Vector:vector) {
     return Vector * Number
