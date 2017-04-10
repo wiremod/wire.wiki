@@ -19,11 +19,11 @@ I can not explain the basics, as the text would just get beyond the scope. If yo
 Please don't mind my German GUI (Abbrechen/Übernehmen = Cancel/Apply) in the screen shots.
 
 # For server admins
+## Prop protection and controlling
+You can control the use of the WMI by disabling or enabling it using the ConVar below. If you want a per player controlling, you will have to use a prop protection addon.
+
 ## ConVars
 * `sv_wire_mapinterface 1/0` - Activate or deactivate the wire map interface. Default: 1
-
-## Prop protection and Controlling
-You can control the use of the WMI by disabling or enabling it using the above ConVar. If you want a per player controlling, you will have to use a prop protection addon.
 
 # For mappers
 ## The *.fgd-file
