@@ -1,4 +1,5 @@
 # The Documentation of the Wire Map Interface (WMI)
+(page not done jet)
 ## About
 First of all let me explain what the Wire Map Interface or in short WMI is.
 
@@ -36,11 +37,13 @@ This fallowing table explains the key names. The Ns are a numbers.
 
 |Property Name|Key Name|Description|Type|Default Value|
 |---|---|---|---|---|
-|Name|targetname|The name of the interface entity.|String (entity name)|<none>|
-|Wire Entity|M|M|M|M|
-|Minimum Trigger Time|M|M|M|M|
-|Wire Input N Name|M|M|M|M|
-|Wire Input N Type|M|M|M|M|
-|Wire Input N Type|M|M|M|M|
-|Wire Input N Type|M|M|M|M|
-|Wire Input N Type|M|M|M|M|
+|Name|targetname|The name of the interface entity.|String (entity name)|\<none\>|
+|Wire Entity|wire_entity_name|The interface gives up to 32 entities with this targetname wire ports.|String (entity name)|\<none\>|
+|Minimum Trigger Time|min_trigger_time|The minimum time in seconds between two in-/output triggers. It's usefull to prevent lags.||Floating Number|0.01|
+|Wire Input N Name|inputN_name|The name of the Nth input.|String|\<none\>|
+|Wire Input N Type|inputN_type|The type of the Nth input. See data type section!|int number (choices)|0 (Normal)|
+|Wire Input N Description|inputN_desc|The description of the Nth input. It's shown behind the input name in-game.|String|\<none\>|
+|Wire Input N Code|inputN_lua|The the code when Nth inputs got triggered. See Lua section!|String|\<none\>|
+|Wire Output N Name|outputN_name|The name of the Nth output.|String|\<none\>|
+|Wire Output N Type|outputN_type|The type of the Nth output. See data type section!|int number (choices)|0 (Normal)|
+|Wire Output N Description|outputN_desc|The description of the Nth output. It's shown behind the output name in-game.|String|\<none\>|
