@@ -2,11 +2,11 @@
 ## About
 First of all let me explain what the Wire Map Interface or in short WMI is.
 
-The WMI is like bridge between the map and Wiremod, it is an entity (`info_wiremapinterface`) that is able to give other entities wire ports. Wirelinks and Highspeed/Memory wire ports are NOT supported.
+The WMI is like bridge between the map and Wiremod, it is an entity (`info_wiremapinterface`) that is able to give other entities wire ports. E2 Wirelinks and Highspeed/Memory wire ports are NOT supported.
 
 This point entity is made for the use in the Valve Hammer Editor and is invisible in-game. It supports all popular data types (see at the bottom), it is easy to use and it is shipped with Wiremod.
 
-If Wiremod is not installed/loaded, the entity will be not loaded, there will be a message in the console that `info_wiremapinterface` was not found and that it will be ignored. Nothing else will happen the map will run just fine, beside that you can't use the wire ports of course.
+If Wiremod is not installed/loaded, the entity will be not loaded, there will be a message in the console that `info_wiremapinterface` was not found and that it will be ignored. The map will run just fine, beside that you can't use the wire ports of course.
 
 ## What you have to know
 If you want to use this entity you should know this:
