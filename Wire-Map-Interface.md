@@ -1,5 +1,5 @@
 # About
-First of all let me explain what the Wire Map Interface or in short WMI is.
+First of all let me explain what the Wire Map Interface (WMI) is.
 
 The WMI is like bridge between the map and Wiremod, it is an entity (`info_wiremapinterface`) that is able to give other entities wire ports. E2 Wirelinks and Highspeed/Memory wire ports are NOT supported.
 
