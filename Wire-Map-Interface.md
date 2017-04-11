@@ -87,11 +87,11 @@ Keep in mind that the **adding and removing of port entities is asynchronous**, 
 You have to wait till the entity Hammer output `OnWireEntsReady` got fired, before you can use it again.
 
 ## The spawnflags 
-I think this screenshot should explain enough. These are for built-in entity protecting, removal behavior, wire rendering, status and for the **activating of the LUA feature**
+I think this screenshot should explain enough. These are for built-in entity protecting, removal behavior, wire rendering, status and for the **activating of the Lua feature**
 
 ![Entity outputs](http://i.imgur.com/TKVKg8e.png)
 
-### The LUA feature (Advanced)
+### The Lua feature (Advanced)
 If you enter a into the `Wire Input <N> Code` or `input<N>_lua` field _AND_ you activate the `Run given Lua codes (For advanced users!)` flag then it gets ran when the Nth input got triggered. The following table shows you the globals that are available inside the code's scope:
 
 |Variable|Description|Type|
@@ -102,7 +102,7 @@ If you enter a into the `Wire Input <N> Code` or `input<N>_lua` field _AND_ you 
 |WIRE_CALLER|The interface entity.|Entity|
 |WIRE_ACTIVATOR|The entity that has the input.|Entity|
 
-This table shows some LUA methods of the interface:
+This table shows some Lua methods of the interface:
 
 |Name|Takes|Returns|Description|
 |---|---|---|---|
@@ -120,12 +120,12 @@ Keep in mind that the **adding and removing of port entities is asynchronous**, 
 If you want to check if the entity is working then you have to check if the variable `entity.WirePortsChanged` is true
 
 ### Important Note
-**Warning:** Similar to the `lua_run` entity you have to be **very careful** when you put LUA code in a WMI entity. There is a **limit of 512 chars** in each field and you have to **avoid double quotation marks (")** and replace them with single quotation marks ('). There is no way around, it's a problem of the Hammer editor! **Carelessness may corrupt the map!**
+**Warning:** Similar to the `lua_run` entity you have to be **very careful** when you put Lua code in a WMI entity. There is a **limit of 512 chars** in each field and you have to **avoid double quotation marks (")** and replace them with single quotation marks ('). There is no way around, it's a problem of the Hammer editor! **Carelessness may corrupt the map!**
 
 ## Supported data types
 As said in the beginning the WMI supports all common data types. This is a table of all supported data types and how they are converted:
 
-|ID|Wire Data Type|LUA Data Type|How it is converted to wire output?|How it is converted to wire input?|
+|ID|Wire Data Type|Lua Data Type|How it is converted to wire output?|How it is converted to wire input?|
 |---|---|---|---|---|
 |0|NORMAL|Number|Number from String.|Number to String.|
 |1|NORMAL (Toggle)|Number (0 or 1)|Toggling between 0 and 1 each time it is triggered.|It triggers the input only when value is above 0. (Useful inputs for wired buttons.)|
