@@ -3243,7 +3243,7 @@ This extension allows you to split up an E2 into several files and then include 
 !align="left" width="300"| Example
 !align="left" width="1250"| Description
 |-
-| #include "" || #include "myincludes/file" || The include line will be the location where the referenced E2 will be executed. <br/> Note that .txt is omitted.
+| &#35;include "" || &#35;include "myincludes/file" || The include line will be the location where the referenced E2 will be executed. <br/> Note that .txt is omitted.
 |}
 
 Apart from global variables, everything in the included E2 is run in their own environment. Also, all of the directives, except for name and model, is merged with the main E2.
@@ -3256,18 +3256,22 @@ Due to the nature of the include directive, it can only take a constant string, 
 
 ====Example====
 main.txt:
+<code>
  @name Include e2 main
  
  #include "lib/functions"
  
  includedFunction();
+</code>
 
 lib/functions.txt:
+<code>
  @name Include e2 example
 
  function includedFunction(){
     print("Hello includes!")
  }
+</code>
 
 ==See Also==
 *[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html Expression 2 Guide]
