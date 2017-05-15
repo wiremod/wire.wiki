@@ -161,6 +161,8 @@ Although E2 can do a lot, it has quotas to prevent servers from lagging. If the 
 | Ctrl-Home || Go to first line
 |-
 | Ctrl-End || Go to last line
+|-
+| Ctrl-D || Duplicate line
 |}
 
 ==Tutorials==
