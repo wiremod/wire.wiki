@@ -937,7 +937,7 @@ Functions that apply to 2D and 3D vectors. They are written here in terms of 3D 
 |-
 |positive(V) || [[Type-Vector.png]] || Returns a vector containing the positive value of each vector component, equivalent to abs(N)
 |-
-|inrange(V,V<sub>min</sub>,V<sub>max</sub>) || [[Type-Vector.png]] || Returns 1 if each component of V is between (or is equal to) the components of V<sub>min</sub> and V<sub>max</sub>
+|inrange(V,V<sub>min</sub>,V<sub>max</sub>) || [[Type-Number.png]] || Returns 1 if each component of V is between (or is equal to) the components of V<sub>min</sub> and V<sub>max</sub>
 |-
 |toRad(V) || [[Type-Vector.png]] || Converts the vector's magnitude from degrees to radians 
 |-
