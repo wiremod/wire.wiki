@@ -13,8 +13,8 @@
 #Spawn a Display and then wire it to an E2's Wirelink input. Use the EGP functions below to draw on the screen.
 
 |input=
-;[[File:Type-Entity.png]] User : The entity of the player who is using the screen (aiming at the screen and pressing the Use key.)
-;[[File:Type-Wirelink.png]] link : The wirelink to the screen, needed when you want to do something with it
+;[[Type-Entity.png]] User : The entity of the player who is using the screen (aiming at the screen and pressing the Use key.)
+;[[Type-Wirelink.png]] link : The wirelink to the screen, needed when you want to do something with it
 
 }}
 
@@ -164,35 +164,35 @@ Note that this "parenting" only makes the object move to YOUR OWN cursor, and ot
 |-
 !colspan="3" align="left"|''Shared''
 |-
-|XWL:egpOrder(N) || [[File:Type-Number.png]] || Returns the order the object is drawn in.
+|XWL:egpOrder(N) || [[Type-Number.png]] || Returns the order the object is drawn in.
 |-
-|XWL:egpColor4(N) || [[File:Type-Vector4.png]] || Returns a 4d vector containing the color of the object.
+|XWL:egpColor4(N) || [[Type-Vector4.png]] || Returns a 4d vector containing the color of the object.
 |-
-|XWL:egpColor(N) || [[File:Type-Vector.png]] || Returns a 3d vector containing the color of the object.
+|XWL:egpColor(N) || [[Type-Vector.png]] || Returns a 3d vector containing the color of the object.
 |-
-|XWL:egpAlpha(N) || [[File:Type-Number.png]] || Returns the alpha of the object.
+|XWL:egpAlpha(N) || [[Type-Number.png]] || Returns the alpha of the object.
 |-
 !colspan="3" align="left"|''Object-specific''
 |-
-|XWL:egpPos(N) || [[File:Type-Vector2.png]] || Returns the position. Works on: See this function's editing function
+|XWL:egpPos(N) || [[Type-Vector2.png]] || Returns the position. Works on: See this function's editing function
 |-
-|XWL:egpSize(N) || [[File:Type-Vector2.png]] || Returns the size. Works on: Any object with width and height size (ie box, circle, text layout, etc)
+|XWL:egpSize(N) || [[Type-Vector2.png]] || Returns the size. Works on: Any object with width and height size (ie box, circle, text layout, etc)
 |-
-|XWL:egpSizeNum(N) || [[File:Type-Number.png]] || Returns the number size. Works on: Any object with a number size (ie text, text layout, line, wedge, etc)
+|XWL:egpSizeNum(N) || [[Type-Number.png]] || Returns the number size. Works on: Any object with a number size (ie text, text layout, line, wedge, etc)
 |-
-|XWL:egpAngle(N) || [[File:Type-Number.png]] || Returns the angle. Works on: See this function's editing function
+|XWL:egpAngle(N) || [[Type-Number.png]] || Returns the angle. Works on: See this function's editing function
 |-
-|XWL:egpVertices(N) || [[File:Type-Array.png]] || Returns an array of the vertices of the object. Works on: Any object which does not have an X,Y position (ie polygon, line, triangle, etc)
+|XWL:egpVertices(N) || [[Type-Array.png]] || Returns an array of the vertices of the object. Works on: Any object which does not have an X,Y position (ie polygon, line, triangle, etc)
 |-
-|XWL:egpMaterial(N) || [[File:Type-String.png]] || Returns the material of the object. Works on: See this function's editing function
+|XWL:egpMaterial(N) || [[Type-String.png]] || Returns the material of the object. Works on: See this function's editing function
 |-
-|XWL:egpRadius(N) || [[File:Type-Number.png]] || Gets the corner radius of rounded boxes. Works on: rounded box and rounded box outline.
+|XWL:egpRadius(N) || [[Type-Number.png]] || Gets the corner radius of rounded boxes. Works on: rounded box and rounded box outline.
 |-
-|XWL:egpFidelity(N) || [[File:Type-Number.png]] || Returns the fidelity of the object. Works on: circles and wedges.
+|XWL:egpFidelity(N) || [[Type-Number.png]] || Returns the fidelity of the object. Works on: circles and wedges.
 |-
-|XWL:egpGlobalPos(N) || [[File:Type-Vector.png]] || Returns the "global" (global meaning it takes the parents' positions into consideration as well) position as a 3D vector. X and Y being the 2D X,Y coordinates, while Z is the angle. Works on: Any object which has X,Y positioning (boxes, circles, wedges, text).
+|XWL:egpGlobalPos(N) || [[Type-Vector.png]] || Returns the "global" (global meaning it takes the parents' positions into consideration as well) position as a 3D vector. X and Y being the 2D X,Y coordinates, while Z is the angle. Works on: Any object which has X,Y positioning (boxes, circles, wedges, text).
 |-
-|XWL:egpGlobalVertices(N) || [[File:Type-Array.png]] || Returns an array of 2D vectors with the "global" positions of the vertices in the object. Works on: any object which uses vertices for positioning (triangles, lines, polygons).
+|XWL:egpGlobalVertices(N) || [[Type-Array.png]] || Returns an array of 2D vectors with the "global" positions of the vertices in the object. Works on: any object which uses vertices for positioning (triangles, lines, polygons).
 |-
 !colspan="3" |'''Other Functions'''
 |-
@@ -204,51 +204,51 @@ Note that this "parenting" only makes the object move to YOUR OWN cursor, and ot
 |-
 !colspan="3" align="left"|''Informational''
 |-
-|XWL:egpNumObjects() || [[File:Type-Number.png]] || Returns the number of objects on the screen.
+|XWL:egpNumObjects() || [[Type-Number.png]] || Returns the number of objects on the screen.
 |-
-|egpMaxObjects() || [[File:Type-Number.png]] || Returns the maximum amount of objects you can have.
+|egpMaxObjects() || [[Type-Number.png]] || Returns the maximum amount of objects you can have.
 |-
-|egpMaxUmsgPerSecond() || [[File:Type-Number.png]] || Returns the maximum number of usermessages you can send per second.
+|egpMaxUmsgPerSecond() || [[Type-Number.png]] || Returns the maximum number of usermessages you can send per second.
 |-
-|egpCanSendUmsg() || [[File:Type-Number.png]] || Returns 1 if you can send a usermessage now, else 0.
+|egpCanSendUmsg() || [[Type-Number.png]] || Returns 1 if you can send a usermessage now, else 0.
 |-
 !colspan="3" align="left"|''Queue Management''
 |-
 |egpClearQueue() || - || Clear your entire queue.
 |-
-|egpQueue() || [[File:Type-Number.png]] || Returns the number of items in your queue.
+|egpQueue() || [[Type-Number.png]] || Returns the number of items in your queue.
 |-
 |XWL:egpRunOnQueue(N) || - || Set to 1 if you want your E2 to be triggered once the queue has finished sending all items in the queue for the screen.
 |-
-|egpQueueClk() || [[File:Type-Number.png]] || Returns 1 if the current execution was caused by the EGP queue system.
+|egpQueueClk() || [[Type-Number.png]] || Returns 1 if the current execution was caused by the EGP queue system.
 |-
-|egpQueueClk(XWL) || [[File:Type-Number.png]] || Returns 1 if the current execution was caused by the EGP queue system regarding the screen 'XWL'
+|egpQueueClk(XWL) || [[Type-Number.png]] || Returns 1 if the current execution was caused by the EGP queue system regarding the screen 'XWL'
 |-
-|egpQueueClk(E) || [[File:Type-Number.png]] || Same as above, except with an Entity argument instead of Wirelink.
+|egpQueueClk(E) || [[Type-Number.png]] || Same as above, except with an Entity argument instead of Wirelink.
 |-
-|egpQueueScreen() || [[File:Type-Entity.png]] || Returns the screen which the queue finished sending items for.
+|egpQueueScreen() || [[Type-Entity.png]] || Returns the screen which the queue finished sending items for.
 |-
-|egpQueueScreenWirelink() || [[File:Type-WireLink.png]] || Same as above, except returns the screen's Wirelink.
+|egpQueueScreenWirelink() || [[Type-WireLink.png]] || Same as above, except returns the screen's Wirelink.
 |-
-|egpQueuePlayer() || [[File:Type-Entity.png]] || Returns the player which ordered the items to be sent (This is usually yourself, except if you're sharing a screen with someone else, editing it at the same time).
+|egpQueuePlayer() || [[Type-Entity.png]] || Returns the player which ordered the items to be sent (This is usually yourself, except if you're sharing a screen with someone else, editing it at the same time).
 |-
-|egpQueueClkPly(E) || [[File:Type-Number.png]] ||  Returns 1 if the current execution was caused by the EGP queue system, and the player E was the player who ordered the items to be sent.
+|egpQueueClkPly(E) || [[Type-Number.png]] ||  Returns 1 if the current execution was caused by the EGP queue system, and the player E was the player who ordered the items to be sent.
 |-
 !colspan="3" align="left"|''Other Useful Functions''
 |-
-|XWL:egpCursor(E) || [[File:Type-Vector2.png]] || Returns the aim position on the screen by the player E.
+|XWL:egpCursor(E) || [[Type-Vector2.png]] || Returns the aim position on the screen by the player E.
 |-
 |XWL:egpSaveFrame(S/N) || - || Saves the current frame with the name S (or N, but using N is the same as doing N:toString())
 |-
 |XWL:egpLoadFrame(S/N) || - || Loads the frame with the name S (or N, but using N is the same as doing N:toString())
 |-
-|egpScrSize(E) || [[File:Type-Vector2.png]] || Returns the player's screen resolution size.(1)
+|egpScrSize(E) || [[Type-Vector2.png]] || Returns the player's screen resolution size.(1)
 |-
-|egpScrW(E) || [[File:Type-Number.png]] || Returns the player's screen resolution width.(1)
+|egpScrW(E) || [[Type-Number.png]] || Returns the player's screen resolution width.(1)
 |-
-|egpScrH(E) || [[File:Type-Number.png]] || Returns the player's screen resolution height.(1)
+|egpScrH(E) || [[Type-Number.png]] || Returns the player's screen resolution height.(1)
 |-
-|XWL:egpHasObject(N) || [[File:Type-Number.png]] || Returns 1 if the object exists on the screen, 0 if not.
+|XWL:egpHasObject(N) || [[Type-Number.png]] || Returns 1 if the object exists on the screen, 0 if not.
 |-
 |XWL:egpCopy(N,N) || - || Copies the settings of the second object into the first. If the first object does not exist, it's created. Useful if you want to have two nearly identical objects. You can - after using this function - just change that 1 little thing that's different to the second object.
 |-
@@ -260,7 +260,7 @@ Note that this "parenting" only makes the object move to YOUR OWN cursor, and ot
 |-
 |XWL:egpMaterialFromScreen(N,E) || - || Set the material of object N to the material from another RenderTarget screen. Note that when using this function with an EGP screen (A normal screen; Not emitter or hud), you need to update the screen by modifying something for the material to update. Alternatively you can parent an invisible box to your cursor. This will force the screen to update every frame, and will make the material update every frame as well.
 |-
-|XWL:egpToWorld(V2) || [[File:Type-Vector.png]] || Converts a 2D vector on the screen or emitter into a 3D vector in the world.
+|XWL:egpToWorld(V2) || [[Type-Vector.png]] || Converts a 2D vector on the screen or emitter into a 3D vector in the world.
 |}
 
 (1): The values saved in these functions do not update when a player changes resolution during the game. They only update when the player first joins the server. To update the values manually, use the console command
