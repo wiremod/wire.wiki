@@ -49,16 +49,14 @@ wire_egp_allow_screen -- Allow or disallow the usage of EGP Screens. Default: 1<
 ===Expression 2 Commands===
 ==Note==
 Every creation command has a numerical index. You use this index to edit that object after creating it.
-:{|style="background:#E6E6FA"
+:{|style="background:#E6E6FA;"
 !align="left" width="150"| Function
 !align="left" width="60"| Returns
-!align="left" width="1000"| Description
+!align="left" width="1000"| Description 
 |-
-| bgcolor="SteelBlue" |  || bgcolor="SteelBlue" |  || bgcolor="SteelBlue" | 
+!colspan="3" | '''Creating Objects'''
 |-
-|'''Object Creation''' || || Functions used to create new objects
-|-
-|''Box'' || ||
+!colspan="3" align="left"|''Box''
 |-
 |XWL:egpBox(N,V2,V2) || - || Creates a box object. Arguments are: Position, Size
 |-
@@ -68,13 +66,13 @@ Every creation command has a numerical index. You use this index to edit that ob
 |-
 |XWL:egpRoundedBoxOutline(N,V2,V2) || - || Creates an outline of a box with rounded corners.
 |-
-|''Text'' || ||
+!colspan="3" align="left"|''Text''
 |-
 |XWL:egpText(N,S,V2) || - || Creates a text object. Arguments are: Text, Position
 |-
 |XWL:egpTextLayout(N,S,V2,V2) || - || Creates a text layout object. Arguments are: Text,Position, Size
 |-
-|''Polygon'' || ||
+!colspan="3" align="left"|''Polygon''
 |-
 |XWL:egpPoly(N,...) || - || Creates a polygon. '...' can be any number of 2d vectors or 4d vectors. If it is a 2d vector, it will only set the position of the vertex. If it is a 4d vector, it will also set the texture position of the vertex. Read more about texture positions at [[Surface.DrawPoly|the DrawPoly page]].
 |-
@@ -84,37 +82,35 @@ Every creation command has a numerical index. You use this index to edit that ob
 |-
 |XWL:egpPolyOutline(N,R) || - || Same as above, except it's only an outline.
 |-
-|''Line''
+!colspan="3" align="left"|''Line''
 |-
 |XWL:egpLine(N,V2,V2) || - || Creates a line object. Arguments are: Position nr 1, Position nr 2
 |-
-|''Circle''
+!colspan="3" align="left"|''Circle''
 |-
 |XWL:egpCircle(N,V2,V2) || - || Creates a circle object. Arguments are: Position, Size
 |-
 |XWL:egpCircleOutline(N,V2,V2) || - || Same as above, except it's only an outline.
 |-
-|''Triangle''
+!colspan="3" align="left"|''Triangle''
 |-
 |XWL:egpTriangle(N,V2,V2,V2) || - || Creates a triangle object. Arguments are: Position nr 1, Position nr 2, Position nr 3
 |-
 |XWL:egpTriangleOutline(N,V2,V2,V2) || - || Same as above, except it's only an outline.
 |-
-|''Wedge''
+!colspan="3" align="left"|''Wedge''
 |-
 |XWL:egpWedge(N,V2,V2) || - || Creates a wedge object. Arguments are: Position, Size. Wedge objects are like circles, except they have a cake-piece-like mouth which you can change using egpSize.
 |-
 |XWL:egpWedgeOutline(N,V2,V2) || - || Same as above, except it's an outline.
 |-
-|''3DTracker''
+!colspan="3" align="left"|''3DTracker''
 |-
 |XWL:egp3DTracker(N,V) || - || Creates a 3D tracker object. Arguments are: World position.
 |-
-| bgcolor="SteelBlue" |  || bgcolor="SteelBlue" |  || bgcolor="SteelBlue" |
+!colspan="3"|'''Editing Objects'''
 |-
-|'''Object Editing''' || || Functions used to edit objects you've already created.
-|-
-|''Shared'' || || These functions work on all objects.
+!colspan="3" align="left"|''Shared''
 |-
 |XWL:egpOrder(N,N) || - || Set the order the object is rendered.
 |-
@@ -134,7 +130,7 @@ Note that this "parenting" only makes the object move to YOUR OWN cursor, and ot
 |-
 |XWL:egpUnParent(N) || - || Remove the parenting of an object.
 |-
-|''Object-specific'' || - || These functions only work on some objects.
+!colspan="3" align="left"|''Object-specific''
 |-
 |XWL:egpSetText(N,S) || - || Changes the text. Works on: text and text layout.
 |-
@@ -164,11 +160,9 @@ Note that this "parenting" only makes the object move to YOUR OWN cursor, and ot
 |-
 |XWL:egpFidelity(N,N) || - || Sets the fidelity (The number of vertices the circle will use) of circles and wedges. The value is clamped between 3 and 180. Works on: circles and wedges.
 |-
-| bgcolor="SteelBlue" |  || bgcolor="SteelBlue" |  || bgcolor="SteelBlue" |
+!colspan="3" |'''Getting Information About Objects'''
 |-
-|'''Getting''' || || Functions used to get info about objects.
-|-
-|''Shared'' || || These functions work on any object
+!colspan="3" align="left"|''Shared''
 |-
 |XWL:egpOrder(N) || [[File:Type-Number.png]] || Returns the order the object is drawn in.
 |-
@@ -178,7 +172,7 @@ Note that this "parenting" only makes the object move to YOUR OWN cursor, and ot
 |-
 |XWL:egpAlpha(N) || [[File:Type-Number.png]] || Returns the alpha of the object.
 |-
-|''Object-specific'' || || These functions only work on some objects.
+!colspan="3" align="left"|''Object-specific''
 |-
 |XWL:egpPos(N) || [[File:Type-Vector2.png]] || Returns the position. Works on: See this function's editing function
 |-
@@ -200,17 +194,15 @@ Note that this "parenting" only makes the object move to YOUR OWN cursor, and ot
 |-
 |XWL:egpGlobalVertices(N) || [[File:Type-Array.png]] || Returns an array of 2D vectors with the "global" positions of the vertices in the object. Works on: any object which uses vertices for positioning (triangles, lines, polygons).
 |-
-| bgcolor="SteelBlue" |  || bgcolor="SteelBlue" |  || bgcolor="SteelBlue" |
+!colspan="3" |'''Other Functions'''
 |-
-|'''Other''' || || Functions used to get info about objects.
-|-
-|''Removing Objects'' || ||
+!colspan="3" align="left"|''Removing Objects''
 |-
 |XWL:egpClear() || - || Removes all objects from the screen.
 |-
 |XWL:egpRemove(N) || - || Removes the object.
 |-
-|''Info'' || ||
+!colspan="3" align="left"|''Informational''
 |-
 |XWL:egpNumObjects() || [[File:Type-Number.png]] || Returns the number of objects on the screen.
 |-
@@ -220,7 +212,7 @@ Note that this "parenting" only makes the object move to YOUR OWN cursor, and ot
 |-
 |egpCanSendUmsg() || [[File:Type-Number.png]] || Returns 1 if you can send a usermessage now, else 0.
 |-
-|''Queue'' || || Manage your EGP queue
+!colspan="3" align="left"|''Queue Management''
 |-
 |egpClearQueue() || - || Clear your entire queue.
 |-
@@ -242,7 +234,7 @@ Note that this "parenting" only makes the object move to YOUR OWN cursor, and ot
 |-
 |egpQueueClkPly(E) || [[File:Type-Number.png]] ||  Returns 1 if the current execution was caused by the EGP queue system, and the player E was the player who ordered the items to be sent.
 |-
-|''Useful Functions'' || || Functions that don't fit in any other category.
+!colspan="3" align="left"|''Other Useful Functions''
 |-
 |XWL:egpCursor(E) || [[File:Type-Vector2.png]] || Returns the aim position on the screen by the player E.
 |-
