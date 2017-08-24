@@ -447,9 +447,9 @@ Create a string by wrapping the text in quotation marks, for example; "text goes
 |-
 |S:find(S, N) || [[Type-Number.png]] || Returns the 1st occurrence of the string S starting at N and going to the end of the string, returns 0 if not found
 |-
-|S:findRE(S) || [[Type-Number.png]] || Returns the 1st occurrence of the string S using REGEX functions, returns 0 if not found
+|S:findRE(S2) || [[Type-Number.png]] || Works like find, but allows usage of [https://www.lua.org/manual/5.3/manual.html#6.4.1 lua patterns]
 |-
-|S:findRE(S, N) || [[Type-Number.png]] || Returns the 1st occurrence of the string S starting at N and going to the end of the string using REGEX functions, returns 0 if not found
+|S:findRE(S2, N) || [[Type-Number.png]] || Works like find, but allows usage of  [https://www.lua.org/manual/5.3/manual.html#6.4.1 lua patterns]
 |-
 |S:explode(S) || [[Type-Array.png]] || Splits the string into an array, along the boundaries formed by the string S. See also [https://wiki.garrysmod.com/page/string/Explode string.Explode]
 |-
@@ -463,7 +463,7 @@ Create a string by wrapping the text in quotation marks, for example; "text goes
 |-
 |S:replace(S,S) || [[Type-String.png]] || Finds and replaces every occurrence of the first argument with the second argument
 |-
-|S:replaceRE(S,S) || [[Type-String.png]] || Finds and replaces every occurrence of the first argument using REGEX with the second argument
+|S:replaceRE(S2,S3) || [[Type-String.png]] || Runs [http://wiki.garrysmod.com/page/string/gsub string.gsub](''S'', ''S2'', ''S3'') and returns the result.
 |-
 |S:reverse() || [[Type-String.png]] || Returns a reversed version of ''S''
 |-
@@ -1771,101 +1771,14 @@ A short guide on quaternions can be found here: [https://web.archive.org/web/201
 ===Core===
 Commands directly related to the E2 itself.
 
-{|style="background:#E6E6FA"
-!align="left" width="150"| Function
-!align="left" width="60"| Returns
-!align="left" width="1000"| Description
-|-
-|first() || [[Type-Number.png]] || Returns 1 if the expression was spawned or reset
-|-
-|duped() || [[Type-Number.png]] || Returns 1 if the expression was duplicated
-|-
-|dupefinished() || [[Type-Number.png]] || Returns 1 when the contraption has finished duping. (Only triggers on Adv Duplicator, not the normal duplicator)
-|-
-|inputClk() || [[Type-Number.png]] || Returns 1 if the expression was triggered by an input
-|-
-|reset() || &nbsp; || Reset the expression itself as if it was just spawned, stops execution
-|-
-|exit() || &nbsp; || Stops the execution of any code after it
-|-
-|runOnLast(N) || &nbsp; || If <activate> != 0, the chip will run once when it is removed, setting the last() flag when it does.
-|-
-|last() || [[Type-Number.png]] || Returns 1 if it is being called on the last execution of the expression gate before it is removed or reset. This execution must be requested with the runOnLast(1) command.
-|-
-|removing() || [[Type-Number.png]] || Returns 1 if this is the last() execution and caused by the entity being removed.
-|-
-|ops() || [[Type-Number.png]] || Returns how many ops are used every execution on average
-|-
-|cpuUsage() || [[Type-Number.png]] || Returns the average cpu usage in seconds. Multiply it by 1000000 to get the same number you see in E2's overlay text.
-|-
-|opcounter() || [[Type-Number.png]] || Returns how many ops have been used so far in this execution plus the amount of hard quota used
-|-
-|minquota() || [[Type-Number.png]] || The ops left before soft quota is used up
-|-
-|maxquota() || [[Type-Number.png]] || The ops left before hard quota is exceeded and the expression shuts down
-|-
-|softQuota() || [[Type-Number.png]] || Returns the size of the soft quota 
-|-
-|hardQuota() || [[Type-Number.png]] || Returns the size of the hard quota 
-|-
-|perf() || [[Type-Number.png]] || If used as a while loop condition, stabilizes the expression around <maxexceed> hardquota used.
-|-
-|perf(N) || [[Type-Number.png]] || Same as perf(), where N is the percentage of the soft quota the e2 will stabilise at.
-|}
-
-
+See [[Expression 2: Core]] for function listing.
 
 ===Self-Aware===
 With entity() you can use Entity-Support to get all the data from the expression-entity. With concmd() you can execute console commands.
 
 Also, the chip has the ability to force itself. Forces aren't dispersed over a certain amount of time, all forces applied to an object within a tick are added up and then applied to the object. Force commands are best used with runOnTick(N) because you won't end up applying more than 1 force per tick and it is easier to do things like defy gravity.
 
-{|style="background:#E6E6FA"
-!align="left" width="150"| Function
-!align="left" width="60"| Returns
-!align="left" width="1000"| Description
-|-
-|entity() || [[Type-Entity.png]] || Gets the entity of the expression
-|-
-|concmd(S) || [[Type-Number.png]] || Takes a string and executes it in console. Returns 1 if it succeeded and 0 if it failed.<br />The client must enable this in the console with "wire_expression2_concmd 1". "wire_expression2_concmd_whitelist" allows you to choose which commands can be used.[https://web.archive.org/web/20151103183509/http://www.wiremod.com/forum/expression-2-discussion-help/15801-wire_expression2_concmd_whitelist-filters-concmd-2.html More information]
-|-
-|applyForce(V) || &nbsp; || Applies force according to the vector given (Forces independently on each axis unlike a vector thruster)
-|-
-|applyOffsetForce(V,V) || &nbsp; || Applies force to the expression according to the first vector from the location of the second
-|-
-|applyAngForce(A) || &nbsp; || Applies torque to the expression according to the given local angle
-|-
-|applyTorque(V) || &nbsp; || Applies torque to the expression according to the given local vector, representing the torque axis, magnitude and direction
-|-
-|selfDestruct() || &nbsp; || Removes the expression
-|-
-|selfDestructAll() || &nbsp; || Removes the expression and all constrained props
-|-
-|ioOutputEntities(S) || [[Type-Array.png]] || Returns an array of all entities wired to the output S.
-|-
-|ioInputEntity(S) || [[Type-Entity.png]] || Returns the entity the input S is wired to.
-|-
-|ioSetOutput(S,*) || - || Trigger the output S of the E2 with the value *.
-|-
-|ioGetInput*(S) || * || Get the value of the input S of the E2.
-|-
-|E:getName() || [[Type-String.png]] || Returns the name of the E2 '''E'''.
-|-
-|setName(S) || - || Sets the name of the E2.
-|-
-|changed(*) || &nbsp; || Checks if the value or variable was changed. Accepts any type except '''table''' and '''array'''.<br />
-It detects changes by checking whether it was called with a different parameter at the same point in the last execution. <br />
-Multiple calls to changed() in the _same_ execution are independent of each other.<br />
-Note: Put changed(*) first in an IF AND statement or keep it out of conditional statements all together as changed(*) will silently fail if it was not called the previous execution.
-|-
-|select(N,*,...) || * || Returns the Nth value given after the index, *'s zero element otherwise. If you mix types, the behaviour is undefined.
-|-
-|hash() || N || Returns a numerical hash using the code of the E2 itself (Including comments).
-|-
-|hash(S) || N || Returns a numerical hash using the string specified.
-|-
-|hashNoComments() || N || Returns a numerical hash using the code of the E2 itself (Excluding comments).
-|}
+See [[Expression 2: Self-Aware]] for function listing.
 
 ===Debug===
 Contains various functions for displaying values to the user. print() and hint() allow you to display strings quickly on your screen.
