@@ -1,5 +1,3 @@
-I was having trouble with this recently and some others have even asked me about it, so I will post it here. 
-
 ### Creating numerical/integer inputs and outputs
 
 To create inputs/outputs with numerical values you can use this line of code in your ```ENT:Initialize()```;
@@ -24,3 +22,9 @@ Format: Object = Proper type
 *Array = ARRAY
 
 ### Triggering outputs and receiving input triggers
+
+To trigger any, use this code;
+```WireLib.TriggerOutput(self, "any name", value)```
+
+Replace "any name" with the name of the output you want to trigger, and value with the value that you want to be sent.
+For numerical outputs the value would be a number, for strings it would be a string, for arrays it would be an array, and so on. 
