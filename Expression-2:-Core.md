@@ -8,7 +8,7 @@
 | reset()        | None | Reset the expression itself as if it was just spawned, stops execution |
 | exit()        | None | Stops the execution of any code after it                    |
 | runOnLast(N)  | ![Number](Type-Number.png "Number") | Returns 1 if it is being called on the last execution of the expression gate before it is removed or reset. This execution must be requested with the runOnLast(1) command. |
-| last()        | ![Number](Type-Number.png "Number") | Returns 1 if the expression was duplicated                  |
+| last()        | ![Number](Type-Number.png "Number") | Returns 1 if this is the last execution.                  |
 | removing()        | ![Number](Type-Number.png "Number") | Returns 1 if this is the last() execution and caused by the entity being removed. |
 | ops()        | ![Number](Type-Number.png "Number") | Returns how many ops are used every execution on average |
 | cpuUsage()        | ![Number](Type-Number.png "Number") | 	Returns the average cpu usage in seconds. Multiply it by 1000000 to get the same number you see in E2's overlay text. |
