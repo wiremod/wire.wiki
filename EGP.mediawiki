@@ -39,7 +39,7 @@ The EGP screen uses Expression 2 to draw. This makes it much easier to code than
 
 EGP screens use a virtual coordinate system. The origin is the top left, and any angular rotation is specified counterclockwise, in degrees:
 
-[[egp-coordinates.svg]]
+[[egp-coordinates.png]]
 
 ===Console Commands===
 <pre>wire_egp_max_objects -- Change the max number of objects allowed per screen. Default: 300
