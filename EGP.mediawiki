@@ -37,6 +37,10 @@
 ===Description===
 The EGP screen uses Expression 2 to draw. This makes it much easier to code than GPU, but less powerful. It beats GPU at quickly and easily making cool-looking menus, but it is virtually impossible to make any kind of games which is possible with the GPU, because of the limitations. If you're the owner of the server, however, you can raise the limit at the cost of possible lag or abuse.
 
+EGP screens use a virtual coordinate system. The origin is the top left, and any angular rotation is specified counterclockwise, in degrees:
+
+[[egp-coordinates.svg]]
+
 ===Console Commands===
 <pre>wire_egp_max_objects -- Change the max number of objects allowed per screen. Default: 300
 wire_egp_max_umsg_per_sec -- Change the max number of usermessages (data transfers from server to client. They cause lag if spammed too much) per second. Default: 10
