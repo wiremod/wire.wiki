@@ -1445,6 +1445,7 @@ Example: R = array( 5, 8, 8, "string", vec( 85,47,10 ) )
 
 ===Bone===
 '''Developed by:''' TomyLobo
+
 This extension gives E2 support for '''bone''' entities. A '''bone''' can be any part of any ragdoll (head, left arm, right leg, etc).<br />
 You can get a bone's position, orientation, velocity, etc, much like with regular props (although some things are missing).
 
@@ -1594,6 +1595,7 @@ XWL here means the Wirelink input.
 
 ===Complex===
 '''Developed by:''' Fizyk
+
 Complex numbers are an extension of real numbers to include roots of negative numbers as well.<br />
 They support all basic operations, like addition, subtraction, multiplication, division and raising to a power. Also operations with real numbers are supported, like N+C etc.<br />
 There are comparison operators == and !=, no < and > though, as those are undefined for complex numbers.
@@ -1678,6 +1680,7 @@ There are comparison operators == and !=, no < and > though, as those are undefi
 
 ===Quaternion===
 '''Developed by:''' Fizyk
+
 Quaternions are an extension of complex numbers. Instead of a+b'''i''', they are of form a+b'''i'''+c'''j'''+d'''k''', where a, b, c, d are real numbers, and '''i''', '''j''', '''k''' are imaginary units. The imaginary units can be used as a basis in a 3D space, allowing quaternions to represent rotations.<br />
 Like on real and complex numbers, on quaternions you can perform addition, subtraction, multiplication and division. Operations that take a quaternion and a real/complex number are also supported (N+Q, Q*C, etc.). Beware: quaternion multiplication isn't commutative!<br />
 '''Note:''' Because multiplication isn't commutative with quaternions, there are two ways of dividing them. Q1/Q2 is the same as Q1*inv(Q2), the second way is inv(Q2)*Q1.<br />
@@ -2141,6 +2144,7 @@ The following functions are for reading the chat log. This is similar to the tex
 
 ===Color===
 '''Developed by:''' Jimlad
+
 These commands allow E2 to find the color of an entity and change it. Changing color only works on entities you own.
 
 Uses RGBA (Red, Green, Blue, Alpha) values, although when only RGB is specified, alpha will not be changed.
@@ -2288,6 +2292,7 @@ I hope you find this useful!
 
 ===Entity Discovery===
 '''Developed by:''' Gwahir, TomyLobo
+
 Use these to find and filter entities.
 The basic find functions will return how many entities were found but the actual entities are stored on the chip until they are accessed using find(), findResult(N), or findClosest(V)
 
@@ -2444,8 +2449,8 @@ To prevent overuse of these features, two console variables have been included, 
 |}
 
 ===Global Variables===
-'''Developed by:''' Divran
-(Original idea by ZeikJT)
+'''Developed by:''' Divran (Original idea by ZeikJT)
+
 Global variables are a way to exchange data between two expression chips without the need for any wiring at all.
 
 All variables in a non-shared table will automatically be removed if you disconnect from the server. Remember that variables in a shared table will not automatically be removed, so don't spam too many of them.
@@ -2514,6 +2519,7 @@ Note that the hash ignores comments, so editing the comments in your E2 won't ch
 
 ===Built-In Ranger===
 '''Developed by:''' ZeikJT
+
 The built-in ranger is based on Erkle's original ranger. There are however some new functionalities that can be found in the commands below.
 Keep in mind that if you want to apply an option you must set it before getting the ranger data. To make ranger settings (like filters, "ignore world", "hit water") persist, run rangerPersist(1).
 
@@ -2617,6 +2623,7 @@ I will add a simple example to showcase the syntax and functionality.
 
 ===Sound Playback===
 '''Developed by:''' ZeikJT
+
 Allows Expression 2 to play sounds. NEW: Expression2 Now has a Sound Browser, Use it instead!
 
 The Duration is in seconds. If the sound is meant to be looped, set the duration to zero. If a sound is not designed to be looped (i.e: actor talking), it won't loop. The path must contain slashes '/' and not backslashes '\'. The soundPlay functions can optionally play from an entity that you own.
@@ -2656,7 +2663,9 @@ The Duration is in seconds. If the sound is meant to be looped, set the duration
 |}
 
 ===NPC control===
-'''Developed by:''' BobsymaloneThese functions allow you to control NPCs.
+'''Developed by:''' Bobsymalone
+
+These functions allow you to control NPCs.
 You can create secondary AI systems responding to wire by telling NPCs how to feel about certain things, where to go, etc. You can also equip them with weapons.
 {|style="background:#E6E6FA"
 !align="left" width="150"| Function
@@ -2895,6 +2904,7 @@ This extension is a replacement for glon in gmod 13. It does the exact same thin
 
 ===3D Holograms===
 '''Developed by:''' McLovin & ZeikJT
+
 Adds the ability to project 3D objects. These objects can't be interacted with like most props; the only way to manipulate them is to use these functions.
 
 When using the holoCreate function, bear in mind that there is a delay associated with spawning holograms to avoid lagging servers. Avoid using holoCreate every execution. In general you should only ever use the holoCreate function once for each hologram in your code, for example by using the first() condition. Use the other functions like holoPos to update them thereafter.
@@ -3020,6 +3030,7 @@ Note that except for ''wire_holograms_display_owners'', ''wire_holograms_block_c
 
 ===File Functions===
 '''Developed by:''' McLovin
+
 The file functions are used to write text to files, stream files from client to server, and edit files.
 
 '''Important:''' All the filenames must end in *.txt!<br />
@@ -3078,6 +3089,7 @@ Files cannot contain a null byte (0x00). Binary files lacking a null byte can be
 
 ===HTTP Functions===
 '''Developed by:''' McLovin
+
 The HTTP functions are used to recieve data through HTTP. Only one request can be made at a time and a delay between requests is also in place to stop spamming of functions. The HTTP functions can be increadibly useful when used with an online http api. For a list of online apis visit [http://www.programmableweb.com/apis here.]
 
 ====Console Variables====
@@ -3115,6 +3127,7 @@ The HTTP functions are used to recieve data through HTTP. Only one request can b
 
 ===Bitwise===
 '''Developed by:''' asiekierka, TomyLobo (made xor), and Divran (added operators)
+
 Bitwise is carried out at a binary level. The individual bits of a number have operations taken against them. Wikipedia has a good explanation of each function: [http://en.wikipedia.org/wiki/Bitwise_operation http://en.wikipedia.org/wiki/Bitwise_operation]
 
 Tip: You can also use N:toString(2) and S:toNumber(2) to perform bitwise manipulation using the string functions.
@@ -3140,6 +3153,7 @@ Tip: You can also use N:toString(2) and S:toNumber(2) to perform bitwise manipul
 
 ===E2 Variable Scopes===
 '''Developed by:''' Rusketh
+
 Variables in E2 can now be assigned to scopes, unlike previous versions of E2 where all variables were global.
 
 A global variable is one that can be accessed from every point inside the E2 code, unlike local variables which can only be accessed from inside the block they are declared.
