@@ -2695,7 +2695,9 @@ You can create secondary AI systems responding to wire by telling NPCs how to fe
 |}
 
 ===Signals===
-'''Developed by:''' Gwahir, TomyLoboThese functions allow you to remotely execute exp2 chips, provided that chip is set to receive the given signal
+'''Developed by:''' Gwahir, TomyLobo
+
+These functions allow you to remotely execute exp2 chips, provided that chip is set to receive the given signal
 
 
 =====Scope=====
@@ -2765,7 +2767,9 @@ There can only ever be one unissued signal/group combination per receiver in eac
 |}
 
 ===Data Signals===
-'''Developed by:''' DivranThis extension allows you to transmit data and execute E2s remotely.
+'''Developed by:''' Divran
+
+This extension allows you to transmit data and execute E2s remotely.
 
 Remember: When sending a table or array, it only sends the table reference. This means that if you then edit the table back on the first E2, the table will also be edited on the second E2. To fix this, if needed, use the clone() function before or after sending.
 
@@ -2845,7 +2849,9 @@ Note that ''*'' can be replaced by any variable type.
 |}
 
 ===GLON===
-'''Developed by:''' E2 extension by TomyLobo, anti-hack by !cakeThis extension allows you to serialize (=turn into a string) an array or table of values. Unsupported element types are:
+'''Developed by:''' E2 extension by TomyLobo, anti-hack by !cake
+
+This extension allows you to serialize (=turn into a string) an array or table of values. Unsupported element types are:
 * Wirelink (this is deliberate, to stop you hacking other people's wirelinks)
 * Bone
 * some entity types (Vehicle, NPC, Weapon)
@@ -2868,7 +2874,9 @@ glon was removed in gmod 13. While this extension will remain available in E2, i
 |}
 
 vON
-'''Developed by:''' E2 extension by Divran, vON by Vercas, anti-hack by !cake This extension is a replacement for glon in gmod 13. It does the exact same thing.
+'''Developed by:''' E2 extension by Divran, vON by Vercas, anti-hack by !cake
+
+This extension is a replacement for glon in gmod 13. It does the exact same thing.
 
 ====Commands====
 {|style="background:#E6E6FA"
