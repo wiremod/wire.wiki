@@ -800,7 +800,7 @@ Functions specific to 2D vectors
 |-
 |V:dehomogenized() || [[Type-Vector2.png]] || Converts a 2D homogeneous vector (x,y,w) into a 2D cartesian vector
 |-
-|bezier(V2,V2,V2,N) || [[Type-Vector2.png]] || "Returns the 2D position on the bezier curve between the starting and ending 2D vector, given by the ratio (value between 0 and 1)"
+|bezier(V2,V2,V2,N) || [[Type-Vector2.png]] || Returns the 2D position on the bezier curve between the starting and ending 2D vector, given by the ratio (value between 0 and 1)
 |-
 |}
 
@@ -843,7 +843,7 @@ Functions specific to 3D vectors
 |-
 |V4:dehomogenized() || [[Type-Vector.png]] || Converts a 3D homogeneous vector (x,y,z,w) into a 3D cartesian vector
 |-
-|bezier(V,V,V,N) || [[Type-Vector.png]] || "Returns the 3D position on the bezier curve between the starting and ending 3D vector, given by the ratio (value between 0 and 1)"
+|bezier(V,V,V,N) || [[Type-Vector.png]] || Returns the 3D position on the bezier curve between the starting and ending 3D vector, given by the ratio (value between 0 and 1)
 |-
 |pointHasContent( V, S ) || [[Type-Number.png]] || 'S' can be a string containing the last half of the CONTENTS_ enums (ie without the "CONTENTS_"). Multiple CONTENTS types can be seperated by a comma. Check: [http://wiki.garrysmod.com/page/Enums/CONTENTS] for a full list. Examples: "water,solid" or "empty,transparent". The function returns 1 if any one of the types are found in the vector point.
 |-
