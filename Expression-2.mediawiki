@@ -635,6 +635,8 @@ The only operators available for entities are equal and not equal. In addition, 
 |-
 |E:timeConnected() || [[Type-Number.png]] || Returns a players time connected to a server
 |-
+|E:creationTime() || [[Type-Number.png]] || Returns the time the entity was created on, relative to curtime
+|-
 |E:massCenter() || [[Type-Vector.png]] || Gets the Center of Mass of the entity
 |-
 |E:massCenterL() || [[Type-Vector.png]] || Gets the center of mass as a local vector
