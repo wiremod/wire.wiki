@@ -2057,6 +2057,8 @@ The following functions get information about entities based on constraints
 !align="left" width="60"| Returns
 !align="left" width="1000"| Description
 |-
+|E:children() || [[Type-Array.png]] || Returns an '''array''' containing all the children of the entity - that is, every entity whose parent is this entity.
+|-
 |E:getConstraints() || [[Type-Array.png]] || Returns an '''array''' with all entities directly or indirectly constrained to ''E'', except ''E'' itself.
 |-
 |E:hasConstraints() || [[Type-Number.png]] || Returns the number of the constraints ''E'' has
