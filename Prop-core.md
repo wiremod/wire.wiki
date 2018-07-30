@@ -1,5 +1,16 @@
-All the functions for manipulationg props using E2 in-game script are shown in the table below:
+### Description
+The prop core functionality is used generally for manipulating [props](https://developer.valvesoftware.com/wiki/Prop_Types_Overview) using an E2 script within Garry's mod environment. Manipulalation type can be
+anything like creating, deleting, teleporting, angling, gravity, inertia, buoyancy and much more
 
+###Controls
+Convar `sbox_E2_PropCore` controls enable/disable of the extension.  
+`2` : Players can affect their own props  
+`1` : Only admins can ise the extensoion  
+`0` : The extension is disabled  
+Convar `sbox_E2_maxProps` Controls the maximum amount of props spawned via E2 set this to `-1` to disable the limit.  
+Convar `sbox_E2_maxPropsPerSecond` Controls the maximum amount of propes spawned for one second. Dont set this too high !
+
+All the function descriptions are available in the table below:
 
 |................Prop.core.function................|.Out.|.Description.|
 |--------------------------------------------------|-----|-------------|
@@ -13,7 +24,7 @@ All the functions for manipulationg props using E2 in-game script are shown in t
 |![image][ref-t]:propDelete()|![image][ref-n]|Removes the given entity(s). Returns how may are deleted.|
 |propDeleteAll()||Removes all entities spawned by this E2|
 |![image][ref-e]:propDrag(![image][ref-n])||Passing 0 makes the entity not be affected by drag|
-|![image][ref-e]:propDraw(![image][ref-n])||Passing 0 disables rendering for the entity (makes it really invisible)|
+|![image][ref-e]:propDraw(![image][ref-n])||Passing 0 disables render]ing for the entity (makes it really invisible)|
 |![image][ref-e]:propFreeze(![image][ref-n])||Passing 0 unfreezes the entity, everything else freezes it.|
 |![image][ref-e]:propGetElasticity()|![image][ref-n]|Gets prop's elasticity coefficient|
 |![image][ref-e]:propGetFriction()|![image][ref-n]|Gets prop's friction coefficient|
