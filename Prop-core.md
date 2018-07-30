@@ -7,8 +7,12 @@ Convar `sbox_E2_PropCore` controls enable/disable of the extension.
 `2` : Players can affect their own props  
 `1` : Only admins can ise the extensoion  
 `0` : The extension is disabled  
-Convar `sbox_E2_maxProps` Controls the maximum amount of props spawned via E2 set this to `-1` to disable the limit.  
-Convar `sbox_E2_maxPropsPerSecond` Controls the maximum amount of props spawned for one second. Don't set this too high!
+  
+Convar `sbox_E2_maxProps`  
+Controls the maximum amount of props spawned via E2 set this to `-1` to disable the limit.  
+
+Convar `sbox_E2_maxPropsPerSecond`  
+Controls the maximum amount of props spawned for one second. Don't set this too high!  
 
 ### Expression 2 API
 All the function descriptions are available in the table below:
