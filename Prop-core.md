@@ -2,7 +2,7 @@
 The prop core functionality is used generally for manipulating [props](https://developer.valvesoftware.com/wiki/Prop_Types_Overview) using an E2 script within Garry's mod environment. Manipulalation type can be
 anything like creating, deleting, teleporting, angling, gravity, inertia, buoyancy and much more
 
-###Controls
+### Controls
 Convar `sbox_E2_PropCore` controls enable/disable of the extension.  
 `2` : Players can affect their own props  
 `1` : Only admins can ise the extensoion  
@@ -10,6 +10,7 @@ Convar `sbox_E2_PropCore` controls enable/disable of the extension.
 Convar `sbox_E2_maxProps` Controls the maximum amount of props spawned via E2 set this to `-1` to disable the limit.  
 Convar `sbox_E2_maxPropsPerSecond` Controls the maximum amount of propes spawned for one second. Dont set this too high !
 
+### Expression 2 API
 All the function descriptions are available in the table below:
 
 |................Prop.core.function................|.Out.|.Description.|
