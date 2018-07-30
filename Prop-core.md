@@ -1,7 +1,7 @@
 All the functions for manipulationg props using E2 in-game script are shown in the table below:
 
 
-|................Prop core function................|.Out.|.Description.|
+|................Prop.core.function................|.Out.|.Description.|
 |--------------------------------------------------|-----|-------------|
 |![image][ref-e]:deparent()||Unparents an entity, so it moves freely again.|
 |![image][ref-e]:parentTo()||Parents one entity to another.|
