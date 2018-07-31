@@ -17,6 +17,19 @@ Controls the maximum amount of props spawned for one second. Don't set this too 
 ### Expression 2 API
 All the function descriptions are available in the table below:
 
+|...............Instance.creator...............|.Out.|.Description.|
+|----------------------------------------------|-----|-------------|
+|propSpawn(![image][ref-e],![image][ref-a],![image][ref-n])|![image][ref-e]|Rotation, Frozen Spawns a prop with the model of the template entity and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
+|propSpawn(![image][ref-e],![image][ref-n])|![image][ref-e]|Entity template, Frozen Spawns a prop with the model of the template entity. If frozen is `0`, then it will spawn unfrozen.|
+|propSpawn(![image][ref-e],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Position, Rotation, Frozen Spawns a prop with the model of the template entity, at the position denoted by the vector, and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
+|propSpawn(![image][ref-e],![image][ref-v],![image][ref-n])|![image][ref-e]|Entity template, Position, Frozen Spawns a prop with the model of the template entity at the position denoted by the vector. If frozen is `0`, then it will spawn unfrozen.|
+|propSpawn(![image][ref-s],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Rotation, Frozen Spawns a prop with the model denoted by the string filepath and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
+|propSpawn(![image][ref-s],![image][ref-n])|![image][ref-e]|Use the model string or a template entity to spawn a prop. You can set the position and/or the rotation as well. The last number indicates frozen/unfrozen.|
+|propSpawn(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Position, Rotation, Frozen Spawns a prop with the model denoted by the string file path, at the position denoted by the vector, and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
+|propSpawn(![image][ref-s],![image][ref-v],![image][ref-n])|![image][ref-e]|Model path, Position, Frozen Spawns a prop with the model denoted by the string filepath at the position denoted by the vector. If frozen is `0`, then it will spawn unfrozen.|
+|propSpawnEffect(![image][ref-n])||Set to `1` to enable prop spawn effect, `0` to disable.|
+|propSpawnUndo(![image][ref-n])||Set to `0` to force prop removal on `E2` shutdown, and suppress Undo entries for props.|
+
 |..............Prop.core.function..............|.Out.|.Description.|
 |----------------------------------------------|-----|-------------|
 |![image][ref-e]:deparent()||Unparents an entity, so it moves freely again.|
@@ -46,16 +59,6 @@ All the function descriptions are available in the table below:
 |![image][ref-e]:propSetVelocity(![image][ref-v])||Sets the velocity of the prop for the next iteration|
 |![image][ref-e]:propSetVelocityInstant(![image][ref-v])||Sets the initial velocity of the prop|
 |![image][ref-e]:propShadow(![image][ref-n])||Passing `0` disables rendering for the entity's shadow|
-|propSpawn(![image][ref-e],![image][ref-a],![image][ref-n])|![image][ref-e]|Rotation, Frozen Spawns a prop with the model of the template entity and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
-|propSpawn(![image][ref-e],![image][ref-n])|![image][ref-e]|Entity template, Frozen Spawns a prop with the model of the template entity. If frozen is `0`, then it will spawn unfrozen.|
-|propSpawn(![image][ref-e],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Position, Rotation, Frozen Spawns a prop with the model of the template entity, at the position denoted by the vector, and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
-|propSpawn(![image][ref-e],![image][ref-v],![image][ref-n])|![image][ref-e]|Entity template, Position, Frozen Spawns a prop with the model of the template entity at the position denoted by the vector. If frozen is `0`, then it will spawn unfrozen.|
-|propSpawn(![image][ref-s],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Rotation, Frozen Spawns a prop with the model denoted by the string filepath and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
-|propSpawn(![image][ref-s],![image][ref-n])|![image][ref-e]|Use the model string or a template entity to spawn a prop. You can set the position and/or the rotation as well. The last number indicates frozen/unfrozen.|
-|propSpawn(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Position, Rotation, Frozen Spawns a prop with the model denoted by the string file path, at the position denoted by the vector, and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
-|propSpawn(![image][ref-s],![image][ref-v],![image][ref-n])|![image][ref-e]|Model path, Position, Frozen Spawns a prop with the model denoted by the string filepath at the position denoted by the vector. If frozen is `0`, then it will spawn unfrozen.|
-|propSpawnEffect(![image][ref-n])||Set to `1` to enable prop spawn effect, `0` to disable.|
-|propSpawnUndo(![image][ref-n])||Set to `0` to force prop removal on `E2` shutdown, and suppress Undo entries for props.|
 |![image][ref-e]:propStatic(![image][ref-n])||Sets to `1` to make the entity static (disables movement, physgun, unfreeze, drive...) or `0` to cancel.|
 |![image][ref-e]:reposition(![image][ref-v])||Deprecated. Kept for backwards-compatibility.|
 |![image][ref-e]:rerotate(![image][ref-a])||Deprecated. Kept for backwards-compatibility.|
@@ -66,10 +69,19 @@ All the function descriptions are available in the table below:
 |![image][ref-e]:use()||Simulates a player pressing their use key on the entity.|
 
 [ref-a]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Angle.png
+[ref-b]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Bone.png
+[ref-c]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Complex.png
 [ref-e]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Entity.png
+[ref-xm2]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Matrix2.png
+[ref-m]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Matrix.png
+[ref-xm4]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Matrix4.png
 [ref-n]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Number.png
+[ref-q]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Quaternion.png
 [ref-r]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Array.png
 [ref-s]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-String.png
-[ref-v]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Vector.png
-[ref-xv2]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Vector2.png
 [ref-t]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Table.png
+[ref-xv2]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Vector2.png
+[ref-v]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Vector.png
+[ref-xv4]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Vector4.png
+[ref-xrd]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Ranger.png
+[ref-xwl]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-WireLink.png
