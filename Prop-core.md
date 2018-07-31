@@ -17,8 +17,8 @@ Controls the maximum amount of props spawned for one second. Don't set this too 
 ### Expression 2 API
 All the function descriptions are available in the table below:
 
-|...............Instance.creator...............|.Out.|.Description.|
-|----------------------------------------------|-----|-------------|
+|.........Instance.creator.........|.Out.|.Description.|
+|----------------------------------|-----|-------------|
 |propSpawn(![image][ref-e],![image][ref-a],![image][ref-n])|![image][ref-e]|Rotation, Frozen Spawns a prop with the model of the template entity and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
 |propSpawn(![image][ref-e],![image][ref-n])|![image][ref-e]|Entity template, Frozen Spawns a prop with the model of the template entity. If frozen is `0`, then it will spawn unfrozen.|
 |propSpawn(![image][ref-e],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Position, Rotation, Frozen Spawns a prop with the model of the template entity, at the position denoted by the vector, and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
