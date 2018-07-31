@@ -17,7 +17,7 @@ Controls the maximum amount of props spawned for one second. Don't set this too 
 ### Expression 2 API
 All the function descriptions are available in the table below:
 
-|................Prop core function................|.Out.|.Description.|
+|...............Prop.core.function...............|.Out.|.Description.|
 |--------------------------------------------------|-----|-------------|
 |![image][ref-e]:deparent()||Unparents an entity, so it moves freely again.|
 |![image][ref-e]:parentTo()||Parents one entity to another.|
