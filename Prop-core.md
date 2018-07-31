@@ -17,7 +17,7 @@ Controls the maximum amount of props spawned for one second. Don't set this too 
 ### Expression 2 API
 All the function descriptions are available in the table below:
 
-|...............Prop.core.function...............|.Out.|.Description.|
+|..............Prop.core.function..............|.Out.|.Description.|
 |--------------------------------------------------|-----|-------------|
 |![image][ref-e]:deparent()||Unparents an entity, so it moves freely again.|
 |![image][ref-e]:parentTo()||Parents one entity to another.|
@@ -46,13 +46,13 @@ All the function descriptions are available in the table below:
 |![image][ref-e]:propSetVelocity(![image][ref-v])||Sets the velocity of the prop for the next iteration|
 |![image][ref-e]:propSetVelocityInstant(![image][ref-v])||Sets the initial velocity of the prop|
 |![image][ref-e]:propShadow(![image][ref-n])||Passing 0 disables rendering for the entity's shadow|
-|propSpawn(![image][ref-e],![image][ref-a],![image][ref-n])|![image][ref-e]|Type-Entity.png	Entity template, Rotation, Frozen Spawns a prop with the model of the template entity and rotated to the angle given. If frozen is 0, then it will spawn unfrozen.|
+|propSpawn(![image][ref-e],![image][ref-a],![image][ref-n])|![image][ref-e]|Rotation, Frozen Spawns a prop with the model of the template entity and rotated to the angle given. If frozen is 0, then it will spawn unfrozen.|
 |propSpawn(![image][ref-e],![image][ref-n])|![image][ref-e]|Entity template, Frozen Spawns a prop with the model of the template entity. If frozen is 0, then it will spawn unfrozen.|
-|propSpawn(![image][ref-e],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Type-Entity.png	Entity template, Position, Rotation, Frozen Spawns a prop with the model of the template entity, at the position denoted by the vector, and rotated to the angle given. If frozen is 0, then it will spawn unfrozen.|
+|propSpawn(![image][ref-e],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Position, Rotation, Frozen Spawns a prop with the model of the template entity, at the position denoted by the vector, and rotated to the angle given. If frozen is 0, then it will spawn unfrozen.|
 |propSpawn(![image][ref-e],![image][ref-v],![image][ref-n])|![image][ref-e]|Entity template, Position, Frozen Spawns a prop with the model of the template entity at the position denoted by the vector. If frozen is 0, then it will spawn unfrozen.|
 |propSpawn(![image][ref-s],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Rotation, Frozen Spawns a prop with the model denoted by the string filepath and rotated to the angle given. If frozen is 0, then it will spawn unfrozen.|
 |propSpawn(![image][ref-s],![image][ref-n])|![image][ref-e]|Use the model string or a template entity to spawn a prop. You can set the position and/or the rotation as well. The last number indicates frozen/unfrozen.|
-|propSpawn(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Type-Entity.png	Model path, Position, Rotation, Frozen Spawns a prop with the model denoted by the string file path, at the position denoted by the vector, and rotated to the angle given. If frozen is 0, then it will spawn unfrozen.|
+|propSpawn(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Position, Rotation, Frozen Spawns a prop with the model denoted by the string file path, at the position denoted by the vector, and rotated to the angle given. If frozen is 0, then it will spawn unfrozen.|
 |propSpawn(![image][ref-s],![image][ref-v],![image][ref-n])|![image][ref-e]|Model path, Position, Frozen Spawns a prop with the model denoted by the string filepath at the position denoted by the vector. If frozen is 0, then it will spawn unfrozen.|
 |propSpawnEffect(![image][ref-n])||Set to 1 to enable prop spawn effect, 0 to disable.|
 |propSpawnUndo(![image][ref-n])||Set to 0 to force prop removal on E2 shutdown, and suppress Undo entries for props.|
