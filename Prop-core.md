@@ -4,9 +4,9 @@ anything like creating, deleting, teleporting, angling, gravity, inertia, buoyan
 The data types are general for the E2 chip and you can [find them here](https://github.com/wiremod/wire/wiki/Expression-2#Datatypes)!
 ### Controls
 Convar `sbox_E2_PropCore` controls enable/disable of the extension.  
-`2` : Players can affect their own props  
-`1` : Only admins can use the extensoion  
 `0` : The extension is disabled  
+`1` : Only admins can use the extensoion  
+`2` : Players can affect their own props  
   
 Convar `sbox_E2_maxProps`  
 Controls the maximum amount of props spawned via E2 set this to `-1` to disable the limit.  
