@@ -5,7 +5,7 @@ The data types are general for the E2 chip and you can [find them here](https://
 ### Controls
 Convar `sbox_E2_PropCore` controls enable/disable of the extension.  
 `0` : The extension is disabled  
-`1` : Only admins can use the extensoion  
+`1` : Only admins can use the extension  
 `2` : Players can affect their own props  
   
 Convar `sbox_E2_maxProps`  
