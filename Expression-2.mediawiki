@@ -661,6 +661,8 @@ The only operators available for entities are equal and not equal. In addition, 
 |-
 |E:isPlayer() || [[Type-Number.png]] || Is the entity a player?
 |-
+|E:inGodMode() || [[Type-Number.png]] || Is the player in god mode?
+|-
 |E:isOnFire() || [[Type-Number.png]] || Is the entity on fire?
 |-
 |E:isWeapon() || [[Type-Number.png]] || Is the entity a weapon?
