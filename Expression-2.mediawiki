@@ -1263,8 +1263,8 @@ Like 3 different directions can be expressed as a Vector, the angles of Pitch, Y
 
 ===Table===
 Tables are a way to store variables. You can think of a table as a list of data, where each data is addressed with either a number or a string.
-Tables can contain any datatype, including other tables. There is, however, a max table depth (default 6)
-<br><br>
+Tables can contain any datatype, including other tables.
+
 Assigning one table variable to equal another will make them both refer to the same table. If you want to make a new copy of a table which will thereafter be set and retrieved from independently of the original table, you must use clone().<br>
 
 *[https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index3edb.html#Table-RAM_.28by_Magos_Mechanicus.29 Table-RAM by Magos Mechanicus]
