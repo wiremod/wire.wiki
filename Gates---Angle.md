@@ -1,4 +1,4 @@
-Contents  
+**Contents**  
 
 1 Add  
 2 Clamp (angles)  
@@ -42,7 +42,7 @@ Inputs: 	Type-Number Pitch Yaw Roll
 Outputs: 	Type-Angle Out  
 Description: 	Creates an angle from the inputs Pitch Yaw and Roll.  
 
-**Decompose**
+**Decompose**  
 Inputs: 	Type-Angle A  
 Outputs: 	Type-Number Pitch Yaw Roll  
 Description: 	Outputs the components from A as Pitch Yaw and Roll.  
