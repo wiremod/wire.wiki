@@ -11,7 +11,7 @@
 Gates are the basic building blocks of Wiremod. Because of this, they're the best way to learn how to use Wiremod.
 Assorted gates.
 
-*Options*
+**Options**
 
 *NoCollide* - Makes the gate not collide with the entity its placed on.
 
