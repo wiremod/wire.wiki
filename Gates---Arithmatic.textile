@@ -97,7 +97,7 @@ Description: 	Divides A by B
 Exp
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
-Description: 	Outputs [the number e](https://en.wikipedia.org/wiki/E_%28mathematical_constant%29) to the power of A
+Description: 	Outputs [the number e] "the number e":https://en.wikipedia.org/wiki/E_%28mathematical_constant%29 to the power of A
 
 
 
