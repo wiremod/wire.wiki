@@ -34,50 +34,36 @@ Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
 Description: 	Returns the absolute value of A
 
-
-
 Add
 Inputs: 	Type-Number A B C D E F G H
 Outputs: 	Type-Number Out
 Description: 	Adds the inputs together.
 Any amount of inputs can be used.
 
-
-
 And / Add
 Inputs: 	Type-Number A B
 Outputs: 	Type-Number Out
 Description: 	Outputs 0 if either input is negative or zero. Otherwise, outputs A + B.
-
-
 
 Average
 Inputs: 	Type-Number A B C D E F G H
 Outputs: 	Type-Number Out
 Description: 	Outputs the sum of the inputs divided by the number of inputs
 
-
-
 Ceiling (Round up)
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
 Description: 	Outputs A rounded up to the nearest whole number
-
-
 
 Clamp
 Inputs: 	Type-Number A Min Max
 Outputs: 	Type-Number Out
 Description: 	Clamps A between Min and Max
 
-
-
 Delta
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
 Description: 	Outputs the current value of A minus the previous value of A. This is updated whenever the value of A changes.
-
-
 
 Delta (Rectified)
 Inputs: 	Type-Number A
@@ -85,14 +71,10 @@ Outputs: 	Type-Number Out
 Description: 	Outputs the current value of A minus the value of A at the previous tick.
 Modulo is applied to the output to prevent it from giving values outside the -180 to 180 range
 
-
-
 Divide
 Inputs: 	Type-Number A B
 Outputs: 	Type-Number Out
 Description: 	Divides A by B
-
-
 
 Exp
 Inputs: 	Type-Number A
