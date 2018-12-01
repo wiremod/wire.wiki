@@ -1,29 +1,22 @@
-**Function**: 	Spawns a gate for use with the wire system.
+**Function**: 	Spawns a gate for use with the wire system.  
+**Primary fire**: 	Create/Update Gate.  
+**Secondary fire**: 	Rotate the gate 45 degrees.  
+**Reload**: 	Unparent gate (if parented).  
 
-**Primary fire**: 	Create/Update Gate.
-
-**Secondary fire**: 	Rotate the gate 45 degrees.
-
-**Reload**: 	Unparent gate (if parented).
-
-### Description
+### Description  
 
 Gates are the basic building blocks of Wiremod. Because of this, they're the best way to learn how to use Wiremod.
-Assorted gates.
+Assorted gates.  
 
-**Options**
+**Options**  
 
-*NoCollide* - Makes the gate not collide with the entity its placed on.
+*NoCollide* - Makes the gate not collide with the entity its placed on.  
+*Weld* - Welds the gate on the placed entity.  
+*Parent* - Parents the gate with the entity its placed on.  
+*Spawn angle offset* - Offsets the angle the gate is spawned at.  
+*Number of search results* - The amount of results the search box will show.   
 
-*Weld* - Welds the gate on the placed entity.
-
-*Parent* - Parents the gate with the entity its placed on.
-
-*Spawn angle offset* - Offsets the angle the gate is spawned at.
-
-*Number of search results* - The amount of results the search box will show. 
-
-Categories
+Categories  
 
 [Angle](https://github.com/wiremod/wire/wiki/Gates---Angle)  
 [Arithmetic](https://github.com/wiremod/wire/wiki/Gates---Arithmetic)  
