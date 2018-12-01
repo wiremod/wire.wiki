@@ -25,10 +25,11 @@ Assorted gates.
 
 Categories
 
-[Angle](https://github.com/wiremod/wire/wiki/Gates---Angle)
-[Arithmetic](https://github.com/wiremod/wire/wiki/Gates---Arithmatic)
+[Angle](https://github.com/wiremod/wire/wiki/Gates---Angle)  
+[Arithmetic](https://github.com/wiremod/wire/wiki/Gates---Arithmetic)  
 
 **[To Do:]**  
+
     Array
     Bitwise
     Comparison
