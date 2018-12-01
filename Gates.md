@@ -1,8 +1,3 @@
-[Place Holder info and sanity checks]
-[Copy and Edit Data for clarity or function]
-
-# Gates
-
 **Function**: 	Spawns a gate for use with the wire system.
 
 **Primary fire**: 	Create/Update Gate.
