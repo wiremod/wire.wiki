@@ -1,3 +1,7 @@
+[To Do:]
+- Convert to Markdown, line spacing is off (add two spaces after a line)
+- Bold Ent titles (**title**)
+
 Contents
 
 1 Add
