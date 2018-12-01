@@ -133,7 +133,7 @@ Description: 	Outputs 1 divided by A
 Log
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
-Description: 	Outputs "the logarithm to the base e":(https://en.wikipedia.org/wiki/Natural_logarithm) of A
+Description: 	Outputs "the logarithm to the base e":https://en.wikipedia.org/wiki/Natural_logarithm of A
 
 Log 10
 Inputs: 	Type-Number A
@@ -170,6 +170,7 @@ Random
 Inputs: 	Type-Number A B
 Outputs: 	Type-Number Out
 Description: 	Outputs a random number between A and B every tick
+
 Round
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
@@ -186,7 +187,7 @@ Outputs 1 when A is greater than 0
 Square Root
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
-Description: 	Outputs the "square root":(https://en.wikipedia.org/wiki/Square_root) of A
+Description: 	Outputs the "square root":https://en.wikipedia.org/wiki/Square_root of A
 
 Subtract
 Inputs: 	Type-Number A B
