@@ -26,9 +26,9 @@ Assorted gates.
 Categories
 
 [Angle](https://github.com/wiremod/wire/wiki/Gates---Angle)
+[Arithmetic](https://github.com/wiremod/wire/wiki/Gates---Arithmatic)
 
-    [To Do:]
-    Arithmetic
+**[To Do:]**  
     Array
     Bitwise
     Comparison
