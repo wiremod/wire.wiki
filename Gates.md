@@ -8,21 +8,24 @@ Wiremod Gates
 
 [Copy-Pasta from Old Wiki Info]
 
-**MD Test Test**
+**MD Bold*
 
 Code Block:
 
-```Code:
+```
+Code:
   Code
   Code
     Halt Catch fire
     return
   Code
-Code```
+Code
+```
 
 > Quote
 
-Table
+Table?
+
 
 
 
