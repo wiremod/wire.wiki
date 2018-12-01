@@ -77,79 +77,57 @@ Outputs: 	Type-Angle Out
 Description: 	Outputs A.
 Useful for organizing your wiring.
 
+**Inequal**  
+Inputs: 	Type-Angle A B  
+Outputs: 	Type-Number Out  
+Description: 	Outputs 0 when inputs A and B are equal, 1 when they are unequal.  
 
+**Multiplication**
+Inputs: 	Type-Angle A B  
+Outputs: 	Type-Angle Out  
+Description: 	Multiplies angle A and B  
 
-Inequal
-Inputs: 	Type-Angle A B
-Outputs: 	Type-Number Out
-Description: 	Outputs 0 when inputs A and B are equal, 1 when they are unequal.
+**Multiplication (Components)**
+Inputs: 	Type-Angle A B  
+Outputs: 	Type-Angle Out  
+Description: 	Multiplies the components of angle A and B.  
 
+**Negate**  
+Inputs: 	Type-Angle A  
+Outputs: 	Type-Angle Out  
+Description: 	Negates angle A.  
 
+**Normalize**  
+Inputs: 	Type-Angle A  
+Outputs: 	Type-Angle Out  
+Description: 	Normalizes angle A.  
 
-Multiplication
-Inputs: 	Type-Angle A B
-Outputs: 	Type-Angle Out
-Description: 	Multiplies angle A and B
+**Round**  
+Inputs: 	Type-Angle A  
+Outputs: 	Type-Angle Out  
+Description: 	Rounds angle A to integers.  
 
+**Select**
+Inputs: 	Type-Number Select Type-Angle A B C D E F G H  
+Outputs: 	Type-Angle Out  
+Description: 	Outputs the selected angle.  
 
+**Shift Component Left**  
+Inputs: 	Type-Angle A  
+Outputs: 	Type-Angle Out  
+Description: 	Outputs the components shifted left; Pitch = Yaw , Yaw = Roll and Roll = Pitch.  
 
-Multiplication (Components)
-Inputs: 	Type-Angle A B
-Outputs: 	Type-Angle Out
-Description: 	Multiplies the components of angle A and B.
+**Shift Component Right**  
+Inputs: 	Type-Angle A  
+Outputs: 	Type-Angle Out  
+Description: 	Outputs the components shifted right; Pitch = Roll , Yaw = Pitch and Roll = Yaw.  
 
+**Subtraction**
+Inputs: 	Type-Angle A B  
+Outputs: 	Type-Angle Out  
+Description: 	Subtracts angle B from A.  
 
-
-Negate
-Inputs: 	Type-Angle A
-Outputs: 	Type-Angle Out
-Description: 	Negates angle A.
-
-
-
-Normalize
-Inputs: 	Type-Angle A
-Outputs: 	Type-Angle Out
-Description: 	Normalizes angle A.
-
-
-
-Round
-Inputs: 	Type-Angle A
-Outputs: 	Type-Angle Out
-Description: 	Rounds angle A to integers.
-
-
-
-Select
-Inputs: 	Type-Number Select Type-Angle A B C D E F G H
-Outputs: 	Type-Angle Out
-Description: 	Outputs the selected angle.
-
-
-
-Shift Component Left
-Inputs: 	Type-Angle A
-Outputs: 	Type-Angle Out
-Description: 	Outputs the components shifted left; Pitch = Yaw , Yaw = Roll and Roll = Pitch.
-
-
-
-Shift Component Right
-Inputs: 	Type-Angle A
-Outputs: 	Type-Angle Out
-Description: 	Outputs the components shifted right; Pitch = Roll , Yaw = Pitch and Roll = Yaw.
-
-
-
-Subtraction
-Inputs: 	Type-Angle A B
-Outputs: 	Type-Angle Out
-Description: 	Subtracts angle B from A.
-
-
-
-To String
-Inputs: 	Type-Angle A
-Outputs: 	Type-String Out
-Description: 	Outputs the angle as a string, "[ Pitch , Yaw , Roll ]".
+**To String**
+Inputs: 	Type-Angle A  
+Outputs: 	Type-String Out  
+Description: 	Outputs the angle as a string, "[ Pitch , Yaw , Roll ]".  
