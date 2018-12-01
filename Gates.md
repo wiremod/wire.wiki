@@ -1,15 +1,17 @@
 [Place Holder info and sanity checks]
 [Copy and Edit Data for clarity or function]
 
-**Wiremod Gates**
-***
+# Gates
 
-Function: 	Spawns a gate for use with the wire system.
-Primary fire: 	Create/Update Gate.
-Secondary fire: 	Rotate the gate 45 degrees.
-Reload: 	Unparent gate (if parented).
+**Function**: 	Spawns a gate for use with the wire system.
 
-*Description*
+**Primary fire**: 	Create/Update Gate.
+
+**Secondary fire**: 	Rotate the gate 45 degrees.
+
+**Reload**: 	Unparent gate (if parented).
+
+### Description
 
 Gates are the basic building blocks of Wiremod. Because of this, they're the best way to learn how to use Wiremod.
 Assorted gates.
