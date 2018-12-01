@@ -21,7 +21,7 @@ Categories
 [Angle](https://github.com/wiremod/wire/wiki/Gates---Angle)  
 [Arithmetic](https://github.com/wiremod/wire/wiki/Gates---Arithmetic)  
 
-**[To Do:]**  
+**[Next Below]**  
 
     Array
     Bitwise
@@ -44,3 +44,8 @@ The search box can be helpful for finding a specific gate if you know what it's 
 If your gate system is a mess, color coding your gates with the color tool can help. 
 Alternatively you can use the wire Name tool. Also try to right click with the Wire tool 
 when wiring to neatly arrange the wires on your circuit board.
+
+**[TO DO]**
+- Extract the Types Images for each item
+-- Use Find/Replace to change them all at once 
+- Update Current Page with images
