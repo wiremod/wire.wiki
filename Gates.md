@@ -1,5 +1,5 @@
-
 [Place Holder info and sanity checks]
+
 
 Wiremod Gates
 ***
@@ -12,13 +12,13 @@ Wiremod Gates
 
 Code Block:
 
-`Code:`
-  `Code`
-  `Code`
-    `Halt Catch fire`
-    `return`
-  `Code`
-`Code`
+```Code:
+  Code
+  Code
+    Halt Catch fire
+    return
+  Code
+Code```
 
 > Quote
 
