@@ -97,23 +97,17 @@ Description: 	Divides A by B
 Exp
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
-Description: 	Outputs [the number e] "the number e":https://en.wikipedia.org/wiki/E_%28mathematical_constant%29 to the power of A
-
-
+Description: 	Outputs "the number e":https://en.wikipedia.org/wiki/E_%28mathematical_constant%29 to the power of A
 
 Exponential Powers
 Inputs: 	Type-Number A B
 Outputs: 	Type-Number Out
 Description: 	Outputs A to the power of B
 
-
-
 Floor (Round down)
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
 Description: 	Outputs A rounded down to the nearest whole number
-
-
 
 Identity (No change)
 Inputs: 	Type-Number A
@@ -121,70 +115,50 @@ Outputs: 	Type-Number Out
 Description: 	Outputs A.
 Useful for organizing your wiring
 
-
-
 Increment
 Inputs: 	Type-Number A Clk Reset
 Outputs: 	Type-Number Out
 Description: 	Stores a number in memory, and always outputs that number. On the rising edge of Clk, A is added to the stored number. On the rising edge of Reset, the stored number is reset to 0.
-
-
 
 Increment/Decrement
 Inputs: 	Type-Number A Increment Decrement Reset
 Outputs: 	Type-Number Out
 Description: 	Like Increment, but Clk is renamed to Increment, and Decrement is added. On the rising edge of Decrement, A is subtracted from the stored number.
 
-
-
 Inverse
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
 Description: 	Outputs 1 divided by A
 
-
-
 Log
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
-Description: 	Outputs [the logarithm to the base e](https://en.wikipedia.org/wiki/Natural_logarithm) of A
-
-
+Description: 	Outputs "the logarithm to the base e":(https://en.wikipedia.org/wiki/Natural_logarithm) of A
 
 Log 10
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
 Description: 	Outputs the logarithm to the base 10 of A
 
-
-
 Modulo
 Inputs: 	Type-Number A B
 Outputs: 	Type-Number Out
 Description: 	Outputs the remainder of A divided by B. Note: this can be negative if A is negative.
-
-
 
 Multiply
 Inputs: 	Type-Number A B C D E F G H
 Outputs: 	Type-Number Out
 Description: 	Multiplies all its inputs. You don't need to wire all the inputs if you don't need them.
 
-
-
 Negate
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
 Description: 	Outputs A negated. (For example, 5 negated is -5. -2 negated is 2.
 
-
-
 Pi
 Inputs: 	None
 Outputs: 	Type-Number Out
 Description: 	Outputs Pi (3.14159...)
-
-
 
 Percent
 Inputs: 	Type-Number Value Max
@@ -192,20 +166,14 @@ Outputs: 	Type-Number Out
 Description: 	Outputs what percentage Value is of Max. For example, 20 is 50% of 40, so this would output 50 if Value was 20 and Max was 40.
 
 
-
 Random
 Inputs: 	Type-Number A B
 Outputs: 	Type-Number Out
 Description: 	Outputs a random number between A and B every tick
-
-
-
 Round
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
 Description: 	Outputs A rounded to the nearest whole number
-
-
 
 Sign
 Inputs: 	Type-Number A
@@ -218,7 +186,7 @@ Outputs 1 when A is greater than 0
 Square Root
 Inputs: 	Type-Number A
 Outputs: 	Type-Number Out
-Description: 	Outputs the [square root](https://en.wikipedia.org/wiki/Square_root) of A
+Description: 	Outputs the "square root":(https://en.wikipedia.org/wiki/Square_root) of A
 
 Subtract
 Inputs: 	Type-Number A B
