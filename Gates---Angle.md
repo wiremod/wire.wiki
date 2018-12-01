@@ -1,7 +1,3 @@
-[To Do:]
-- Convert to Markdown, line spacing is off (add two spaces after a line)
-- Bold Ent titles (**title**)
-
 Contents  
 
 1 Add  
@@ -72,10 +68,10 @@ Outputs: 	Type-Number Out
 Description: 	Outputs 1 when inputs A and B are equal, 0 when they are unequal.  
 
 **Identity**  
-Inputs: 	Type-Angle A
-Outputs: 	Type-Angle Out
-Description: 	Outputs A.
-Useful for organizing your wiring.
+Inputs: 	Type-Angle A  
+Outputs: 	Type-Angle Out  
+Description: 	Outputs A.  
+Useful for organizing your wiring.  
 
 **Inequal**  
 Inputs: 	Type-Angle A B  
@@ -107,7 +103,7 @@ Inputs: 	Type-Angle A
 Outputs: 	Type-Angle Out  
 Description: 	Rounds angle A to integers.  
 
-**Select**
+**Select**  
 Inputs: 	Type-Number Select Type-Angle A B C D E F G H  
 Outputs: 	Type-Angle Out  
 Description: 	Outputs the selected angle.  
@@ -122,7 +118,7 @@ Inputs: 	Type-Angle A
 Outputs: 	Type-Angle Out  
 Description: 	Outputs the components shifted right; Pitch = Roll , Yaw = Pitch and Roll = Yaw.  
 
-**Subtraction**
+**Subtraction**  
 Inputs: 	Type-Angle A B  
 Outputs: 	Type-Angle Out  
 Description: 	Subtracts angle B from A.  
