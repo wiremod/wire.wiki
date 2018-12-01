@@ -47,12 +47,12 @@ Inputs: 	Type-Angle A
 Outputs: 	Type-Number Pitch Yaw Roll  
 Description: 	Outputs the components from A as Pitch Yaw and Roll.  
 
-**Delta**
+**Delta**  
 Inputs: 	Type-Angle A  
 Outputs: 	Type-Angle Out  
 Description: 	Outputs the current value of A minus the value of A at the previous tick.  
 
-**Direction (Forward, Up, Right)**
+**Direction (Forward, Up, Right)**  
 Inputs: 	Type-Angle A  
 Outputs: 	Type-Vector Forward Up Right  
 Description: 	Outputs 3 directional vectors representing the angle components.  
@@ -78,12 +78,12 @@ Inputs: 	Type-Angle A B
 Outputs: 	Type-Number Out  
 Description: 	Outputs 0 when inputs A and B are equal, 1 when they are unequal.  
 
-**Multiplication**
+**Multiplication**  
 Inputs: 	Type-Angle A B  
 Outputs: 	Type-Angle Out  
 Description: 	Multiplies angle A and B  
 
-**Multiplication (Components)**
+**Multiplication (Components)**  
 Inputs: 	Type-Angle A B  
 Outputs: 	Type-Angle Out  
 Description: 	Multiplies the components of angle A and B.  
@@ -123,7 +123,7 @@ Inputs: 	Type-Angle A B
 Outputs: 	Type-Angle Out  
 Description: 	Subtracts angle B from A.  
 
-**To String**
+**To String**  
 Inputs: 	Type-Angle A  
 Outputs: 	Type-String Out  
 Description: 	Outputs the angle as a string, "[ Pitch , Yaw , Roll ]".  
