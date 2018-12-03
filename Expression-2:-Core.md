@@ -5,8 +5,8 @@
 | duped()        | ![Number](Type-Number.png "Number") | Returns `1` if the expression was duplicated                  |
 | dupefinished() | ![Number](Type-Number.png "Number") | Returns `1` when the contraption has finished duping. (Only triggers on Adv Duplicator, not the normal duplicator) |
 | inputClk()     | ![Number](Type-Number.png "Number") | Returns `1` if the expression was triggered by an input       |
-| reset()        | None | Reset the expression itself as if it was just spawned, stops execution |
-| exit()        | None | Stops the execution of any code after it                    |
+| reset()        |  | Reset the expression itself as if it was just spawned, stops execution |
+| exit()        |  | Stops the execution of any code after it                    |
 | runOnLast(![Number](Type-Number.png "Number"))  | ![Number](Type-Number.png "Number") | Returns `1` if it is being called on the last execution of the expression gate before it is removed or reset. This execution must be requested with the `runOnLast(1)` command. |
 | last()        | ![Number](Type-Number.png "Number") | Returns `1` if this is the last execution.                  |
 | removing()        | ![Number](Type-Number.png "Number") | Returns `1` if this is the `last()` execution and caused by the entity being removed. |
