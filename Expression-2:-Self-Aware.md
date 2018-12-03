@@ -2,7 +2,7 @@
 
 With entity() you can use Entity-Support to get all the data from the expression-entity. With concmd() you can execute console commands.
 
-Also, the chip has the ability to force itself. Forces aren't dispersed over a certain amount of time, all forces applied to an object within a tick are added up and then applied to the object. Force commands are best used with runOnTick(N) because you won't end up applying more than 1 force per tick and it is easier to do things like defy gravity.
+Also, the chip has the ability to force itself. Forces aren't dispersed over a certain amount of time, all forces applied to an object within a tick are added up and then applied to the object. Force commands are best used with runOnTick(![Number](Type-Number.png "Number")) because you won't end up applying more than 1 force per tick and it is easier to do things like defy gravity.
 
 | ...............Function...............       | Returns                             | Description                                                 |
 | -------------- |:-----------------------------------:| ----------------------------------------------------------- |
@@ -20,7 +20,7 @@ Also, the chip has the ability to force itself. Forces aren't dispersed over a c
 | ioGetInput*(![String](Type-String.png "Number"))        | **\*** | Get the value of the input ![String](Type-String.png "Number") of the `E2`.      |
 | ![Entity](Type-Entity.png "Entity"):getName()        | ![String](Type-String.png "Number") | Returns the name of the `E2` ![Entity](Type-Entity.png "Entity").          |
 | setName(![String](Type-String.png "Number"))       |  | Returns `1` if the expression was duplicated                  |
-| changed(*)       | ![Vector](Type-Vector.png "Number") | Checks if the value or variable was changed. Accepts any type except table and array.It detects changes by checking whether it was called with a different parameter at the same point in the last execution. Multiple calls to changed() in the _same_ execution are independent of each other. Note: Put changed(*) first in an `IF` `AND` statement or keep it out of conditional statements all together as changed(*) will silently fail if it was not called the previous execution. |
+| changed(*)       | ![Number](Type-Number.png "Number") | Checks if the value or variable was changed. Accepts any type except table and array.It detects changes by checking whether it was called with a different parameter at the same point in the last execution. Multiple calls to changed() in the _same_ execution are independent of each other. Note: Put changed(*) first in an `IF` `AND` statement or keep it out of conditional statements all together as changed(*) will silently fail if it was not called the previous execution. |
 | select(![Number](Type-Number.png "Number"),*,...)  | * | Returns the ![Number](Type-Number.png "Number")-th value given after the index, *'s zero element otherwise. If you mix types, the behaviour is undefined.  |
 | hash()        | ![Number](Type-Number.png "Number") | Returns a numerical hash using the code of the `E2` itself (Including comments). |
 | hash(![String](Type-String.png "Number"))        | ![Number](Type-Number.png "Number") | Returns a numerical hash using the string specified. |
