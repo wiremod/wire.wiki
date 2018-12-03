@@ -4,7 +4,7 @@ With entity() you can use Entity-Support to get all the data from the expression
 
 Also, the chip has the ability to force itself. Forces aren't dispersed over a certain amount of time, all forces applied to an object within a tick are added up and then applied to the object. Force commands are best used with runOnTick(N) because you won't end up applying more than 1 force per tick and it is easier to do things like defy gravity.
 
-| .......Function.......       | Returns                             | Description                                                 |
+| ...........Function...........       | Returns                             | Description                                                 |
 | -------------- |:-----------------------------------:| ----------------------------------------------------------- |
 | entity()        | ![Entity](Type-Entity.png "Entity") | Gets the entity of the expression            |
 | concmd(![String](Type-String.png "Number"))        | ![Number](Type-Number.png "Number") | Takes a string and executes it in the console. Returns 1 if it succeeded and 0 if it failed. The client must enable this in the console with "wire_expression2_concmd 1". "wire_expression2_concmd_whitelist" allows you to choose which commands can be used. |
