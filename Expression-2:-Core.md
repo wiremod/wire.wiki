@@ -11,7 +11,7 @@
 | last()        | ![Number](Type-Number.png "Number") | Returns `1` if this is the last execution.                  |
 | removing()        | ![Number](Type-Number.png "Number") | Returns `1` if this is the `last()` execution and caused by the entity being removed. |
 | ops()        | ![Number](Type-Number.png "Number") | Returns how many ops are used every execution on average |
-| cpuUsage()        | ![Number](Type-Number.png "Number") | 	Returns the average cpu usage in seconds. Multiply it by 1000000 to get the same number you see in E2's overlay text. |
+| cpuUsage()        | ![Number](Type-Number.png "Number") | 	Returns the average cpu usage in seconds. Multiply it by `1000000` to get the same number you see in `E2`'s overlay text. |
 | opcounter()        | ![Number](Type-Number.png "Number") | Returns how many `ops` have been used so far in this execution plus the amount of hard quota used |
 | minquota()        | ![Number](Type-Number.png "Number") | The ops left before soft quota is used up |
 | maxquota()        | ![Number](Type-Number.png "Number") | The ops left before hard quota is exceeded and the expression shuts down |
