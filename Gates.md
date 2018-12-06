@@ -20,10 +20,10 @@ Categories
 
 [Angle](https://github.com/wiremod/wire/wiki/Gates---Angle)  
 [Arithmetic](https://github.com/wiremod/wire/wiki/Gates---Arithmetic)  
+[Array](https://github.com/wiremod/wire/wiki/Gates---Array)  
 
 **[Next Below]**  
-
-    Array
+   
     Bitwise
     Comparison
     Entity
