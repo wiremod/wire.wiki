@@ -24,7 +24,8 @@ Categories
 [Bitwise](https://github.com/wiremod/wire/wiki/Gates---Bitwise)  
 
 **[Next Below]**  
-    Comparison
+
+    Comparison  
     Entity
     Logic
     Memory
