@@ -2052,6 +2052,46 @@ The following functions allow you to get various information about the server, s
 
 : {{tip|To get a list of all possible parameters for maxOfType(), open the console and type "find sbox_max".  If you need "sbox_maxragdolls", you can simply pass "ragdolls" in the function.}} 
 
+=== Connected Entities ===
+
+The following keywords can be used to filter connection types. If multiple keywords are used at the same time connections that match any of the filters will be filtered. Prefixing any of the keywords (except '''All''') with '''-''' or '''!''' will negate the filter
+
+{|style="background:#E6E6FA"
+!align="left" width="150"| Filter
+!align="left" width="1000"| Description
+|-
+|'''all''' / '''.''' || Filters all connected entities
+|-
+|-
+|'''parented''' / '''parents''' / '''parent''' || Filters all entities that are connected by parenting
+|-
+|-
+|'''constraints''' / '''constraint''' || Filters all entities that are connected by constraints
+|-
+|-
+|'''wires''' / '''wire''' || Filters all entities that are connected by wiring
+|-
+|-
+|Constraint Type - e.g '''weld''', '''axis''' || Filters all entities that are connected by a constraint of the given type
+|-
+}
+
+The following functions get information about entities based on connections
+
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+
+|E:getConnectedEntities() || [[Type-Array.png]] || Returns an '''array''' containing all entities directly or indirectly connected to ''E''
+|-
+|-
+|E:getConnectedEntities(...) || [[Type-Array.png]] || Returns an '''array''' containing all entities directly or indirectly connected to ''E'' which has a connection type in the filter ''...''
+|-
+|-
+|E:getConnectedEntities(R) || [[Type-Array.png]] || Returns an '''array''' containing all entities directly or indirectly connected to ''E'' which has a connection type in the filter ''R''
+|-
+|}
 === Constraint ===
 
 The following functions get information about entities based on constraints
@@ -2062,8 +2102,6 @@ The following functions get information about entities based on constraints
 !align="left" width="1000"| Description
 |-
 |E:children() || [[Type-Array.png]] || Returns an '''array''' containing all the children of the entity - that is, every entity whose parent is this entity.
-|-
-|E:getConnectedEntities() || [[Type-Array.png]] || Returns an '''array''' containing all entities directly or indirectly connected to ''E''
 |-
 |-
 |E:getConstraints() || [[Type-Array.png]] || Returns an '''array''' with all entities directly or indirectly constrained to ''E'', except ''E'' itself.
