@@ -2082,7 +2082,7 @@ The following functions get information about entities based on connections
 !align="left" width="150"| Function
 !align="left" width="60"| Returns
 !align="left" width="1000"| Description
-
+|-
 |E:getConnectedEntities() || [[Type-Array.png]] || Returns an '''array''' containing all entities directly or indirectly connected to ''E''
 |-
 |-
