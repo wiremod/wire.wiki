@@ -22,10 +22,10 @@ Categories
 [Arithmetic](https://github.com/wiremod/wire/wiki/Gates---Arithmetic)  
 [Array](https://github.com/wiremod/wire/wiki/Gates---Array)  
 [Bitwise](https://github.com/wiremod/wire/wiki/Gates---Bitwise)  
+[Comparison](https://github.com/wiremod/wire/wiki/Gates---Comparison)  
 
 **[Next Below]**  
 
-    Comparison  
     Entity
     Logic
     Memory
