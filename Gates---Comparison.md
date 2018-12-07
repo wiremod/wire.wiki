@@ -1,4 +1,4 @@
-As the title suggests these gates perform a comparison between two values then output either a 1 or a 0  
+As the title suggests these gates perform a comparison between two values then output either a 1 or a 0
 depending on the result of the comparison.  
 
 **Contents**  
