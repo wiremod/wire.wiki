@@ -23,8 +23,8 @@
 21 To String  
 
 **Add**  
-Inputs: 	Type-Angle A B C D E F G H  
-Outputs: 	Type-Angle Out  
+Inputs: 	![Angle](Type-Angle.png "Angle") A B C D E F G H  
+Outputs: 	![Angle](Type-Angle.png "Angle") Out  
 Description: 	Adds the inputs together.  
 
 **Clamp (angles)**  
