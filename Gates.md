@@ -24,10 +24,10 @@ Categories
 [Bitwise](https://github.com/wiremod/wire/wiki/Gates---Bitwise)  
 [Comparison](https://github.com/wiremod/wire/wiki/Gates---Comparison)  
 [Entity](https://github.com/wiremod/wire/wiki/Gates---Entity) >> **In Progress!**
+[Logic](https://github.com/wiremod/wire/wiki/Gates---Logic)  
 
 **[Next Below]**  
 
-    Logic
     Memory
     Rangerdata
     Selection
