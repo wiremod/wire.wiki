@@ -51,6 +51,9 @@ when wiring to neatly arrange the wires on your circuit board.
 - Replace related text with .png files
 
 **Testing**  
-
+- Image Type References Here
 - Number ![Number](Type-Number.png "Number")  
-- Angle ![Angle](Type-Angle.png "Angle")
+- Angle ![Angle](Type-Angle.png "Angle")  
+- Vector2 ![Vector](Type-Vector2.png "Vector)  
+- Vector ![Vector](Type-Vector.png "Vector)  
+- Vector4 ![Vector](Type-Vector4.png "Vector)  
