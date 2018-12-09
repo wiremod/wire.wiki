@@ -50,6 +50,7 @@ when wiring to neatly arrange the wires on your circuit board.
 -- Use Find/Replace to change them all at once ("Type-Angle" to image Ref)
 - Update Current Pages with the types images from old wiki (possible?)
 
-**Testing**
-(Type-Number.png "Number")  
-(Type-Angle.png "Angle")
+**Testing**  
+
+![Number](Type-Number.png "Number")
+![Angle](Type-Angle.png "Angle")
