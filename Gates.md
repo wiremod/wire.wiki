@@ -23,10 +23,10 @@ Categories
 [Array](https://github.com/wiremod/wire/wiki/Gates---Array)  
 [Bitwise](https://github.com/wiremod/wire/wiki/Gates---Bitwise)  
 [Comparison](https://github.com/wiremod/wire/wiki/Gates---Comparison)  
+[Entity](https://github.com/wiremod/wire/wiki/Gates---Entity) >> **In Progress!**
 
 **[Next Below]**  
 
-    Entity
     Logic
     Memory
     Rangerdata
