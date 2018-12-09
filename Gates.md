@@ -48,9 +48,9 @@ when wiring to neatly arrange the wires on your circuit board.
 **[TO DO]**
 - Extract the Types Images for each item
 -- Use Find/Replace to change them all at once ("Type-Angle" to image Ref)
-- Update Current Pages with the types images from old wiki (possible?)
+- Replace related text with .png files
 
 **Testing**  
 
-![Number](Type-Number.png "Number")
-![Angle](Type-Angle.png "Angle")
+- Number ![Number](Type-Number.png "Number")  
+- Angle ![Angle](Type-Angle.png "Angle")
