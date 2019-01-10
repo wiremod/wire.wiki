@@ -16,7 +16,7 @@ Assorted gates.
 *Spawn angle offset* - Offsets the angle the gate is spawned at.  
 *Number of search results* - The amount of results the search box will show.   
 
-Categories  
+**Categories**  
 
 [Angle](https://github.com/wiremod/wire/wiki/Gates---Angle)  
 [Arithmetic](https://github.com/wiremod/wire/wiki/Gates---Arithmetic)  
@@ -25,10 +25,10 @@ Categories
 [Comparison](https://github.com/wiremod/wire/wiki/Gates---Comparison)  
 [Entity](https://github.com/wiremod/wire/wiki/Gates---Entity) >> **In Progress!**  
 [Logic](https://github.com/wiremod/wire/wiki/Gates---Logic)  
+[Memory](https://github.com/wiremod/wire/wiki/Gates---Memory)
 
 **[Next Below]**  
 
-    Memory
     Rangerdata
     Selection
     String
