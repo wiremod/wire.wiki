@@ -215,7 +215,7 @@ Expression2 uses several datatypes and to keep the wiki at a reasonable size we 
 !align="left" width="*"| Shorthand
 !align="left" width="150"| Datatype
 |-
-|[[Type-Number.png]] || [[#Number|Number]]
+|[[Type-Number.png]] || [Number](#Number)
 |-
 |[[Type-Vector2.png]] / [[Type-Vector.png]] / [[Type-Vector4.png]] || [[#Vector|2D / 3D / 4D Vector]]
 |-
