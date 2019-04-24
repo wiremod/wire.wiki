@@ -777,8 +777,7 @@ Vectors are now properly implemented in the Expression 2, which means that they 
 
 2D and 4D vectors are also supported by E2. These include all the standard functions of 3D vectors listed here. If you're doing 2D vector operations, you can now do things much more efficiently. 4D vectors work in conjunction with matrices, and can be used as homogeneous representations of 3D vectors.
 
-Operational functions can be used between numbers and vectors, e.g. N*V. Note that operations cannot be performed between two vectors of different size, for example multiplication between a 2D and a 3D vector.
-
+Operational functions can be used between numbers and vectors, e.g. N*V. Note that operations cannot be performed between two vectors of different size, for example multiplication between a 2D and a 3D vector. Though, you can still use operators on vectors of the same size. For example, subtracting <code>vec(1,2,3)</code> from <code>vec(4,3,2)</code> equals <code>vec(3,1,-1)</code>.
 ====2D Vector Commands====
 Functions specific to 2D vectors
 {|style="background:#E6E6FA"
