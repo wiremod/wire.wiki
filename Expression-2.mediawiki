@@ -717,7 +717,7 @@ The only operators available for entities are equal and not equal. In addition, 
 |-
 |E:keyTurnRight() || [[Type-Number.png]] || Is the player pressing their turn right key?
 |-
-|E:keyPressed( S ) || [[Type-Number.png]] || Is the player pressing the specified key? List of keys here: http://wiki.garrysmod.com/page/Enums/KEY You don't need to write "KEY_", and they're case insensitive.
+|E:keyPressed( S ) || [[Type-Number.png]] || Is the player pressing the specified key? List of keys here: http://wiki.garrysmod.com/page/Enums/KEY There is also the mouse keys ("mouse_left", "mouse_right", "mouse_middle", "mouse_4", "mouse_5", "mouse_wheel_up", and "mouse_wheel_down".) You don't need to write "KEY_", and they're case insensitive.
 |-
 |E:isTyping() || [[Type-Number.png]] || Is the player typing a message in chat?
 |-
