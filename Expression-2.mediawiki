@@ -482,7 +482,7 @@ Create a string by wrapping the text in quotation marks, for example; "text goes
 |-
 |N:toString(N) || [[Type-String.png]] || Formats a number as a string, using argument 2 as the base. i.e. using 16 for base would convert the number to hex.
 |-
-|toChar(N) || [[Type-String.png]] || Returns a one-character string from its [http://en.wikipedia.org/wiki/ASCII ASCII code], where 32 = argument 1 = 255. An empty string is returned for numbers outside that range.
+|toChar(N) || [[Type-String.png]] || Returns a one-character string from its [http://en.wikipedia.org/wiki/ASCII ASCII code], where 32 <= argument 1 <= 255. An empty string is returned for numbers outside that range.
 |-
 |toByte(S) || [[Type-Number.png]] || Returns the ASCII code of the 1st character in the string
 |-
