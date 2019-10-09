@@ -23,7 +23,7 @@
 *Indexes start at 1 and end at the max number of objects (300 by default). If you try to create an object with an index outside this range, the index will be clamped. This means if you create an object with index 0, it will change to index 1.
 * [[Expression2_Graphics_Processor:Examples|EGP Examples]]
 * To use EGP HUDs, draw whatever to one, and then click Use on it to activate it. EGP HUDs also have an input to toggle between the 0-512/Your screen's res modes.
-* Valid fonts are
+* egpFont allows any loaded fonts, previously this was the whitelist, which may be useful as guideline:
 ** WireGPU_ConsoleFont
 ** Coolvetica
 ** Arial
@@ -33,6 +33,7 @@
 ** Times New Roman
 ** ChatFont
 ** Marlett
+** Roboto
 
 ===Description===
 The EGP screen uses Expression 2 to draw. This makes it much easier to code than GPU, but less powerful. It beats GPU at quickly and easily making cool-looking menus, but it is virtually impossible to make any kind of games which is possible with the GPU, because of the limitations. If you're the owner of the server, however, you can raise the limit at the cost of possible lag or abuse.
