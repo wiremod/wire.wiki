@@ -68,20 +68,20 @@ All the function descriptions are available in the table below:
 |`seatSpawn`(![image][ref-s],![image][ref-n])|![image][ref-e]|Model path, Frozen Spawns a prop with the model denoted by the string filepath. If frozen is `0`, then it will spawn unfrozen.|
 |`seatSpawn`(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Frozen Spawns a prop with the model denoted by the string filepath. If frozen is `0`, then it will spawn unfrozen.|
 
-[ref-a]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-a.png
-[ref-b]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-b.png
-[ref-c]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-c.png
-[ref-e]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-e.png
-[ref-xm2]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-xm2.png
-[ref-m]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-m.png
-[ref-xm4]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-xm4.png
-[ref-n]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-n.png
-[ref-q]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-q.png
-[ref-r]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-r.png
-[ref-s]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-s.png
-[ref-t]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-t.png
-[ref-xv2]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-xv2.png
-[ref-v]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-v.png
-[ref-xv4]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-xv4.png
-[ref-xrd]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-xrd.png
-[ref-xwl]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-xwl.png
+[ref-a]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Angle.png
+[ref-b]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Bone.png
+[ref-c]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-ComplexNumber.png
+[ref-e]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Entity.png
+[ref-xm2]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Matrix2.png
+[ref-m]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Matrix.png
+[ref-xm4]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Matrix4.png
+[ref-n]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Number.png
+[ref-q]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Quaternion.png
+[ref-r]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Array.png
+[ref-s]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-String.png
+[ref-t]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Table.png
+[ref-xv2]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Vector2.png
+[ref-v]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Vector.png
+[ref-xv4]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Vector4.png
+[ref-xrd]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-RangerData.png
+[ref-xwl]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-WireLink.png
