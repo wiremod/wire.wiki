@@ -17,15 +17,26 @@ Controls the maximum amount of props spawned for one second. Don't set this too 
 ### Expression 2 API
 All the function descriptions are available in the table below:
 
-|              Prop core function              | Out | Description |
+|         Instance creator         | Out | Description |
+|----------------------------------|-----|-------------|
+|`propSpawn`(![image][ref-e],![image][ref-a],![image][ref-n])|![image][ref-e]|Rotation, Frozen Spawns a prop with the model of the template entity and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
+|`propSpawn`(![image][ref-e],![image][ref-n])|![image][ref-e]|Entity template, Frozen Spawns a prop with the model of the template entity. If frozen is `0`, then it will spawn unfrozen.|
+|`propSpawn`(![image][ref-e],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Position, Rotation, Frozen Spawns a prop with the model of the template entity, at the position denoted by the vector, and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
+|`propSpawn`(![image][ref-e],![image][ref-v],![image][ref-n])|![image][ref-e]|Entity template, Position, Frozen Spawns a prop with the model of the template entity at the position denoted by the vector. If frozen is `0`, then it will spawn unfrozen.|
+|`propSpawn`(![image][ref-s],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Rotation, Frozen Spawns a prop with the model denoted by the string filepath and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
+|`propSpawn`(![image][ref-s],![image][ref-n])|![image][ref-e]|Use the model string or a template entity to spawn a prop. You can set the position and/or the rotation as well. The last number indicates frozen/unfrozen.|
+|`propSpawn`(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Position, Rotation, Frozen Spawns a prop with the model denoted by the string file path, at the position denoted by the vector, and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
+|`propSpawn`(![image][ref-s],![image][ref-v],![image][ref-n])|![image][ref-e]|Model path, Position, Frozen Spawns a prop with the model denoted by the string filepath at the position denoted by the vector. If frozen is `0`, then it will spawn unfrozen.|
+|`seatSpawn`(![image][ref-s],![image][ref-n])|![image][ref-e]|Model path, Frozen Spawns a prop with the model denoted by the string filepath. If frozen is `0`, then it will spawn unfrozen.|
+|`seatSpawn`(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Frozen Spawns a prop with the model denoted by the string filepath. If frozen is `0`, then it will spawn unfrozen.|
+
+|               Prop core method               | Out | Description |
 |----------------------------------------------|-----|-------------|
 |![image][ref-e]:`deparent`()||Unparents an entity, so it moves freely again.|
 |![image][ref-e]:`parentTo`()||Parents one entity to another.|
 |![image][ref-e]:`parentTo`(![image][ref-e])||Parents one entity to another.|
 |![image][ref-e]:`propBreak`()||Breaks/Explodes breakable/explodable props (Useful for Mines).|
 |![image][ref-e]:`propDelete`()||Deletes the specified prop.|
-|![image][ref-r]:`propDelete`()|![image][ref-n]|Deletes all the props in the given array, returns the amount of props deleted.|
-|![image][ref-t]:`propDelete`()|![image][ref-n]|Deletes all the props in the given table, returns the amount of props deleted.|
 |![image][ref-e]:`propDrag`(![image][ref-n])||Passing `0` makes the entity not be affected by drag|
 |![image][ref-e]:`propDraw`(![image][ref-n])||Passing `0` disables rendering for the entity (makes it really invisible)|
 |![image][ref-e]:`propFreeze`(![image][ref-n])||Passing `0` unfreezes the entity, everything else freezes it.|
@@ -51,22 +62,14 @@ All the function descriptions are available in the table below:
 |![image][ref-e]:`setPos`(![image][ref-v])||Sets the position of an entity.|
 |![image][ref-e]:`use`()||Simulates a player pressing their use key on the entity.|
 
-| General functions  | Out | Description |
-|--------------------|-----|-------------|
+|        General functions         | Out | Description |
+|----------------------------------|-----|-------------|
 |`propCanCreate`()|![image][ref-n]|Returns `1` when `propSpawn(`) will successfully spawn a prop until the limit is reached.|
+|![image][ref-r]:`propDelete`()|![image][ref-n]|Deletes all the props in the given array, returns the amount of props deleted.|
+|![image][ref-t]:`propDelete`()|![image][ref-n]|Deletes all the props in the given table, returns the amount of props deleted.|
 |`propDeleteAll`()||Removes all entities spawned by this `E2`|
-|`propSpawn`(![image][ref-e],![image][ref-a],![image][ref-n])|![image][ref-e]|Rotation, Frozen Spawns a prop with the model of the template entity and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
-|`propSpawn`(![image][ref-e],![image][ref-n])|![image][ref-e]|Entity template, Frozen Spawns a prop with the model of the template entity. If frozen is `0`, then it will spawn unfrozen.|
-|`propSpawn`(![image][ref-e],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Position, Rotation, Frozen Spawns a prop with the model of the template entity, at the position denoted by the vector, and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
-|`propSpawn`(![image][ref-e],![image][ref-v],![image][ref-n])|![image][ref-e]|Entity template, Position, Frozen Spawns a prop with the model of the template entity at the position denoted by the vector. If frozen is `0`, then it will spawn unfrozen.|
-|`propSpawn`(![image][ref-s],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Rotation, Frozen Spawns a prop with the model denoted by the string filepath and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
-|`propSpawn`(![image][ref-s],![image][ref-n])|![image][ref-e]|Use the model string or a template entity to spawn a prop. You can set the position and/or the rotation as well. The last number indicates frozen/unfrozen.|
-|`propSpawn`(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Position, Rotation, Frozen Spawns a prop with the model denoted by the string file path, at the position denoted by the vector, and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
-|`propSpawn`(![image][ref-s],![image][ref-v],![image][ref-n])|![image][ref-e]|Model path, Position, Frozen Spawns a prop with the model denoted by the string filepath at the position denoted by the vector. If frozen is `0`, then it will spawn unfrozen.|
 |`propSpawnEffect`(![image][ref-n])||Set to `1` to enable prop spawn effect, `0` to disable.|
 |`propSpawnUndo`(![image][ref-n])||Set to `0` to force prop removal on `E2` shutdown, and suppress Undo entries for props.|
-|`seatSpawn`(![image][ref-s],![image][ref-n])|![image][ref-e]|Model path, Frozen Spawns a prop with the model denoted by the string filepath. If frozen is `0`, then it will spawn unfrozen.|
-|`seatSpawn`(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Frozen Spawns a prop with the model denoted by the string filepath. If frozen is `0`, then it will spawn unfrozen.|
 
 [ref-a]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Angle.png
 [ref-b]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Bone.png
