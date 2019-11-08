@@ -1,18 +1,17 @@
 ### Description
-The prop core functionality is used generally for manipulating [props](https://developer.valvesoftware.com/wiki/Prop_Types_Overview) using an E2 script within Garry's mod environment. Manipulation type can be
-anything like creating, deleting, teleporting, angling, gravity, inertia, buoyancy and much more.
-The data types are general for the E2 chip and you can [find them here](https://github.com/wiremod/wire/wiki/Expression-2#Datatypes)!
-### Controls
-Convar `sbox_E2_PropCore` controls enable/disable of the extension.  
-`0` : The extension is disabled  
-`1` : Only admins can use the extension  
-`2` : Players can affect their own props  
-  
-Convar `sbox_E2_maxProps`  
-Controls the maximum amount of props spawned via E2 set this to `-1` to disable the limit.  
-
-Convar `sbox_E2_maxPropsPerSecond`  
-Controls the maximum amount of props spawned for one second. Don't set this too high!  
+The prop core functionality is used generally for manipulating [props][ref-prp-typ] using an E2 script within [Garry's mod][ref-gmod]
+environment. Manipulation type can be anything like creating, deleting, teleporting, angling, gravity, inertia, buoyancy
+and much more. The data types are general for the [E2][ref-exp2] chip and you can [find them here][ref-e2-data]!
+ 
+### What [console variables][ref-convar] can be used to setup it
+```
+sbox_E2_maxProps          : Controls the maximum amount of props spawned via E2 set this to `-1` to disable the limit.
+sbox_E2_maxPropsPerSecond : Controls the maximum amount of props spawned for one second. Don't set this too high!  
+sbox_E2_PropCore          : Controls enable/disable of the extension. Setup values are written below.
+  0 : The extension is disabled.
+  1 : Only admins can use the extension.
+  2 : Players can affect their own props.
+```
 
 ### Expression 2 API
 All the function descriptions are available in the table below:
@@ -89,3 +88,8 @@ All the function descriptions are available in the table below:
 [ref-xrd]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-RangerData.png
 [ref-xwl]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-WireLink.png
 
+[ref-prp-typ]: https://developer.valvesoftware.com/wiki/Prop_Types_Overview
+[ref-e2-data]: https://github.com/wiremod/wire/wiki/Expression-2#Datatypes
+[ref-gmod]: https://en.wikipedia.org/wiki/Garry%27s_Mod
+[ref-exp2]: https://github.com/wiremod/wire/wiki/Expression-2
+[ref-convar]: https://developer.valvesoftware.com/wiki/ConVar
