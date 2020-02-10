@@ -17,7 +17,7 @@ sbox_E2_PropCore          : Controls enable/disable of the extension. Setup valu
 All the function descriptions are available in the table below:
 
 |         Instance creator         | Out | Description |
-|----------------------------------|-----|-------------|
+|:---------------------------------|:---:|:------------|
 |`propSpawn`(![image][ref-e],![image][ref-a],![image][ref-n])|![image][ref-e]|Rotation, Frozen Spawns a prop with the model of the template entity and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
 |`propSpawn`(![image][ref-e],![image][ref-n])|![image][ref-e]|Entity template, Frozen Spawns a prop with the model of the template entity. If frozen is `0`, then it will spawn unfrozen.|
 |`propSpawn`(![image][ref-e],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Position, Rotation, Frozen Spawns a prop with the model of the template entity, at the position denoted by the vector, and rotated to the angle given. If frozen is `0`, then it will spawn unfrozen.|
@@ -30,7 +30,7 @@ All the function descriptions are available in the table below:
 |`seatSpawn`(![image][ref-s],![image][ref-v],![image][ref-a],![image][ref-n])|![image][ref-e]|Model path, Frozen Spawns a prop with the model denoted by the string filepath. If frozen is `0`, then it will spawn unfrozen.|
 
 |               Prop core method               | Out | Description |
-|----------------------------------------------|-----|-------------|
+|:---------------------------------------------|:---:|:------------|
 |![image][ref-e]:`deparent`()||Unparents an entity, so it moves freely again.|
 |![image][ref-e]:`parentTo`()||Parents one entity to another.|
 |![image][ref-e]:`parentTo`(![image][ref-e])||Parents one entity to another.|
@@ -47,7 +47,7 @@ All the function descriptions are available in the table below:
 |![image][ref-e]:`propManipulate`(![image][ref-v],![image][ref-a],![image][ref-n],![image][ref-n],![image][ref-n])||Allows to do any single prop core function in one term (position, rotation, freeze, gravity, notsolid)|
 |![image][ref-e]:`propNotSolid`(![image][ref-n])||Passing `0` makes the entity solid, everything else makes it non-solid.|
 |![image][ref-e]:`propPhysicalMaterial`()|![image][ref-s]|Returns the surface material of a prop.|
-|![image][ref-e]:`propPhysicalMaterial`(![image][ref-s])||Changes the surface material of a prop (eg. wood, metal, ... See [`Material_surface_properties`](https://developer.valvesoftware.com/wiki/Material_surface_properties)).|
+|![image][ref-e]:`propPhysicalMaterial`(![image][ref-s])||Changes the surface material of a prop (eg. wood, metal, ... See [`Material_surface_properties`](https://developer.valvesoftware.com/wiki/Material_surface_properties) ).|
 |![image][ref-e]:`propSetBuoyancy`(![image][ref-n])||Sets the prop's buoyancy ratio from `0` to `1`|
 |![image][ref-e]:`propSetElasticity`(![image][ref-n])||Sets prop's elasticity coefficient (default is `1`)|
 |![image][ref-e]:`propSetFriction`(![image][ref-n])||Sets prop's friction coefficient (default is `1`)|
@@ -62,7 +62,7 @@ All the function descriptions are available in the table below:
 |![image][ref-e]:`use`()||Simulates a player pressing their use key on the entity.|
 
 |        General functions         | Out | Description |
-|----------------------------------|-----|-------------|
+|:---------------------------------|:---:|:------------|
 |`propCanCreate`()|![image][ref-n]|Returns `1` when `propSpawn`() will successfully spawn a prop until the limit is reached.|
 |![image][ref-r]:`propDelete`()|![image][ref-n]|Deletes all the props in the given array, returns the amount of props deleted.|
 |![image][ref-t]:`propDelete`()|![image][ref-n]|Deletes all the props in the given table, returns the amount of props deleted.|
