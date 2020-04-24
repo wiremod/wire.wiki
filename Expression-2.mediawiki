@@ -568,7 +568,7 @@ The only operators available for entities are equal and not equal. In addition, 
 |-
 |E:team() || [[Type-Number.png]] || Returns the team number a player is on
 |-
-|N:teamName() || [[Type-String.png]] || Returns the name of the team associated with the team number
+|teamName(N) || [[Type-String.png]] || Returns the name of the team associated with the team number
 |-
 |teamColor(N) || [[Type-Vector.png]] || Returns the color of the team associated with the team number
 |-
