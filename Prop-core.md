@@ -1,7 +1,5 @@
 ### Description
-The prop core functionality is used generally for manipulating [props][ref-prp-typ] using an E2 script within [Garry's mod][ref-gmod]
-environment. Manipulation type can be anything like creating, deleting, teleporting, angling, gravity, inertia, buoyancy
-and much more. The data types are general for the [E2][ref-exp2] chip and you can [find them here][ref-e2-data]!
+The prop core functionality is used generally for manipulating [props][ref-prp-typ] using an E2 script within the [Garry's mod][ref-gmod] environment. Manipulation type can be anything like creating, deleting, teleporting, angling, gravity, inertia, buoyancy and much more. The data types are general for the [E2][ref-exp2] chip and you can [find them here][ref-e2-data]!
  
 ### What [console variables][ref-convar] can be used to setup it
 ```
