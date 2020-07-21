@@ -201,7 +201,7 @@ The Core extensions come with E2 by default, and cannot be disabled.
 !align="left" width="200"| Extension
 !align="left" width="400"| Description
 |-
-| [[Expression 2 Core|Expression 2: Core]] || Core functionality, including loops, variables, logic, and some triggers
+| [[Expression 2 Core]] || Core functionality, including loops, variables, logic, and some triggers
 |-
 | [[Expression 2 Core: Debug]] || Debug functions such as printing
 |-
