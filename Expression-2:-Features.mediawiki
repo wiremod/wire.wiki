@@ -52,7 +52,7 @@ Be careful to avoid accidentally using bitwise operations when using logical AND
 
 Logic operators are singular & and <nowiki>|</nowiki>.
 
-Bitwise (binary) are doubled up as && and <nowiki>||</nowiki>. They are explained in more detail on the [[Expression 2 Numbers]] page.
+Bitwise (binary) are doubled up as && and <nowiki>||</nowiki>. They are explained in more detail on the [[#Expression 2 Number|Expression 2 Numbers]] page.
 
 ===Variables===
 
@@ -103,7 +103,7 @@ Tables and Arrays are used to store variables into an ordered, accessible type o
 
 Arrays are functionally similar to tables, in particular being slightly more efficient, but they cannot store arrays or tables themselves, and do not have string key indices.
 
-They are described in more detail in the respective datatype page [[Expression 2 Tables]].
+They are described in more detail in the respective datatype page [[#Expression 2 Table|Expression 2 Tables]].
 
 {|style="background:#E6E6FA"
 !align="left" width="800"| Syntax
@@ -174,15 +174,15 @@ You can click any of these data types to visit pages that list all of the releva
 |-
 |[[Type-Entity.png]] || [[#Expression 2 Entity|Entity]]
 |-
+|[[Type-Bone.png]] || [[#Expression 2 Bone|Bone]]
+|-
 |[[Type-Array.png]] / [[Type-Table.png]] || [[#Expression 2 Table|Arrays and Tables]]
+|-
+|[[Type-WireLink.png]] || [[#Expression 2 Wirelink|Wirelink]]
 |-
 |[[Type-RangerData.png]] || [[#Expression 2 Ranger|Ranger Data]]
 |-
-|[[Type-Bone.png]] || [[#Expression 2 Bone|Bone]]
-|-
 |[[Type-Matrix2.png]] / [[Type-Matrix.png]] / [[Type-Matrix4.png]] || [[#Expression 2 Matrix|2x2 / 3x3 / 4x4 Matrix]]
-|-
-|[[Type-WireLink.png]] || [[#Expression 2 Wirelink|Wirelink]]
 |-
 |[[Type-ComplexNumber.png]] || [[#Expression 2 Complex|Complex number]]
 |-
