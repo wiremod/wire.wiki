@@ -52,7 +52,7 @@ Be careful to avoid accidentally using bitwise operations when using logical AND
 
 Logic operators are singular & and <nowiki>|</nowiki>.
 
-Bitwise (binary) are doubled up as && and <nowiki>||</nowiki>. They are explained in more detail on the [[#Expression 2 Number|Expression 2 Numbers]] page.
+Bitwise (binary) are doubled up as && and <nowiki>||</nowiki>. They are explained in more detail on the [[Expression 2 Number|Expression 2 Numbers]] page.
 
 ===Variables===
 
@@ -103,7 +103,7 @@ Tables and Arrays are used to store variables into an ordered, accessible type o
 
 Arrays are functionally similar to tables, in particular being slightly more efficient, but they cannot store arrays or tables themselves, and do not have string key indices.
 
-They are described in more detail in the respective datatype page [[#Expression 2 Table|Expression 2 Tables]].
+They are described in more detail in the respective datatype page [[Expression 2 Table|Expression 2 Tables]].
 
 {|style="background:#E6E6FA"
 !align="left" width="800"| Syntax
@@ -164,29 +164,29 @@ You can click any of these data types to visit pages that list all of the releva
 !align="left" width="*"| Shorthand
 !align="left" width="150"| Datatype
 |-
-|[[Type-Number.png]] || [[#Expression 2 Number|Number]]
+|[[Type-Number.png]] || [[Expression 2 Number|Number]]
 |-
-|[[Type-Vector2.png]] / [[Type-Vector.png]] / [[Type-Vector4.png]] || [[#Expression 2 Vector|2D / 3D / 4D Vector]]
+|[[Type-Vector2.png]] / [[Type-Vector.png]] / [[Type-Vector4.png]] || [[Expression 2 Vector|2D / 3D / 4D Vector]]
 |-
-|[[Type-Angle.png]] || [[#Expression 2 Angle|Angle]]
+|[[Type-Angle.png]] || [[Expression 2 Angle|Angle]]
 |-
-|[[Type-String.png]] || [[#Expression 2 String|String]]
+|[[Type-String.png]] || [[Expression 2 String|String]]
 |-
-|[[Type-Entity.png]] || [[#Expression 2 Entity|Entity]]
+|[[Type-Entity.png]] || [[Expression 2 Entity|Entity]]
 |-
-|[[Type-Bone.png]] || [[#Expression 2 Bone|Bone]]
+|[[Type-Bone.png]] || [[Expression 2 Bone|Bone]]
 |-
-|[[Type-Array.png]] / [[Type-Table.png]] || [[#Expression 2 Table|Arrays and Tables]]
+|[[Type-Array.png]] / [[Type-Table.png]] || [[Expression 2 Table|Arrays and Tables]]
 |-
-|[[Type-WireLink.png]] || [[#Expression 2 Wirelink|Wirelink]]
+|[[Type-WireLink.png]] || [[Expression 2 Wirelink|Wirelink]]
 |-
-|[[Type-RangerData.png]] || [[#Expression 2 Extension: Ranger|Ranger Data]]
+|[[Type-RangerData.png]] || [[Expression 2 Extension: Ranger|Ranger Data]]
 |-
-|[[Type-Matrix2.png]] / [[Type-Matrix.png]] / [[Type-Matrix4.png]] || [[#Expression 2 Matrix|2x2 / 3x3 / 4x4 Matrix]]
+|[[Type-Matrix2.png]] / [[Type-Matrix.png]] / [[Type-Matrix4.png]] || [[Expression 2 Matrix|2x2 / 3x3 / 4x4 Matrix]]
 |-
-|[[Type-ComplexNumber.png]] || [[#Expression 2 Complex|Complex number]]
+|[[Type-ComplexNumber.png]] || [[Expression 2 Complex|Complex number]]
 |-
-|[[Type-Quaternion.png]] || [[#Expression 2 Quaternion|Quaternion]]
+|[[Type-Quaternion.png]] || [[Expression 2 Quaternion|Quaternion]]
 |-
 |}
 
@@ -201,11 +201,11 @@ The Core extensions come with E2 by default, and cannot be disabled.
 !align="left" width="200"| Extension
 !align="left" width="400"| Description
 |-
-| [[#Expression 2 Core|Expression 2: Core]] || Core functionality, including loops, variables, logic, and some triggers
+| [[Expression 2 Core|Expression 2: Core]] || Core functionality, including loops, variables, logic, and some triggers
 |-
 | [[Expression 2 Core: Debug]] || Debug functions such as printing
 |-
-| [[#Expression 2 Self Aware|Expression 2 Core: Self-Aware]] || Functions that act on or refer to the Expression 2 itself
+| [[Expression 2 Self Aware|Expression 2 Core: Self-Aware]] || Functions that act on or refer to the Expression 2 itself
 |-
 | [[Expression 2 Core: Timer]] || Timer functionality, and related triggers
 |-
@@ -340,7 +340,7 @@ Possible values are all/none, but also a list of inputs.
 | @trigger Time Button || Will only trigger if the inputs Time or Button has changed
 |}
 
-More info can be found on the [[#Expression 2 Core: Timer|Expression 2 Triggers]] page.
+More info can be found on the [[Expression 2 Core: Timer|Expression 2 Triggers]] page.
 
 ===@model directive===
 
