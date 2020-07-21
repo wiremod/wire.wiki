@@ -180,7 +180,7 @@ You can click any of these data types to visit pages that list all of the releva
 |-
 |[[Type-WireLink.png]] || [[#Expression 2 Wirelink|Wirelink]]
 |-
-|[[Type-RangerData.png]] || [[#Expression 2 Ranger|Ranger Data]]
+|[[Type-RangerData.png]] || [[#Expression 2 Extension: Ranger|Ranger Data]]
 |-
 |[[Type-Matrix2.png]] / [[Type-Matrix.png]] / [[Type-Matrix4.png]] || [[#Expression 2 Matrix|2x2 / 3x3 / 4x4 Matrix]]
 |-
@@ -202,6 +202,8 @@ This list will show all of the official extensions available to use in your game
 !align="left" width="200"| Extension
 !align="left" width="400"| Safe/Unsafe
 !align="left" width="600"| Description
+|-
+| [[Expression 2 Extension: Core]] || - || Always enabled. Core functions of Expression 2 such as Timers, Debug, and Self-Aware features.
 |-
 | [[Expression 2 Extension: Console]] || Safe || Lets E2s return values from convars and run console commands on the player that spawned them.
 |-
