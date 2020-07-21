@@ -194,6 +194,40 @@ You can click any of these data types to visit pages that list all of the releva
 
 E2 extensions vastly extend the functionality of Expression 2 by adding new functions, data types, and features.
 
+The Core extensions come with E2 by default, and cannot be disabled.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Extension
+!align="left" width="400"| Description
+|-
+| [[Expression 2: Core]] || Core functionality, including loops, variables, logic, and some triggers
+|-
+| [[Expression 2 Core: Debug]] || Debug functions such as printing
+|-
+| [[Expression 2 Core: Self-Aware]] || Functions that act on or refer to the Expression 2 itself
+|-
+| [[Expression 2 Core: Timer]] || Timer functionality, and related triggers
+|-
+| [[Expression 2 Core: Server Info]] || Easy access to information regarding the current server & game map
+|-
+| [[Expression 2 Core: Chat]] || Chat functions & triggers
+|-
+| [[Expression 2 Core: Weapon]] || Functions to get what weapons the player has.
+|-
+| [[Expression 2 Core: Color]] || Color functions, either for Entities or for other wire components such as digital screens
+|-
+| [[Expression 2 Core: EGPv3]] || Functions for the Expression Graphics Processor v3
+|-
+| [[Expression 2 Core: Data Signals]] || Datasignal functionality used to communicate between E2s in the game world
+|-
+| [[Expression 2 Core: Signal]] || Signal library. Probably deprecated.
+|-
+| [[Expression 2 Core: Global Variable]] || Older GTable system used to communicate global variables between E2s
+|-
+| [[Expression 2 Core: Compatibility]] || Deprecated functions retained for compatibility with old E2 code. They may be removed at any time.
+|-
+
+
 This list will show all of the official extensions available to use in your game.
 
 '''Some of these extensions may cause unwanted interference with the operation of your server, and are disabled by default. Read their pages to find out why.'''
@@ -203,11 +237,11 @@ This list will show all of the official extensions available to use in your game
 !align="left" width="400"| Safe/Unsafe
 !align="left" width="600"| Description
 |-
-| [[Expression 2 Extension: Core]] || - || Always enabled. Core functions of Expression 2 such as Timers, Debug, and Self-Aware features.
-|-
 | [[Expression 2 Extension: Console]] || Safe || Lets E2s return values from convars and run console commands on the player that spawned them.
 |-
 | [[Expression 2 Extension: Constraint Core]] || Safe || Allows the creation and manipulation of constraints between entities.
+|-
+| [[Expression 2 Extension: Effect]] || Safe || Allows E2 to play arbitrary effects.
 |-
 | [[Expression 2 Extension: File]] || Safe || Allows reading and writing of files in the player's local data directory.
 |-
@@ -293,7 +327,7 @@ Possible values are all/none, but also a list of inputs.
 | @trigger Time Button || Will only trigger if the inputs Time or Button has changed
 |}
 
-More info can be found on the [[Expression 2 Triggers]] page.
+More info can be found on the [[#Expression 2 Core: Timer|Expression 2 Triggers]] page.
 
 ===@model directive===
 
@@ -533,3 +567,19 @@ Ask a question in [https://www.reddit.com/r/wiremod the subreddit] or the [https
 Note: Most E2 addons do not register themselves as extensions and thus cannot be turned on or off with the above commands. A notable exception is the [[propcore]] extension in the UWSVN, which is disabled by default.
 
 Also, you must run wire_expression2_reload in order for enabling/disabling extensions to take effect.
+
+==See Also==
+*[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html Expression 2 Guide]
+*[https://web.archive.org/web/20160521002143/http://www.wiremod.com/forum/expression-2-discussion-help/11698-e2-highlighting-notepad.html Expression 2 syntax higlighting for Notepad++]
+*[https://web.archive.org/web/20130313203732/http://www.wiremod.com/forum/expression-1-2/19467-e2edit-write-e2-anywhere.html E2Edit, a stand alone expression 2 editor. By itsbth]
+
+==Credits==
+I would like to extend thanks to all of the following people who have made contributions to Expression 2 in one way or another, making it into what it is today.
+
+'''Shandolum, ZeikJT, Jimlad, Beer, Magos Mechanicus, Gwahir, chinoto, pl0x, Turck3, Ph3wl, Hunter234564, Fishface60, GUN, Bobsymalone, TomyLobo, Tolyzor, Jeremydeath, I am McLovin, Fizyk, Divran, Nebual, Rusketh'''
+
+And of course all you others out there who use it, provide constructive feedback or help others become familiar with it!
+
+Thank you! // Syranide
+
+''P.S. I'm sorry if I forgot to mention someone!''
