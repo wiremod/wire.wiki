@@ -1,0 +1,531 @@
+This wiki has been created so that everyone with a github account can contribute to the documentation, so please do.  If what you are looking for isn't listed here, use [https://www.reddit.com/r/wiremod the subreddit] or the [https://discord.gg/H8UKY3Y Discord server].
+
+==Syntax==
+The syntax in the Expression 2 will take some time to get used to, but will give you a lot of power over your expressions. Remember there is not just one way to code something, you can accomplish the same task in several ways.
+
+===Operators===
+In Expression 2 conditionals, numbers are considered false if they equal 0. Otherwise, they are considered true.
+Functions and methods which conceptually return "true" or "false" return 1 and 0 respectively.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="450"| Example
+!align="left" width="1100"| Description
+|-
+| &#35; || &#35;This is a comment || Anything written after "&#35;" on the same line will be treated as a comment (it will be ignored when the chip runs)
+|-
+| &#35;[<br/>]&#35; || &#35;[This is a multi-line<br/> comment]&#35; || Anything between &#35; brackets will be treated as a comment (it will be ignored when the chip runs) 
+|-
+| if () {} || if (A) {B = C} || If the value (the condition) between the parentheses is true, then run the statements between the braces.
+|-
+| else {} || else {B = C} || '''Must be preceded by if () {} or elseif () {}.''' If the previous condition was ''false'' then run the statements between the braces.
+|-
+| elseif () {} || elseif (A) {B = C} || '''Must be preceded by if () {} or elseif () {}.''' If the previous condition was false ''and'' the value between the parentheses is true, then run the statements between the braces.
+|-
+| switch () {} || switch (A) {<br/>case B, print(), break<br/>case C, case D, print(), break<br/>default, print(), break<br/>} || Runs the case that is equal to A, otherwise runs default.<br/>"break" in a switchcase stops the switch from continuing further down the code, and exits the condition. It may be possible that you'd want two cases to do the same thing. For that, you don't have to break after each case, as both cases can lead to the same code.
+|-
+| = || A = B, A = "great" || Assignment operator. Sets a variable equal to another variable, the given literal, or a return.
+|-
+| <nowiki>==</nowiki> || if (A == B) {print(C)} || Equivalency comparison. Returns 1 when the two values being compared are exactly equal to one another.<br/>'''Tables and arrays cannot be compared equal.'''
+|-
+| ( ? : ) || D = A ? B : C || Ternary operator. If A is true then return B otherwise return C. Note: <code>A ?: B</code> is the same as <code>A ? A : B</code>
+|-
+| & || if (A & B) {C = 1} || Logical AND. Returns 1 if both A and B are true.
+|-
+| <nowiki> |</nowiki> || if (A <nowiki>|</nowiki> B) {C = 1} || Logical OR. Returns 1 if A or B is true.
+|-
+|! || if (!A) {B = 1} || '''Must precede a value.''' Logical NOT. Returns 1 if A is false (same as <code>A == 0</code>).
+|-
+| $ || Opitch = Pitch + $Pitch * 3 || '''Must precede a persistent variable, either from @persist, @inputs, or @outputs.''' Returns the current value of the variable minus the value of the variable at the end of the last execution. Note: Acceleration == $Velocity only when intervals are one second apart.
+Can also be used to check if a variable has changed.
+|-
+| -> || ->Input or ->Output || If you use it on an input, it returns 1 if the input is wired to something. If you use it on an output, it returns the number of wires to the output.
+|-
+| &#35;ifdef || &#35;ifdef entity:setAlpha(number) || Checks if the given Function is usable on the Server.
+|-
+| &#35;else || &#35;else || '''Must be preceded by &#35;ifdef.''' If the given Function is NOT usable on the Server then run the Code after it.
+|-
+| &#35;endif || &#35;endif || '''Must be preceded by &#35;ifdef or &#35;else.''' Closes the &#35;ifdef Statement.
+|}
+
+Be careful to avoid accidentally using bitwise operations when using logical AND/OR.
+
+Logic operators are singular & and <nowiki>|</nowiki>.
+
+Bitwise (binary) are doubled up as && and <nowiki>||</nowiki>. They are explained in more detail on the [[Expression 2 Numbers]] page.
+
+===Variables===
+
+In Expression 2, all variables must start with a capital letter. For instance:
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="1100"| Description
+|-
+| variable || This will '''not''' work, as the "variable" does not begin with a capital letter.
+|-
+| Variable || This, however, will work, as "Variable" begins with a capital letter.
+|}
+
+By default, all declared variables are automatically numeric type. Variables that aren't numbers, need to be assigned their own data types in their respective directives. After their type has been defined in a directive, you can use them as normal where they need to be.
+
+Directives, and data types, are explained further down this page.
+
+{|style="background:#E6E6FA"
+!align="left" width="400"| Syntax
+!align="left" width="1100"| Description
+|-
+| @inputs E<br/>print(E:pos())|| This will '''not''' work when used with an entity function, as the variable E is considered a number.
+|-
+| @inputs E:entity<br/>print(E:pos())|| Since E has been declared an Entity, it is usable in any functions that request an entity argument.
+|}
+
+====E2 Variable Scopes====
+'''Developed by:''' Rusketh
+
+Variables can now be assigned to a local scope. Its purpose here is for readability and organization.
+
+In increasingly complex expressions, this is useful to prevent one section of code from modifying the variable of another section.
+
+All variables are in the global scope unless otherwise defined as local.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="1100"| Description
+|-
+| Variable = vec(20,30,40) || This is a global variable. It is usable and modifiable anywhere in the E2.
+|-
+| local Variable = "Test" || This is a local variable. It is only read and modified inside the condition block it resides in, and is discarded afterward.
+|}
+
+====Table & Array Variables====
+Tables and Arrays are used to store variables into an ordered, accessible type of variable. They make up a special case of variable access and assignment.
+
+Arrays are functionally similar to tables, in particular being slightly more efficient, but they cannot store arrays or tables themselves, and do not have string key indices.
+
+They are described in more detail in the respective datatype page [[Expression 2 Tables]].
+
+{|style="background:#E6E6FA"
+!align="left" width="800"| Syntax
+!align="left" width="1100"| Description
+|-
+| TableVar["test",bone] || This will return the value at the table's "test" string key, with the explicit type "bone"
+|-
+| TableVar[4,bone] || This will return the value at the table's 4th numeric index, with the explicit type "bone"
+|-
+| TableVar[8,vector] = Vec || This assigns the variable Vec to TableVar's 8th index.
+|-
+| VarArray["beef",vector] = Vec || This assignment is invalid, as arrays do not have string keys.
+|}
+
+===Loops===
+E2 features three types of loop: while loops, for loops and foreach loops. These allow instructions to be repeated many times in one execution, rather than relying on multiple executions to perform repeat tasks. Be aware that loops that perform too many instructions during an execution will exceed the E2's op quota and cause it to stop running (see "Performance" below).
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="450"| Example
+!align="left" width="1100"| Description
+|-
+| while () {} || while (A) {B++} || As long as the condition representing variable A is true, the code inside the brackets is executed. When it arrives to the end of the loop, the condition is checked again, and if it's still true, it will execute the loop again.<br/>You can use perf() in the condition to safely prevent the loop from exceeding the tick quota when it hits the end of the loop.
+|-
+| for () {} || for (I = A, <nowiki>B[, C])</nowiki> {} || Adds a value C to the variable A over every iteration until it equals a value B.  If a step C is not specified it will be set to 1.<br/>You can use the iterator variable "I" inside the loop's code block, giving you a continuously changing number in sequence. It can also be used outside the for loop, too!<br/>Note that A and B are evaluated only once - if they are calculated from variables that the loop sets to new values, this will not change the number of iterations.
+|-
+| foreach () {} || foreach (K, V:bone = Table) {} || Loops over each element of the specified type in "Table". Like with the for loop's "I", K is the index key in the table or array, and V is that keyvalue's element. Elements that are not of the specified types are skipped. Elements can be added, removed, or modified. However, elements that are added will not be processed in the current loop.<br/>'''Will only loop through string indexes when using tables.''' Arrays don't have string 
+|-
+| continue || if (A) {continue} || '''Can only be used within a while/for/foreach loop'''. This will immediately return to the start of the loop, skipping any following instructions.
+|-
+| break || if (A) {break} || '''Can only be used within a while/for/foreach loop'''. This will immediately go to the end of the loop and exit it, skipping any following instructions.
+|}
+
+===Functions===
+Functions in Expression 2 return values from a given variable, or act on a variable directly. You can view a full list of functions for specific data types down below.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="600"| Example
+!align="left" width="1000"| Returns
+!align="left" width="1100"| Description
+|-
+| function() || exit() || - || Function with no arguments. Usually does something to the E2 itself (in this case, stops executing the E2), or returns a value in respect to the E2.
+|-
+| This:function() || Table:concat() || [[Type-String.png]] || Function which receives a variable, and either does something to it, or returns a value. Effectively the variable is the first argument of the function.
+|-
+| function(A,B,C) || vector(2,4,10) || [[Type-Vector.png]] || Function which takes multiple arguments. Usually a return value, but not exclusively. (eg. soundPlay(...) on the E2 itself
+|}
+
+==Datatypes==
+Expression 2 uses several datatypes, and to keep the wiki at a reasonable size we use a shorthand for those datatypes. Here is a list of all the shorthands used and the datatype they represent.
+
+You can click any of these data types to visit pages that list all of the relevant functions for that data type.
+
+{|style="background:#E6E6FA"
+!align="left" width="*"| Shorthand
+!align="left" width="150"| Datatype
+|-
+|[[Type-Number.png]] || [[#Expression 2 Number|Number]]
+|-
+|[[Type-Vector2.png]] / [[Type-Vector.png]] / [[Type-Vector4.png]] || [[#Expression 2 Vector|2D / 3D / 4D Vector]]
+|-
+|[[Type-Angle.png]] || [[#Expression 2 Angle|Angle]]
+|-
+|[[Type-String.png]] || [[#Expression 2 String|String]]
+|-
+|[[Type-Entity.png]] || [[#Expression 2 Entity|Entity]]
+|-
+|[[Type-Array.png]] / [[Type-Table.png]] || [[#Expression 2 Table|Arrays and Tables]]
+|-
+|[[Type-RangerData.png]] || [[#Expression 2 Ranger|Ranger Data]]
+|-
+|[[Type-Bone.png]] || [[#Expression 2 Bone|Bone]]
+|-
+|[[Type-Matrix2.png]] / [[Type-Matrix.png]] / [[Type-Matrix4.png]] || [[#Expression 2 Matrix|2x2 / 3x3 / 4x4 Matrix]]
+|-
+|[[Type-WireLink.png]] || [[#Expression 2 Wirelink|Wirelink]]
+|-
+|[[Type-ComplexNumber.png]] || [[#Expression 2 Complex|Complex number]]
+|-
+|[[Type-Quaternion.png]] || [[#Expression 2 Quaternion|Quaternion]]
+|-
+|}
+
+==E2 extensions==
+
+E2 extensions vastly extend the functionality of Expression 2 by adding new functions, data types, and features.
+
+This list will show all of the official extensions available to use in your game.
+
+'''Some of these extensions may cause unwanted interference with the operation of your server, and are disabled by default. Read their pages to find out why.'''
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Extension
+!align="left" width="400"| Safe/Unsafe
+!align="left" width="600"| Description
+|-
+| [[Expression 2 Extension: Console]] || Safe || Lets E2s return values from convars and run console commands on the player that spawned them.
+|-
+| [[Expression 2 Extension: Constraint Core]] || Safe || Allows the creation and manipulation of constraints between entities.
+|-
+| [[Expression 2 Extension: File]] || Safe || Allows reading and writing of files in the player's local data directory.
+|-
+| [[Expression 2 Extension: Find]] || Safe || Allows E2s to search for entities matching a filter.
+|-
+| [[Expression 2 Extension: Holo]] || Safe || Allows E2s to create and manipulate non-solid models.
+|-
+| [[Expression 2 Extension: HTTP]] || '''Unsafe''' || Lets E2 make web requests to the real internet.
+|-
+| [[Expression 2 Extension: NPC]] || '''Unsafe''' || Allows controlling of NPCs.
+|-
+| [[Expression 2 Extension: Prop Core]] || '''Unsafe''' || Allows E2 to create and manipulate props.
+|-
+| [[Expression 2 Extension: Ranger]] || Safe || Lets E2 chips trace rays and check for collisions.
+|-
+| [[Expression 2 Extension: Remote Upload]] || Safe || Allows E2 to remotely change the source code of other E2s.
+|-
+| [[Expression 2 Extension: Serialization]] || Safe || Adds functions to serialize data structures into a string and back again.
+|-
+| [[Expression 2 Extension: Sound]] || '''Unsafe''' || Allows E2 to play sounds.
+|-
+| [[Expression 2 Extension: Wiring]] || Safe || Allows the creation and deletion of wires between entities and getting wirelinks.
+|}
+
+==Directives==
+
+Directives define some of the basic functionality of how an E2 runs, such as its name, variables, and input trigger method.
+
+===@name directive===
+
+Shows the name of the chip when you mouse over it. This is separate from components named with the wire Namer tool.
+
+===@inputs directive===
+
+You can define varibles here which act as wireable inputs on the Expression 2 chip.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="1100"| Description
+|-
+| @inputs A || Shows "A" as an input in the Wire tool.
+|}
+
+===@outputs directive===
+
+Variables in @outputs are everything you want the chip to tell the world. They are automatically always persistent.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="1100"| Description
+|-
+| @inputs B || Allows wireable inputs to accept "B" as an output from the chip.
+|}
+
+===@persist directive===
+
+Ordinarily, variables created in an E2's code are discarded after the end of the execution.
+
+If you need to save a variable over multiple executions, or if a variable needs to be defined later in the code, you can persist it, and it will keep its value from the last execution.
+
+As before, persistent variables cannot be made local.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="1100"| Description
+|-
+| @persist C || Variable "C" retains its value from the last execution of the E2.
+|}
+
+===@trigger directive===
+
+The trigger directive can selectively enable or disable inputs from triggering executions.
+Possible values are all/none, but also a list of inputs.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="1100"| Description
+|-
+| @trigger all || Default behavior, inputs always trigger executions
+|-
+| @trigger none  || Will never trigger from inputs, only timers, etc
+|-
+| @trigger Time Button || Will only trigger if the inputs Time or Button has changed
+|}
+
+More info can be found on the [[Expression 2 Triggers]] page.
+
+===@model directive===
+
+The model directive can be used to set the model of your expression chip.
+@model *model path*
+
+===@autoupdate directive===
+
+Using the autoupdate directive will enable auto updating. What this means is that whenever you paste a duplication of an E2 with autoupdate enabled, the E2 will check your files for a new version of that E2 and upload it.
+Note:
+* Only works on saved E2s.
+* To disable autoupdate, simply don't write @autoupdate
+* If you for some reason need to get an old version of your E2 from a dupe, you will have to temporarily change the name of your E2 so that the autoupdate feature doesn't find the file. Then it'll silently fail and leave you with the old code.
+
+===@include directive===
+
+'''Developed by:''' Divran, Rusketh
+
+This extension allows you to split up an E2 into several files and then include the code in those files in your main E2, which can help keep things more organized when your expressions gets more complex.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="300"| Example
+!align="left" width="1250"| Description
+|-
+| &#35;include "" || &#35;include "myincludes/file" || The include line will be the location where the referenced E2 will be executed. <br/> Note that .txt is omitted.
+|}
+
+Apart from global variables, everything in the included E2 is run in their own environment. Also, all of the directives, except for name and model, is merged with the main E2.
+
+Remember to ''always'' use include inside an "if (first())" (or similar) statement.
+
+When reading an E2 that uses the include directive, you get the option to download just the main E2 or everything. Keep in mind that if you want to update the E2, you have to save the expressions in the same location as where the E2 expects to find them. If you don't do this, you will get a file not found error.
+
+Due to the nature of the include directive, it can only take a constant string, and not a variable.
+
+====Example====
+main.txt:
+<code>
+ @name Include e2 main
+ 
+ #include "lib/functions"
+ 
+ includedFunction();
+</code>
+
+lib/functions.txt:
+<code>
+ @name Include e2 example
+
+ function includedFunction(){
+    print("Hello includes!")
+ }
+</code>
+
+==User-defined Function System==
+'''Developed by:''' Rusketh
+
+This allows the user to create functions in their E2 code. Functions must be defined before they are used, which means they are typically at the top of the code. Functions are created at runtime so they should only be declaired once, additionally this also allows you overwrite existing custom functions as long as the return type is not changed. Existing predefined functions may not be overwritten or changed.
+
+This example makes a function equivalent to the built-in entity(N) function.
+It takes one parameter, which is a number called EntityID, and returns an entity.
+Function names must start with a lowercase letter.
+
+ function entity doSomething(EntityID) {
+    return entity(EntityID)
+ }
+
+You can call it like any other function:
+
+ print(doSomething(1))
+
+If a function doesn't return anything, the return type should be "void" or can be left blank.
+
+ function void notReturningAnything() {
+    print("hi")
+ }
+
+If a parameter is not a number, then you need to specify its type using "ID:type", as in @persist/@inputs/@outputs directives.
+
+ function vector doSomethingElse(Number, Vector:vector) {
+    return Vector * Number
+ }
+
+Functions can also be defined as methods of another type. While inside the function body, the variable This is used to refer to the object on which this method is being called. The This variable does not obey usual scoping rules (see below).
+
+ function void entity:forceToward(Pos:vector, Mul) {
+    This:applyForce(Mul*(Pos-This:pos()))
+ }
+
+Functions will also run inside there own environment. See the 'E2 Variable Scopes' section for more information.
+
+==Callable strings==
+'''Developed by:''' Divran
+
+This extension is a replacement for the idea of having functions as objects. Because making functions objects was such a massive undertaking, it was made possible to use strings instead.
+
+The idea is to allow users to store references to functions in a table, or for use with callbacks, or other similar things.
+
+Example use:
+ function doSomething(Str:string) {
+    print("hello, " + Str)
+ }
+ 
+ SomeString = "doSomething"
+ SomeString("world")
+will print "hello, world"
+
+You can also retrieve returned values from functions. To do so, you must specify the type that the function returns. Example:
+ function string doSomething() {
+    return "hello, world"
+ }
+ 
+ Str = "doSomething"
+ ReturnValue = Str()[string]
+ print(ReturnValue) &#35;Will print "hello, world"
+
+===Notable features===
+This extension does not act the way you'd expect in a few situations. For example, let's say you made this function
+ function table:doSomething(Index) {
+    print(This[Index,number])
+ }
+
+How would you call this function? The way you call it is slightly strange, but necessary due to the way this works. Here's how to call it:
+ Str = "doSomething"
+ Str(table(1,2,3),2)) &#35; Will print '2'
+
+Now, there is a slight issue with this. If you make two similar functions, like so:
+ function table:doSomething(Index) {
+    print(This[Index,number])
+ }
+ function doSomething(This:table,Index) {
+    print(This[Index,number])
+ }
+If you do this, you will not be able to call the first of the two (table:doSomething(index)) because it will prioritize the second function.
+
+I hope you find this useful!
+
+==Performance==
+Did some performance tests in Garry's Mod to see what it could churn out:
+
+~3.000.000/s arithmetic operations (+-*/) on numbers, 2000 ops, 200 executions in 0.13s
+
+~850.000/s arithmetic operations (+-*/) on vectors, 2000 ops, 100 executions in 0.23s
+
+Although E2 can do a lot, it has quotas to prevent servers from lagging. If the amount of ops used in a tick exceeds the tickquota, then the expression shuts down. Every tick, the ops used minus the softquota is added to a counter, if that counter exceeds the hardquota, then the expression shuts down. If your expression is shutting down, then it is recommended you learn better coding practices, such as storing commonly used values in a variable.
+
+==Editor Shortcut Keys==
+{|style="background:#E6E6FA"
+!align="left" width="150"| Shortcut
+!align="left" width="250"| Description
+|-
+| Ctrl-Space || Validate (and move cursor to error)
+|-
+| Ctrl-S || Save
+|-
+| Ctrl-Q || Close
+|-
+| Ctrl-Z || Undo
+|-
+| Ctrl-Y || Redo
+|-
+| Ctrl-X || Cut
+|-
+| Ctrl-C || Copy
+|-
+| Ctrl-V || Paste
+|-
+| Ctrl-A || Select all
+|-
+| Ctrl-I / Tab || Indent
+|-
+| Ctrl-O / Shift-Tab || Outdent
+|-
+| Ctrl-K || Comment the selected block
+|-
+| Ctrl-Shift-K || Uncomment the selected block
+|-
+| Ctrl-F || Find
+|-
+| Ctrl-H || Replace
+|-
+| Ctrl-Up || Scroll up
+|-
+| Ctrl-Down || Scroll down
+|-
+| Ctrl-Left || Jump one word left
+|-
+| Ctrl-Right || Jump one word right
+|-
+| Ctrl-Home || Go to first line
+|-
+| Ctrl-End || Go to last line
+|-
+| Ctrl-D || Duplicate line
+|}
+
+==Tutorials==
+
+If you make a guide related to E2, please feel free to add it to this list!
+
+*[http://www.youtube.com/ElementWire ElementWire's YouTube channel]
+*[http://www.youtube.com/UltimateWire UltimateWire's YouTube channel]
+*[http://www.youtube.com/NickMBR NickMBR's YouTube channel PT-BR]
+*[http://www.youtube.com/dvdvideo1234 DVD's YouTube channel]
+*[https://docs.google.com/document/d/1MNKFwi8qnF4aPPiSTw0wYixiySx7x_rQcmDNyKGKhYg/pub Revan's Expression Gate 2 Guide - The Basics]
+*[https://web.archive.org/web/20160301112345/http://www.wiremod.com/forum/expression-2-discussion-help/9766-intermediate-guide-expression-2-a.html In-depth guide by Matte]
+*[https://web.archive.org/web/20160324212824/http://www.wiremod.com/forum/expression-2-discussion-help/32188-player-targeter-script.html Player Targeting E2 in detail]
+*[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html Expression 2 Guide]
+*[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index3edb.html Expression 2 Examples]
+*[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/indexe0aa-2.html E2 And Plugs with Buttons]
+
+Don't see the tutorial you need here?
+Check out the [https://web.archive.org/web/20160324213016/http://www.wiremod.com/forum/expression-2-discussion-help/22593-e2-all-about-tutorials-links-them-tips-making-them.html tutorial list] at the fourm archives.
+
+Still can't find the tutorial you need?
+Ask a question in [https://www.reddit.com/r/wiremod the subreddit] or the [https://discord.gg/cqJ45CT Discord server].
+
+==Console Commands==
+{|style="background:#E6E6FA"
+!align="left" width="210"| Command
+!align="left" width="*"| Description
+|-
+|wire_expression2_model &lt;model&gt; || Manually changes the expression's model.
+|-
+|wire_expression2_reload || Reloads all E2 extensions, useful for debugging your own extensions. Keep in mind that client-side files will be taken from gmod's cache in multi-player mode.
+|-
+|wire_expression2_debug 0/1 || Toggles debug mode, which shows info that might be useful for the developers. You need to do "wire_expression2_reload" after changing for this to have any effect.
+|-
+|wire_expression2_extension_enable &lt;extension&gt; || Enables the specified extension.
+|-
+|wire_expression2_extension_disable &lt;extension&gt; || Disables the specified extension.
+|-
+|wire_expression2_unlimited 0/1 || Enables/disables performance limiting.
+|-
+|}
+Note: Most E2 addons do not register themselves as extensions and thus cannot be turned on or off with the above commands. A notable exception is the [[propcore]] extension in the UWSVN, which is disabled by default.
+
+Also, you must run wire_expression2_reload in order for enabling/disabling extensions to take effect.
