@@ -53,6 +53,6 @@ You can even do neat tricks like returning different values for different keys. 
     if(TargetModeNeutral & Table:exists(ID)){ #Check if we have the target on the blacklist (0 return on steamID)
         Turret:shootAt(Target:pos())
     }elseif(!TargetModeNeutral){ #We're not neutral, target everyone that isn't our friend.
-        Turret:ShootAt(Target:pos())
+        Turret:shootAt(Target:pos())
     } #else do nothing
 }</pre>
