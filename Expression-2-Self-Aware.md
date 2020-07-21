@@ -4,6 +4,8 @@ With entity() you can use Entity-Support to get all the data from the expression
 
 Also, the chip has the ability to force itself. Forces aren't dispersed over a certain amount of time, all forces applied to an object within a tick are added up and then applied to the object. Force commands are best used with runOnTick(![Number](Type-Number.png "Number")) because you won't end up applying more than 1 force per tick and it is easier to do things like defy gravity.
 
+This page lists all of the available functions used by the selfaware extension. To see examples, check [[Expression 2 Examples: Self Aware]].
+
 | ...............Function...............       | Returns                             | Description                                                 |
 | -------------- |:-----------------------------------:| ----------------------------------------------------------- |
 | entity()        | ![Entity](Type-Entity.png "Entity") | Gets the entity of the expression            |
