@@ -276,9 +276,9 @@ Although not approved for use by the Wiremod development team for one reason or 
 !align="left" width="200"| Extension
 !align="left" width="600"| Description
 |-
-| [[Expression 2 Extension: placeholder]] || Placeholder description 1. <!-- Links to a page on this wiki
+| [[Expression 2 Extension: placeholder]] || Placeholder description 1. <!-- Links to a page on this wiki -->
 |-
-| [https://steamcommunity.com/sharedfiles/filedetails/?id=160250458 Expression 2 Unofficial: Placeholder] || Placeholder description 2. <!-- Links to an external website. In this case, Wiremod's workshop page.
+| [https://steamcommunity.com/sharedfiles/filedetails/?id=160250458 Expression 2 Unofficial: Placeholder] || Placeholder description 2. <!-- Links to an external website. In this case, Wiremod's workshop page. -->
 |}
 
 ==Directives==
