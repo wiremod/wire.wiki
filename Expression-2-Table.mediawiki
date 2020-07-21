@@ -25,7 +25,7 @@ Below is a function list from the Table core and Array core extensions. Any func
 !align="left" width="1100"| Example
 !align="left" width="1500"| Print
 |-
-| [T/A]:concat( [S,N,N] ) || [[Type-String.png]] || T=table(2,3), T["a",number]=4, print(T:concat()) || 23
+| T:concat( [S,N,N] ) || [[Type-String.png]] || T=table(2,3), T["a",number]=4, print(T:concat()) || 23
 |-
 !colspan="4" align="left"| Concatenates the elements of the table/array's numeric indices to a string. Optionally, a string delimiter may be used, which separates the concatenated elements in the returned string. You may also define the index to start at, and an index to end at, inclusively.
 |-
