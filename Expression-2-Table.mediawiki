@@ -3,9 +3,6 @@ Tables and Arrays are used to store variables into an ordered, accessible type o
 
 Arrays are functionally similar to tables, in particular being slightly more efficient, but they cannot store arrays or tables themselves, and do not have string key indices.
 
-===Examples===
-See [[Expression 2 Examples: Table]].
-
 {|style="background:#E6E6FA"
 !align="left" width="800"| Syntax
 !align="left" width="1100"| Description
