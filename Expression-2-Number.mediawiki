@@ -84,7 +84,7 @@ Tip: You can also use N:toString(2) and S:toNumber(2) to perform bitwise manipul
 |-
 |bShr(N,N) || [[Type-Number.png]] || Performs bitwise shift right on the first number by the amount of the second (Operator: N >> N)
 |-
-|bNot(N) || [[Type-Number.png]] || Performs a binary Not (Operator: Doesn't have one)
+|bNot(N) || [[Type-Number.png]] || Performs a binary Not
 |-
-|bNot(N,N) || [[Type-Number.png]] || Performs a binary Not. The second argument is the length of the number you wish to perform Not on in bits. (Operator: Doesn't have one)
+|bNot(N,N) || [[Type-Number.png]] || Performs a binary Not. The second argument is the length of the number you wish to perform Not on in bits.
 |}
