@@ -194,6 +194,7 @@ You can click any of these data types to visit pages that list all of the releva
 
 E2 extensions vastly extend the functionality of Expression 2 by adding new functions, data types, and features.
 
+===Core extensions===
 The Core extensions come with E2 by default, and cannot be disabled.
 
 {|style="background:#E6E6FA"
@@ -225,9 +226,9 @@ The Core extensions come with E2 by default, and cannot be disabled.
 | [[Expression 2 Core: Global Variable]] || Older GTable system used to communicate global variables between E2s
 |-
 | [[Expression 2 Core: Compatibility]] || Deprecated functions retained for compatibility with old E2 code. They may be removed at any time.
-|-
+|}
 
-
+===Toggleable extensions===
 This list will show all of the official extensions available to use in your game.
 
 '''Some of these extensions may cause unwanted interference with the operation of your server, and are disabled by default. Read their pages to find out why.'''
@@ -264,6 +265,18 @@ This list will show all of the official extensions available to use in your game
 | [[Expression 2 Extension: Sound]] || '''Unsafe''' || Allows E2 to play sounds.
 |-
 | [[Expression 2 Extension: Wiring]] || Safe || Allows the creation and deletion of wires between entities and getting wirelinks.
+|}
+
+===User-made extensions===
+Although not approved for use by the Wiremod development team for one reason or another, addon developers may list their third-party extensions here.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Extension
+!align="left" width="600"| Description
+|-
+| Expression 2 Extension: placeholder || Placeholder description 1.
+|-
+| Expression 2 Unofficial: Placeholder || Placeholder description 2.
 |}
 
 ==Directives==
