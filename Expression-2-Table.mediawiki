@@ -44,7 +44,10 @@ The element in this case doesn't really matter, since we only need the string ke
 Now if you want to add anyone to your friends list, you can add their Steam ID as a key to the table just as easily,
 <pre>Table[Player:steamID(),number] = 1</pre>
 and reference them later more efficiently.
-<pre>local ID = Target:steamID(), if(Table:exists(ID)){ }</pre>
+<pre>local ID = Target:steamID()
+if(Table:exists(ID)){
+    Door:open()
+}</pre>
 You can even do neat tricks like returning different values for different keys. Just in case you wanted to have a list of people your doorside turret will automatically set to kill.
 <pre>if(!Table[ID,number]){
     if(TargetModeNeutral & Table:exists(ID)){ #Check if we have the target on the blacklist (0 return on steamID)
