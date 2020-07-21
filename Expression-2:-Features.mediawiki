@@ -270,13 +270,15 @@ This list will show all of the official extensions available to use in your game
 ===User-made extensions===
 Although not approved for use by the Wiremod development team for one reason or another, addon developers may list their third-party extensions here.
 
+'''Please check to ensure that the linked pages actually refer to a safe location. Steam Workshop pages will refer to https://steamcommunity.com.'''
+
 {|style="background:#E6E6FA"
 !align="left" width="200"| Extension
 !align="left" width="600"| Description
 |-
-| Expression 2 Extension: placeholder || Placeholder description 1.
+| [[Expression 2 Extension: placeholder]] || Placeholder description 1. <!-- Links to a page on this wiki
 |-
-| Expression 2 Unofficial: Placeholder || Placeholder description 2.
+| [https://steamcommunity.com/sharedfiles/filedetails/?id=160250458 Expression 2 Unofficial: Placeholder] || Placeholder description 2. <!-- Links to an external website. In this case, Wiremod's workshop page.
 |}
 
 ==Directives==
