@@ -33,3 +33,23 @@ Below is a function list from the Table core and Array core extensions. Any func
 |-
 !colspan="4" align="left"| Concatenates the elements of the table/array's numeric indices to a string.
 |}
+
+==Lookup Tables==
+A common optimization trick using Tables involves the use of T:exists([[Type-String.png]]) to check if a table contains a string key [[Type-String.png]]. This avoids having to do long elseif chains to find one particular string in a set of referenced strings.
+
+For example, say you have an E2 door that only allows people on your friends list. How do know who to let through the door?<br/>We'll add yourself in to start.
+<pre>Table = table()
+Table["STEAM_0:0:0",number] = 1</pre>
+The element in this case doesn't really matter, since we only need the string key.
+Now if you want to add anyone to your friends list, you can add their Steam ID as a key to the table just as easily,
+<pre>Table[Player:steamID(),number] = 1</pre>
+and reference them later more efficiently.
+<pre>local ID = Target:steamID(), if(Table:exists(ID)){ }</pre>
+You can even do neat tricks like returning different values for different keys. Just in case you wanted to have a list of people your doorside turret will automatically set to kill.
+<pre>if(!Table[ID,number]){
+    if(TargetModeNeutral & !Table:exists(ID)){
+        Turret:shootAt(Target:pos())
+    }elseif(!TargetModeNeutral){
+        Turret:ShootAt(Target:pos())
+    } #else do nothing
+}</pre>
