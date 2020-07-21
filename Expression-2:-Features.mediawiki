@@ -126,7 +126,7 @@ E2 features three types of loop: while loops, for loops and foreach loops. These
 !align="left" width="450"| Example
 !align="left" width="1100"| Description
 |-
-| while () {} || while (A) {B++} || As long as the condition representing variable A is true, the code inside the brackets is executed. When it arrives to the end of the loop, the condition is checked again, and if it's still true, it will execute the loop again.<br/>You can use perf() in the condition to safely prevent the loop from exceeding the tick quota when it hits the end of the loop.
+| while () {} || while (A) {B++} || As long as the condition representing variable A is true, the code inside the brackets is executed. When it arrives to the end of the loop, the condition is checked again, and if it's still true, it will execute the loop again.<br/>You can use perf() in the condition to safely prevent the loop from exceeding the tick quota when it hits the end of the loop. Be mindful of any variables in the loop that are left incomplete, however.
 |-
 | for () {} || for (I = A, <nowiki>B[, C])</nowiki> {} || Adds a value C to the variable A over every iteration until it equals a value B.  If a step C is not specified it will be set to 1.<br/>You can use the iterator variable "I" inside the loop's code block, giving you a continuously changing number in sequence. It can also be used outside the for loop, too!<br/>Note that A and B are evaluated only once - if they are calculated from variables that the loop sets to new values, this will not change the number of iterations.
 |-
@@ -139,6 +139,8 @@ E2 features three types of loop: while loops, for loops and foreach loops. These
 
 ===Functions===
 Functions in Expression 2 return values from a given variable, or act on a variable directly. You can view a full list of functions for specific data types down below.
+
+There is also a very helpful feature built into the editor called the E2 Helper. You can search all registered functions by name, what type of value it takes, or what type of value it returns. Try looking for the "clk" functions!
 
 {|style="background:#E6E6FA"
 !align="left" width="200"| Syntax
