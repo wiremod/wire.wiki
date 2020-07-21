@@ -20,6 +20,8 @@ Functions and methods which conceptually return "true" or "false" return 1 and 0
 |-
 | <nowiki>==</nowiki> || if (A == B) {print(C)} || Equivalency comparison. Returns 1 when the two values being compared are exactly equal to one another.<br/>'''Tables and arrays cannot be compared equal.'''
 |-
+| != || if (A != B) {print(D)} || Nonequivalency comparison. Returns 1 when the two values being compared are not exactly equal to one another.<br/>'''Tables and arrays still cannot be compared.'''
+|-
 | ( ? : ) || D = A ? B : C || Ternary operator. If A is true then return B otherwise return C. Note: <code>A ?: B</code> is the same as <code>A ? A : B</code>
 |-
 | & || if (A & B) {C = 1} || Logical AND. Returns 1 if both A and B are true.
