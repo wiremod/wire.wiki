@@ -342,7 +342,7 @@ Possible values are all/none, but also a list of inputs.
 | @trigger Time Button || Will only trigger if the inputs Time or Button has changed
 |}
 
-More info can be found on the [https://github.com/adosikas/wire/wiki/E2%3A-Triggers Expression 2 Triggers] page.
+More info can be found on the [https://github.com/adosikas/wire/wiki/E2%3A-Triggers Expression 2 Triggers <nowiki>[Adosikas]</nowiki>] page.
 
 ===@model directive===
 
