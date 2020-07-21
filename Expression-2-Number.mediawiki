@@ -30,7 +30,7 @@ haha numbers go wheeeeeeee
 |-
 | - || A - B || Subtracts the right value from the left value, and returns the result.
 |-
-| * || C * D || Multiplies the right and left values together, and returns the result. ''This can also multiply vectors as a magnitude!''
+| <nowiki>*</nowiki> || C * D || Multiplies the right and left values together, and returns the result. ''This can also multiply vectors as a magnitude!''
 |-
 | / || E / F || Divides the left value over the right value and returns an exact decimal answer.
 |-
@@ -53,7 +53,7 @@ There is also a shorthand form of this to increment/decrement a variable by just
 |-
 | -= || A -= B + C || Sets the variable A equal to itself, minus B+C.
 |-
-| *= || if (A>8) {} || Returns 1 when the right value is either ''greater than or equal to'' the left value.
+| <nowiki>*=</nowiki> || if (A>8) {} || Returns 1 when the right value is either ''greater than or equal to'' the left value.
 |-
 | /= || if (A>8) {} || Returns 1 when the right value is either ''less than or equal to'' the left value.
 |-
