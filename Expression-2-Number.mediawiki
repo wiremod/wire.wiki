@@ -53,11 +53,38 @@ There is also a shorthand form of this to increment/decrement a variable by just
 |-
 | -= || A -= B + C || Sets the variable A equal to itself, minus B+C.
 |-
-| <nowiki>*=</nowiki> || if (A>8) {} || Returns 1 when the right value is either ''greater than or equal to'' the left value.
+| <nowiki>*=</nowiki> || A *= D || Sets A equal to A * D.
 |-
-| /= || if (A>8) {} || Returns 1 when the right value is either ''less than or equal to'' the left value.
+| /= || A /= E || Sets A equal to A / E.
 |-
-| %= || if (A>8) {} || Returns 1 when the right value is either ''less than or equal to'' the left value.
+| %= || A %= G || Sets A equal to A % G.
 |-
-| ^= || if (A>8) {} || Returns 1 when the right value is either ''less than or equal to'' the left value.
+| ^= || A ^= H || Sets A equal to A to the power of H.
+|}
+
+
+==Bitwise==
+'''Developed by:''' asiekierka, TomyLobo (made xor), and Divran (added operators)
+
+Bitwise operators act on numbers as if they were decimal-represented binary numbers.The individual bits of a number have operations taken against them. Wikipedia has a good explanation of each function: [http://en.wikipedia.org/wiki/Bitwise_operation http://en.wikipedia.org/wiki/Bitwise_operation]
+
+Tip: You can also use N:toString(2) and S:toNumber(2) to perform bitwise manipulation using the string functions.
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|bOr(N,N) || [[Type-Number.png]] || Performs bitwise OR against the two numbers (Operator: N <nowiki>||</nowiki> N)
+|-
+|bAnd(N,N) || [[Type-Number.png]] || Performs bitwise AND against the two numbers (Operator: N && N)
+|-
+|bXor(N,N) || [[Type-Number.png]] || Performs bitwise XOR against the two numbers (Operator: N ^^ N)
+|-
+|bShl(N,N) || [[Type-Number.png]] || Performs bitwise shift left on the first number by the amount of the second (Operator: N << N)
+|-
+|bShr(N,N) || [[Type-Number.png]] || Performs bitwise shift right on the first number by the amount of the second (Operator: N >> N)
+|-
+|bNot(N) || [[Type-Number.png]] || Performs a binary Not (Operator: Doesn't have one)
+|-
+|bNot(N,N) || [[Type-Number.png]] || Performs a binary Not. The second argument is the length of the number you wish to perform Not on in bits. (Operator: Doesn't have one)
 |}
