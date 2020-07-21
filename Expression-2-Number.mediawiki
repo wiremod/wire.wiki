@@ -3,17 +3,61 @@ It will also include syntax for comparison operations and bitwise ops.
 
 Example are shown here: [[Expression 2 Examples: Number]]
 
-==Numeric Comparison operators==
+==Comparison==
 {|style="background:#E6E6FA"
 !align="left" width="200"| Syntax
 !align="left" width="800"| Example
 !align="left" width="1100"| Description
 |-
-| > || if (A>8) {} || ''Greater than'' comparison. Returns 1 when the left value is greater than the right value.
+| > || if ( A>8 ) {} || ''Greater than'' comparison. Returns 1 when the left value is greater than the right value.
 |-
-| < || if (A<4) {} || ''Less than'' comparison. Returns 1 when the left value is less than the right value.
+| < || if ( A<4 ) {} || ''Less than'' comparison. Returns 1 when the left value is less than the right value.
 |-
-| >= || if (A>8) {} || Returns 1 when the right value is either ''greater than or equal to'' the left value.
+| >= || if ( A>=6 ) {} || Returns 1 when the right value is either ''greater than or equal to'' the left value.
 |-
-| <= || if (A>8) {} || Returns 1 when the right value is either ''less than or equal to'' the left value.
+| <= || if ( A<=14 ) {} || Returns 1 when the right value is either ''less than or equal to'' the left value.
+|}
+
+==Arithmetic==
+haha numbers go wheeeeeeee
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="800"| Example
+!align="left" width="1100"| Description
+|-
+| + || 3 + 8 || If you don't know what this does, I feel sorry for you.
+|-
+| - || A - B || Subtracts the right value from the left value, and returns the result.
+|-
+| * || C * D || Multiplies the right and left values together, and returns the result. ''This can also multiply vectors as a magnitude!''
+|-
+| / || E / F || Divides the left value over the right value and returns an exact decimal answer.
+|-
+| % || E % F || Divides the left value over the right value, and returns the remainder of the division.
+|-
+| ^ || 4 ^ N || Raises the left value to the Nth power exponent, and returns the result.
+|}
+
+==Assignment==
+Number variables can be reassigned a new value based on an arithmetic operator by simply appending an equal sign after it.<br/>The format <code>A += B</code>, is equivalent to doing <code>A = A + B</code>. This works for any arithmetic operation.
+
+There is also a shorthand form of this to increment/decrement a variable by just 1.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="800"| Example
+!align="left" width="1100"| Description
+|-
+| += || A += B - C || Sets the variable A equal to itself, plus B-C.
+|-
+| -= || A -= B + C || Sets the variable A equal to itself, minus B+C.
+|-
+| *= || if (A>8) {} || Returns 1 when the right value is either ''greater than or equal to'' the left value.
+|-
+| /= || if (A>8) {} || Returns 1 when the right value is either ''less than or equal to'' the left value.
+|-
+| %= || if (A>8) {} || Returns 1 when the right value is either ''less than or equal to'' the left value.
+|-
+| ^= || if (A>8) {} || Returns 1 when the right value is either ''less than or equal to'' the left value.
 |}
