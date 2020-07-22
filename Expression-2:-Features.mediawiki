@@ -293,11 +293,11 @@ Although not approved for use by the Wiremod development team for one reason or 
 
 Directives define some of the basic functionality of how an E2 runs, such as its name, variables, and input trigger method.
 
-===@name directive===
+====@name directive====
 
 Shows the name of the chip when you mouse over it. This is separate from components named with the wire Namer tool.
 
-===@inputs directive===
+====@inputs directive====
 
 You can define varibles here which act as wireable inputs on the Expression 2 chip.
 
@@ -308,7 +308,7 @@ You can define varibles here which act as wireable inputs on the Expression 2 ch
 | @inputs A || Shows "A" as an input in the Wire tool.
 |}
 
-===@outputs directive===
+====@outputs directive====
 
 Variables in @outputs are everything you want the chip to tell the world. They are automatically always persistent.
 
@@ -319,7 +319,7 @@ Variables in @outputs are everything you want the chip to tell the world. They a
 | @inputs B || Allows wireable inputs to accept "B" as an output from the chip.
 |}
 
-===@persist directive===
+====@persist directive====
 
 Ordinarily, variables created in an E2's code are discarded after the end of the execution.
 
@@ -334,7 +334,7 @@ As before, persistent variables cannot be made local.
 | @persist C || Variable "C" retains its value from the last execution of the E2.
 |}
 
-===@trigger directive===
+====@trigger directive====
 
 The trigger directive can selectively enable or disable inputs from triggering executions.
 Possible values are all/none, but also a list of inputs.
@@ -352,12 +352,12 @@ Possible values are all/none, but also a list of inputs.
 
 More info can be found on the [https://github.com/adosikas/wire/wiki/E2%3A-Triggers Expression 2 Triggers <nowiki>[Adosikas]</nowiki>] page.
 
-===@model directive===
+====@model directive====
 
 The model directive can be used to set the model of your expression chip.
 @model *model path*
 
-===@autoupdate directive===
+====@autoupdate directive====
 
 Using the autoupdate directive will enable auto updating. What this means is that whenever you paste a duplication of an E2 with autoupdate enabled, the E2 will check your files for a new version of that E2 and upload it.
 Note:
@@ -427,7 +427,7 @@ You can also retrieve returned values from functions. To do so, you must specify
  ReturnValue = Str()[string]
  print(ReturnValue) &#35;Will print "hello, world"
 
-===Notable features===
+====Notable features====
 This extension does not act the way you'd expect in a few situations. For example, let's say you made this function
  function table:doSomething(Index) {
     print(This[Index,number])
@@ -470,7 +470,7 @@ When reading an E2 that uses the include directive, you get the option to downlo
 
 Due to the nature of the include directive, it can only take a constant string, and not a variable.
 
-===Example===
+====Example====
 main.txt:
 <pre>
  @name Include e2 main
