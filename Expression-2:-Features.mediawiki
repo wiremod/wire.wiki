@@ -1,3 +1,5 @@
+This page was created as a copy of the existing [[Expression 2]] page. It was made to revamp the format of it and allow users to edit the page as intended without Github doing weird shit.
+
 This wiki has been created so that everyone with a github account can contribute to the documentation, so please do.  If what you are looking for isn't listed here, use [https://www.reddit.com/r/wiremod the subreddit] or the [https://discord.gg/H8UKY3Y Discord server].
 
 ==Syntax==
