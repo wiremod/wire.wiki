@@ -470,22 +470,22 @@ Due to the nature of the include directive, it can only take a constant string, 
 
 ===Example===
 main.txt:
-<code>
+<pre>
  @name Include e2 main
  
  #include "lib/functions"
  
  includedFunction();
-</code>
+</pre>
 
 lib/functions.txt:
-<code>
+<pre>
  @name Include e2 example
 
  function includedFunction(){
     print("Hello includes!")
  }
-</code>
+</pre>
 
 ==Performance==
 Did some performance tests in Garry's Mod to see what it could churn out:
