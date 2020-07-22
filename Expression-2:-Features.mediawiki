@@ -132,7 +132,7 @@ E2 features three types of loop: while loops, for loops and foreach loops. These
 !align="left"| Example
 !align="left"| Description
 |-
-| while (A) {} || while (B) {B--} || As long as the condition representing variable A is true, the code inside the brackets is executed. When it arrives to the end of the loop, the condition is checked again, and if it's still true, it will execute the loop again.<br/>You can use perf() in the condition to safely prevent the loop from exceeding the tick quota when it hits the end of the loop. Be mindful of any variables in the loop that are left incomplete, however.
+| while (A) {} || while (B) {B&#8209;&#8209;} || As long as the condition representing variable A is true, the code inside the brackets is executed. When it arrives to the end of the loop, the condition is checked again, and if it's still true, it will execute the loop again.<br/>You can use perf() in the condition to safely prevent the loop from exceeding the tick quota when it hits the end of the loop. Be mindful of any variables in the loop that are left incomplete, however.
 |-
 | for <nowiki>(A=B,C[,D])</nowiki> {} || for (I=1,Count,2) {} || Adds a value D to the variable A over every iteration until it equals a value C, starting from B. If a step D is not specified it will be set to 1.<br/>You can use the iterator variable "I" inside the loop's code block, giving you a continuously changing number in sequence. It can also be used outside the for loop, too!<br/>Note that A and B are evaluated only once - if they are calculated from variables that the loop sets to new values, this will not change the number of iterations.
 |-
