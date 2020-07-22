@@ -136,7 +136,7 @@ E2 features three types of loop: while loops, for loops and foreach loops. These
 |-
 | for <nowiki>(A=B,C[,D])</nowiki> {} || for (I=1,Count,2) {} || Adds a value D to the variable A over every iteration until it equals a value C, starting from B. If a step D is not specified it will be set to 1.<br/>You can use the iterator variable "I" inside the loop's code block, giving you a continuously changing number in sequence. It can also be used outside the for loop, too!<br/>Note that A and B are evaluated only once - if they are calculated from variables that the loop sets to new values, this will not change the number of iterations.
 |-
-| foreach (A,B:type=C) {} || foreach (K, V:bone = Table) {} || Loops over each element B of the specified type in the table/array C, with its respective keyvalue A. Elements that are not of the specified types are skipped. Elements can be added, removed, or modified. However, elements that are added will not be processed in the current loop.<br/>'''Will only loop through string indexes when using tables.''' Arrays don't have string 
+| foreach (A,B:type=C) {} || foreach (K, V:bone = Table) {} || Loops over each element B of the specified type in the table/array C, with its respective keyvalue A. Elements that are not of the specified types are skipped. Elements can be added, removed, or modified. However, elements that are added will not be processed in the current loop. '''Will only loop through string indexes when using tables.'''
 |-
 | continue || if (A) {continue} || '''Can only be used within a while/for/foreach loop'''. This will immediately return to the start of the loop, skipping any following instructions.
 |-
