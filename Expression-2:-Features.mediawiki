@@ -468,7 +468,7 @@ When reading an E2 that uses the include directive, you get the option to downlo
 
 Due to the nature of the include directive, it can only take a constant string, and not a variable.
 
-====Example====
+===Example===
 main.txt:
 <code>
  @name Include e2 main
