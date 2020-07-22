@@ -109,7 +109,7 @@ Tables and Arrays are used to store variables into an ordered, accessible type o
 
 Arrays are functionally similar to tables, in particular being slightly more efficient, but they cannot store arrays or tables themselves, and do not have string key indices.
 
-They are described in more detail in the respective datatype page [[Expression 2 Table|Expression 2 Tables]].
+They are described in more detail in the respective datatype page [[Expression 2 Table]].
 
 {|style="background:#E6E6FA"
 !align="left" width="800"| Syntax
@@ -182,7 +182,7 @@ You can click any of these data types to visit pages that list all of the releva
 |-
 |[[Type-Bone.png]] || [[Expression 2 Bone|Bone]]
 |-
-|[[Type-Array.png]] / [[Type-Table.png]] || [[Expression 2 Table|Arrays and Tables]]
+|[[Type-Array.png]] / [[Type-Table.png]] || [[Expression 2 Table|Array / Table]]
 |-
 |[[Type-WireLink.png]] || [[Expression 2 Wirelink|Wirelink]]
 |-
