@@ -37,7 +37,7 @@ Can also be used to check if a variable has changed.
 |-
 | ~ || if (~A & A) {} || '''Must precede an input variable.''' Returns 1 if the expression was triggered by the given input.
 |-
-| changed() || if(changed(B)) {} || Alternative to ~, $. Works on non-input values, but is functionally different. If the value given is no longer the value from when this changed() was last called, returns 1. Otherwise returns 0.
+| changed() || if(changed(B)) {} || Alternative to ~, $. Works on non-input values, but is functionally different. If the value given is no longer the same value from when this changed() was last called, return 1. Otherwise return 0.
 |-
 | if () {} || if (A) {B = C} || If the value (the condition) between the parentheses is true, then run the statements between the braces.
 |-
