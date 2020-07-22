@@ -363,47 +363,6 @@ Note:
 * To disable autoupdate, simply don't write @autoupdate
 * If you for some reason need to get an old version of your E2 from a dupe, you will have to temporarily change the name of your E2 so that the autoupdate feature doesn't find the file. Then it'll silently fail and leave you with the old code.
 
-===@include directive===
-
-'''Developed by:''' Divran, Rusketh
-
-This extension allows you to split up an E2 into several files and then include the code in those files in your main E2, which can help keep things more organized when your expressions gets more complex.
-
-{|style="background:#E6E6FA"
-!align="left" width="200"| Syntax
-!align="left" width="300"| Example
-!align="left" width="1250"| Description
-|-
-| &#35;include "" || &#35;include "myincludes/file" || The include line will be the location where the referenced E2 will be executed. <br/> Note that .txt is omitted.
-|}
-
-Apart from global variables, everything in the included E2 is run in their own environment. Also, all of the directives, except for name and model, is merged with the main E2.
-
-Remember to ''always'' use include inside an "if (first())" (or similar) statement.
-
-When reading an E2 that uses the include directive, you get the option to download just the main E2 or everything. Keep in mind that if you want to update the E2, you have to save the expressions in the same location as where the E2 expects to find them. If you don't do this, you will get a file not found error.
-
-Due to the nature of the include directive, it can only take a constant string, and not a variable.
-
-====Example====
-main.txt:
-<code>
- @name Include e2 main
- 
- #include "lib/functions"
- 
- includedFunction();
-</code>
-
-lib/functions.txt:
-<code>
- @name Include e2 example
-
- function includedFunction(){
-    print("Hello includes!")
- }
-</code>
-
 ==User-defined Function System==
 '''Developed by:''' Rusketh
 
@@ -486,6 +445,47 @@ Now, there is a slight issue with this. If you make two similar functions, like 
 If you do this, you will not be able to call the first of the two (table:doSomething(index)) because it will prioritize the second function.
 
 I hope you find this useful!
+
+==#include operator==
+
+'''Developed by:''' Divran, Rusketh
+
+This extension allows you to split up an E2 into several files and then include the code in those files in your main E2, which can help keep things more organized when your expressions gets more complex.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="300"| Example
+!align="left" width="1250"| Description
+|-
+| &#35;include "" || &#35;include "myincludes/file" || The include line will be the location where the referenced E2 will be executed. <br/> Note that .txt is omitted.
+|}
+
+Apart from global variables, everything in the included E2 is run in their own environment. Also, all of the directives, except for name and model, is merged with the main E2.
+
+Remember to ''always'' use include inside an "if (first())" (or similar) statement.
+
+When reading an E2 that uses the include directive, you get the option to download just the main E2 or everything. Keep in mind that if you want to update the E2, you have to save the expressions in the same location as where the E2 expects to find them. If you don't do this, you will get a file not found error.
+
+Due to the nature of the include directive, it can only take a constant string, and not a variable.
+
+====Example====
+main.txt:
+<code>
+ @name Include e2 main
+ 
+ #include "lib/functions"
+ 
+ includedFunction();
+</code>
+
+lib/functions.txt:
+<code>
+ @name Include e2 example
+
+ function includedFunction(){
+    print("Hello includes!")
+ }
+</code>
 
 ==Performance==
 Did some performance tests in Garry's Mod to see what it could churn out:
