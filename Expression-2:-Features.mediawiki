@@ -137,7 +137,7 @@ Wirelinks are syntactically similar to tables but operate on a different basis. 
 |-
 | Wirelink["Input",type] = InVar || You can change the inputs of a wirelinked entity directly through E2 code.
 |-
-| EGP:egpFunction(...) || Because wirelinks are their own data type and not a traditional variable, they may have sets of functions specific to certain entities.
+| @inputs EGP:wirelink<br/>EGP:egpFunction(...) || Because wirelinks are their own data type and not a traditional variable, they may have sets of functions specific to certain entities.
 |}
 
 ===Loops===
