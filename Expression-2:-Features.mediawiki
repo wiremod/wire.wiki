@@ -126,6 +126,20 @@ They are described in more detail in the respective datatype page [[Expression 2
 | VarArray["beef",vector] = Vec || This assignment is invalid, as arrays do not have string keys.
 |}
 
+====Wirelinks====
+Wirelinks are syntactically similar to tables but operate on a different basis. They're restricted to being inputs only, but they act as two-way communication between the E2 and the wirelinked entity.
+
+{|style="background:#E6E6FA"
+!align="left" width="800"| Syntax
+!align="left" width="1100"| Description
+|-
+| Wirelink["Output",type] || This will return the wire output named "Output" given by the wirelink entity.
+|-
+| Wirelink["Input",type] = InVar || You can change the inputs of a wirelinked entity directly through E2 code.
+|-
+| EGP:egpFunction(...) || Because wirelinks are their own data type and not a traditional variable, they may have sets of functions specific to certain entities.
+|}
+
 ===Loops===
 E2 features three types of loop: while loops, for loops and foreach loops. These allow instructions to be repeated many times in one execution, rather than relying on multiple executions to perform repeat tasks. Be aware that loops that perform too many instructions during an execution will exceed the E2's op quota and cause it to stop running (see "Performance" below).
 
