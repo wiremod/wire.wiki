@@ -1,8 +1,6 @@
 This is a full list of functions provided by E2's number extension.
 It will also include syntax for comparison operations and bitwise ops.
 
-Example are shown here: [[Expression 2 Examples: Number]]
-
 ==Comparison==
 {|style="background:#E6E6FA"
 !align="left" width="200"| Syntax
@@ -92,3 +90,5 @@ Tip: You can also use N:toString(2) and S:toNumber(2) to perform bitwise manipul
 |-
 |bNot(N,N) || [[Type-Number.png]] || Performs a binary Not. The second argument is the length of the number you wish to perform Not on in bits.
 |}
+
+==General function list==
