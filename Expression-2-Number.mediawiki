@@ -49,6 +49,10 @@ There is also a shorthand form of this to increment/decrement a variable by just
 !align="left" width="800"| Example
 !align="left" width="1100"| Description
 |-
+| ++ || A++ || Increments variable A by 1.
+|-
+| -- || B-- || Decrements variable B by 1.
+|-
 | += || A += B - C || Sets the variable A equal to itself, plus B-C.
 |-
 | -= || A -= B + C || Sets the variable A equal to itself, minus B+C.
