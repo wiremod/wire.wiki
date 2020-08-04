@@ -292,7 +292,7 @@ For example, with 8 binary bits in a word, <code>00000000</code>, they can be ei
 |OR || 11111100 ''(252)'' || 00111111 ''(63)'' || 11111111 ''(255)''
 || OR operation. If there is a 1 on either word at that bit register, the resulting bit will be 1. Both bits must be 0 for a 0 bit.
 |-
-|XOR || 11111100 ''(252)'' || 00111111 ''(63)'' || 00111100 ''(60)''
+|XOR || 11111100 ''(252)'' || 00111111 ''(63)'' || 11000011 ''(195)''
 || Exclusive OR operation. Checks if there's a difference between the bits. A word's bit register must be 1, and the other 0, for a 1 bit to result. However, a 0 bit occurs when both bits are 0 or when both bits are 1.
 |-
 |BSR || 11111100 ''(252)'' || - || 01111110 ''(126)''
