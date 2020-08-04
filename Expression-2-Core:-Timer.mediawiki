@@ -39,13 +39,78 @@ This is why it's important to keep track of where and how you're scheduling your
 |-
 |interval(N) || - || Runs the E2 again in N milliseconds. Rounds up to the nearest game tick. (EG. 66 tick will round in 15ms increments)<br>''Same as using '''timer("interval",N)'''''
 |-
+|timer(S,N) || - || Schedules a timer with the name '''S''' to run the E2 after '''N''' milliseconds.
+|-
+|stoptimer(S) || - || When called before a timer is executed, stops and cancels the timer. '''Note timer priorities below.'''
+|-
+|stopAllTimers() || - || Cancels all active timers. (including interval, if called before executing)
+|-
 |clk() || [[Type-Number.png]] || Returns 1 if the current execution was caused by the interval timer. ''Same as using '''clk("interval")'''''
 |-
-|timer(S,N) || [[Type-Number.png]] || Schedules a timer with the name '''S''' to run the E2 after '''N''' milliseconds.
-|-
 |clk(S) || [[Type-Number.png]] || Returns 1 if the current execution was caused by the timer named '''S.'''
+|-
+|clkName() || [[Type-String.png]] || Returns the name of the timer that executed the E2.
+|-
+|getTimers() || [[Type-Array.png]] || Returns a list of all currently scheduled, active timers.
 |}
+
+====Timer priority====
+If you have a case where two or more timers are set to execute on the same tick, they'll run in alphabetical order. However, interval has a higher priority than a named timer.
+
+For example:
+<pre>if(first()){timer("testa",100),timer("testb",100),interval(100)}else{
+    if(clk("testa")){stoptimer("testb"),print("Clked on test2. Stopped test1.")}
+    if(clk("testb")){stoptimer("testa"),print("Clked on test1. Stopped test2.")}
+    if(clk("interval")){print("Clked interval.")}
+}</pre>
+With this code, three timers execute in 100ms. "testa," "testb," and "interval." When it runs, <code>Clked interval.</code> is the first to print. Then, the timer named "testa" executes, stopping "testb" from executing. Switching "testb" with a character further behind sequence than "testa," such as the character <code>1</code>, will cause what was previously "testb" to execute first instead.
 
 ==Realtime-related functions==
 These functions don't really have anything to do with the timers system in E2, but they do return values related to time.
 
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|curTime() || [[Type-Number.png]] || Returns the current game world time since the map loaded. This scales with things such as game lag and host_timescale.
+|-
+|realTime() || [[Type-Number.png]] || Returns the real world time since the server has started. Only updates whenever the server processes a frame.
+|-
+|sysTime() || [[Type-Number.png]] || Returns a highly accurate system time since the server started, ideal for benchmarking. Unlike realtime, this will recall whatever the real value is, the moment it is called.
+|-
+|date([N]) || [[Type-Table.png]] || Returns a table describing the current date. The keys of this table can be previewed further below.<br>When given a number, it will return the values of the table for the number of seconds passed since 6:00PM, 31st Dec 1969.
+|-
+|dateUTC([N]) || [[Type-Table.png]] || Same as ''date()'' but adjusted to the UTC standard, instead of being based in the server's timezone.
+|-
+|time(S) || [[Type-Number.png]] || Precursor to ''date().'' Returns the same values as the strings of the table keys returned by that function, but used differently. Not really deprecated per-se.
+|-
+|time() || [[Type-Number.png]] || Returns the number of seconds passed since 6:00PM, 31st Dec 1969 using the server's timezone.
+|-
+|time(T) || [[Type-Number.png]] || Accepts a table containing date keys described below. Returns the number of seconds passed since 6:00PM, 31st Dec 1969 at the specified date in the table.
+|}
+
+====Date Table====
+{|style="background:#E6E6FA"
+!align="left" width="150"| String key
+!align="left" width="60"| Description
+!align="left" width="1000"| Description
+|-
+|year|| The current year, A.D.
+|-
+|month|| The current month of the year
+|-
+|day|| The current day of the month
+|-
+|hour|| The current hour of the day
+|-
+|wday|| The current day of the week, numeric, starting from 1 on Sunday.
+|-
+|isdst|| Boolean. Returns 1 when Daylight Savings Time is in effect in this timezone.
+|-
+|min|| The number of minutes on the hour
+|-
+|sec|| The number of seconds on the minute
+|-
+|yday|| The number of days passed in the year
+|}
