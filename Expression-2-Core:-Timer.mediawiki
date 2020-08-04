@@ -7,7 +7,7 @@ How do you get it to only run certain pieces of your code? To do that, '''you'll
 ==Basic Triggers==
 At the very core of E2, it must be triggered by something in order to run after it initially spawns. This can be from either what was previously scheduled, or by external means, such as a wired input that was updated and changed.
 
-'''By default, ''all inputs'' will trigger an E2 to run its entire code.''' To change this, you can use the '''[[Expression 2: Features#@trigger|@trigger]]''' directive to only allow certain inputs to trigger the expression, or use '''@trigger none''' to disable input triggering altogether.
+'''By default, ''all inputs'' will trigger an E2 to run its entire code.''' To change this, you can use the '''[[Expression 2: Features#@trigger directive|@trigger directive]]''' to only allow certain inputs to trigger the expression, or use '''@trigger none''' to disable input triggering altogether.
 
 {|style="background:#E6E6FA"
 !align="left" width="150"| Function
