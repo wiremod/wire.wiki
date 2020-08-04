@@ -1,1 +1,3 @@
-Please do not alter this page manually. I have automated the content change using a single mouse click!
+Please do not alter e2 docs pages manually.
+
+They are automatically generated from E2Helper descriptions, please submit a pull request to those instead.
