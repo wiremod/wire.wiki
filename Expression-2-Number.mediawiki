@@ -130,8 +130,6 @@ There is also a shorthand form of this to increment/decrement a variable by just
 |-
 |sign(N) || [[Type-Number.png]] || Returns the sign of the given value. 1 for positive values, -1 for negative values, and 0 for anything else.
 |-
-|wrap(N₁,N₂) || [[Type-Number.png]] || Performs (N₁+N₂) % (N₂*2) - N₂.<br>Performs a wrapping calculation around 0 with a range of N₂.<br>''wrap(89,90) returns 89, wrap(92,90) returns -88.''
-|-
 |sqrt(N) || [[Type-Number.png]] || Returns the square root of the given value.
 |-
 |cbrt(N) || [[Type-Number.png]] || Returns the cubic root of the given value.
@@ -148,7 +146,7 @@ There is also a shorthand form of this to increment/decrement a variable by just
 |-
 |frexp(N) || [[Type-Vector2.png]] || Returns the mantissa and exponent of the given floating-point number as a vector2 (X component holds a mantissa, and Y component holds an exponent)
 |-
-|frac(N) || [[Type-Number.png]] || Returns the decimal (fractional) component of a number.<br>-1.4 returns -0.4, 2.6 returns 0.6. 
+|wrap(N₁,N₂) || [[Type-Number.png]] || Performs (N₁+N₂) % (N₂*2) - N₂.<br>Performs a wrapping calculation around 0 with a range of N₂.<br>''wrap(89,90) returns 89, wrap(92,90) returns -88.''
 |}
 
 ====Rounding====
