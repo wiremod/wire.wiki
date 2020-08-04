@@ -25,6 +25,12 @@ At the very core of E2, it must be triggered by something in order to run after 
 |runOnTick(N) || - || Sets the expression to run every physics tick. 1 to enable, and 0 to disable. Persists between executions.
 |-
 |tickClk() || [[Type-Number.png]] || Returns 1 if the current execution was caused by the tick clock.
+|-
+|first() || [[Type-Number.png]] || Returns 1 if this is the first time the E2 has executed (Just spawned in). Persists across duplication.
+|-
+|last() || [[Type-Number.png]] || Returns 1 if this is the last time the E2 will execute. Requires runOnLast() to have been enabled.
+|-
+|runOnLast(N) || - || Schedules an E2 to run its code when it is about to be removed, undone, or otherwise. 1 to enable, 0 to disable.
 |}
 
 More triggers can be found throughout the various extensions. Really, it's easier just to search for "runOn" and "clk" in the E2 helper.
