@@ -87,7 +87,7 @@ These functions don't really have anything to do with the timers system in E2, b
 |-
 |time() || [[Type-Number.png]] || Returns the number of seconds passed since 6:00PM, 31st Dec 1969 using the server's timezone.
 |-
-|time(T) || [[Type-Number.png]] || Accepts a table containing date keys described below. Returns the number of seconds passed since 6:00PM, 31st Dec 1969 at the specified date in the table.
+|time(T) || [[Type-Number.png]] || Accepts a table containing date keys described below. Returns the number of seconds passed since 6:00PM, 31st Dec 1969 at the specified date in the table. '''Requires year, month, and day.'''
 |}
 
 ====Date Table====
