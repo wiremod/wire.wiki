@@ -195,7 +195,7 @@ You can define varibles here which act as wireable inputs on the Expression 2 ch
 |-
 | @inputs A || Shows "A" as am input in the Wire tool. Accepts numbers.
 |-
-| @inputs B:vector || Describes "B" as a vector input. 
+| @inputs B:vector || Describes "B" as a vector input. Accepts vectors.
 |-
 | @inputs <nowiki>[C D E]</nowiki>:entity || Groups the inputs C, D and E, and types them as entity inputs. Used to save space & ease of typing.
 |}
