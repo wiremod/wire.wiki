@@ -1,4 +1,4 @@
-'''''[[Expression 2: Features#Core extensions|<< Go back to Expression 2: Features]]'''''
+'''''[[Expression 2 Features#Core extensions|<< Go back to Expression 2: Features]]'''''
 
 Timers in E2 are used to schedule ahead another execution. Whenever '''''anything''''' tells the expression to update itself, '''all of its code runs at once.'''
 
