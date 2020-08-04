@@ -259,7 +259,7 @@ Note:
 * To disable autoupdate, simply don't write @autoupdate
 * If you for some reason need to get an old version of your E2 from a dupe, you will have to temporarily change the name of your E2 so that the autoupdate feature doesn't find the file. Then it'll silently fail and leave you with the old code.
 
-==User-defined Function System==
+===User-defined Function System===
 '''Developed by:''' Rusketh
 
 This allows the user to create functions in their E2 code. Functions must be defined before they are used, which means they are typically at the top of the code. Functions are created at runtime so they should only be declaired once, additionally this also allows you overwrite existing custom functions as long as the return type is not changed. Existing predefined functions may not be overwritten or changed.
@@ -296,7 +296,7 @@ Functions can also be defined as methods of another type. While inside the funct
 
 Functions will also run inside there own environment. See the 'E2 Variable Scopes' section for more information.
 
-==Callable strings==
+===Callable strings===
 '''Developed by:''' Divran
 
 This extension is a replacement for the idea of having functions as objects. Because making functions objects was such a massive undertaking, it was made possible to use strings instead.
@@ -341,7 +341,7 @@ If you do this, you will not be able to call the first of the two (table:doSomet
 
 I hope you find this useful!
 
-==#include operator==
+===#include operator===
 
 '''Developed by:''' Divran, Rusketh
 
