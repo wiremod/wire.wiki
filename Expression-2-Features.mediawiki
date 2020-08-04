@@ -37,7 +37,7 @@ Can also be used to check if a variable has changed.
 |-
 | -> || ->Input or ->Output || If you use it on an input, it returns 1 if the input is wired to something. If you use it on an output, it returns the number of wires to the output.
 |-
-| ~ || if (~A & A) {} || '''Must precede an input variable.''' Returns 1 if the expression was triggered by the given input. You can read more about triggering on the [[Expression 2 Core: Timer]] page
+| ~ || if (~A & A) {} || '''Must precede an input variable.''' Returns 1 if the expression was triggered by the given input. You can read more about triggering on the [[Expression 2 Core Timer]] page
 |-
 | changed() || if(changed(B)) {} || Alternative to ~, $. Works on non-input values, but is functionally different. If the value given is no longer the same value from when this changed() was last called, return 1. Otherwise return 0.
 |-
@@ -389,31 +389,32 @@ You can click any of these data types to visit pages that list all of the releva
 
 {|style="background:#E6E6FA"
 !align="left" width="*"| Shorthand
-!align="left" width="150"| Datatype
+!align="left" width="150"| Datatype & examples
+!align="left" width="150"| Function list
 |-
-|[[Type-Number.png]] || [[Expression 2 Number|Number]]
+|[[Type-Number.png]] || [[Expression 2 Number|Number]] || [[e2 docs number|<nowiki>[*]</nowiki>]]
 |-
-|[[Type-Vector2.png]] / [[Type-Vector.png]] / [[Type-Vector4.png]] || [[Expression 2 Vector|2D / 3D / 4D Vector]]
+|[[Type-Vector2.png]] / [[Type-Vector.png]] / [[Type-Vector4.png]] || [[Expression 2 Vector|2D / 3D / 4D Vector]] || [[e2 docs vector2|<nowiki>[vector2]</nowiki>]] [[e2 docs vector|<nowiki>[vector3]</nowiki>]]
 |-
-|[[Type-Angle.png]] || [[Expression 2 Angle|Angle]]
+|[[Type-Angle.png]] || [[Expression 2 Angle|Angle]] || [[e2 docs angle|<nowiki>[*]</nowiki>]]
 |-
-|[[Type-String.png]] || [[Expression 2 String|String]]
+|[[Type-String.png]] || [[Expression 2 String|String]] || [[e2 docs string|<nowiki>[*]</nowiki>]]
 |-
-|[[Type-Entity.png]] || [[Expression 2 Entity|Entity]]
+|[[Type-Entity.png]] || [[Expression 2 Entity|Entity]] || [[e2 docs entity|<nowiki>[entity]</nowiki>]] [[e2 docs player|<nowiki>[player]</nowiki>]]
 |-
-|[[Type-Bone.png]] || [[Expression 2 Bone|Bone]]
+|[[Type-Bone.png]] || [[Expression 2 Bone|Bone]] || [[e2 docs bone|<nowiki>[*]</nowiki>]]
 |-
-|[[Type-Array.png]] / [[Type-Table.png]] || [[Expression 2 Table|Array / Table]]
+|[[Type-Array.png]] / [[Type-Table.png]] || [[Expression 2 Table|Array / Table]] || [[e2 docs array|<nowiki>[array]</nowiki>]] [[e2 docs table|<nowiki>[table]</nowiki>]]
 |-
-|[[Type-WireLink.png]] || [[Expression 2 Wirelink|Wirelink]]
+|[[Type-WireLink.png]] || [[Expression 2 Wirelink|Wirelink]] || [[e2 docs wirelink|<nowiki>[*]</nowiki>]]
 |-
-|[[Type-RangerData.png]] || [[Expression 2 Extension: Ranger|Ranger Data]]
+|[[Type-RangerData.png]] || [[Expression 2 Extension: Ranger|Ranger Data]] || [[e2 docs ranger|<nowiki>[*]</nowiki>]]
 |-
-|[[Type-Matrix2.png]] / [[Type-Matrix.png]] / [[Type-Matrix4.png]] || [[Expression 2 Matrix|2x2 / 3x3 / 4x4 Matrix]]
+|[[Type-Matrix2.png]] / [[Type-Matrix.png]] / [[Type-Matrix4.png]] || [[Expression 2 Matrix|2x2 / 3x3 / 4x4 Matrix]] || [[e2 docs matrix|<nowiki>[*]</nowiki>]]
 |-
-|[[Type-ComplexNumber.png]] || [[Expression 2 Complex|Complex number]]
+|[[Type-ComplexNumber.png]] || [[Expression 2 Complex|Complex number]] || [[e2 docs complex|<nowiki>[*]</nowiki>]]
 |-
-|[[Type-Quaternion.png]] || [[Expression 2 Quaternion|Quaternion]]
+|[[Type-Quaternion.png]] || [[Expression 2 Quaternion|Quaternion]] || [[e2 docs quaternion|<nowiki>[*]</nowiki>]]
 |-
 |}
 
@@ -426,33 +427,34 @@ The Core extensions come with E2 by default, and cannot be disabled.
 
 {|style="background:#E6E6FA"
 !align="left" width="200"| Extension
+!align="left" width="300"| Function Listing
 !align="left" width="400"| Description
 |-
-| [[Expression 2 Core]] || Core functionality, including loops, variables, logic, and some triggers
+| [[Expression 2 Core]] || [[e2 docs core|<nowiki>[*]</nowiki>]]  || Core functionality, including loops, variables, logic, and some triggers
 |-
-| [[Expression 2 Core: Debug]] || Debug functions such as printing
+| [[Expression 2 Core Debug]] || [[e2 docs debug|<nowiki>[*]</nowiki>]]  || Debug functions such as printing
 |-
-| [[Expression 2 Self Aware|Expression 2 Core: Self-Aware]] || Functions that act on or refer to the Expression 2 itself
+| [[Expression 2 Self Aware]] || [[e2 docs selfaware|<nowiki>[*]</nowiki>]]  || Functions that act on or refer to the Expression 2 itself
 |-
-| [[Expression 2 Core: Timer]] || Timer functionality, and related triggers
+| [[Expression 2 Core Timer]] || [[e2 docs timer|<nowiki>[*]</nowiki>]]  || Timer functionality, and related triggers
 |-
-| [[Expression 2 Core: Server Info]] || Easy access to information regarding the current server & game map
+| [[Expression 2 Core Server Info]] || [[e2 docs serverinfo|<nowiki>[*]</nowiki>]]  || Easy access to information regarding the current server & game map
 |-
-| [[Expression 2 Core: Chat]] || Chat functions & triggers
+| [[Expression 2 Core Chat]] || [[e2 docs chat|<nowiki>[*]</nowiki>]]  || Chat functions & triggers
 |-
-| [[Expression 2 Core: Weapon]] || Functions to get what weapons the player has.
+| [[Expression 2 Core Weapon]] || [[e2 docs weapon|<nowiki>[*]</nowiki>]]  || Functions to get what weapons the player has.
 |-
-| [[Expression 2 Core: Color]] || Color functions, either for Entities or for other wire components such as digital screens
+| [[Expression 2 Core Color]] || [[e2 docs color|<nowiki>[*]</nowiki>]]  || Color functions, either for Entities or for other wire components such as digital screens
 |-
-| [[Expression 2 Core: EGPv3]] || Functions for the Expression Graphics Processor v3
+| [[Expression 2 Core EGPv3]] || [[e2 docs egpfunctions|<nowiki>[*]</nowiki>]]  || Functions for the Expression Graphics Processor v3
 |-
-| [[Expression 2 Core: Data Signals]] || Datasignal functionality used to communicate between E2s in the game world
+| [[Expression 2 Core Data Signals]] || [[e2 docs datasignal|<nowiki>[*]</nowiki>]]  || Datasignal functionality used to communicate between E2s in the game world
 |-
-| [[Expression 2 Core: Signal]] || Signal library. Probably deprecated.
+| [[Expression 2 Core Signal]] || [[e2 docs signal|<nowiki>[*]</nowiki>]]  || Signal library. Probably deprecated.
 |-
-| [[Expression 2 Core: Global Variable]] || Older GTable system used to communicate global variables between E2s
+| [[Expression 2 Core Global Variable]] || [[e2 docs globalvars|<nowiki>[*]</nowiki>]]  || Older GTable system used to communicate global variables between E2s
 |-
-| [[Expression 2 Core: Compatibility]] || Deprecated functions retained for compatibility with old E2 code. They may be removed at any time.
+| [[Expression 2 Core Compatibility]] || [[e2 docs compat|<nowiki>[*]</nowiki>]]  || Deprecated functions retained for compatibility with old E2 code. They may be removed at any time.
 |}
 
 ===Toggleable extensions===
@@ -463,49 +465,61 @@ This list will show all of the official extensions available to use in your game
 {|style="background:#E6E6FA"
 !align="left" width="200"| Extension
 !align="left" width="400"| Safe/Unsafe
+!align="left" width="500"| Function Listing
 !align="left" width="600"| Description
 |-
-| [[Expression 2 Extension: Console]] || Safe || Lets E2s return values from convars and run console commands on the player that spawned them.
+| [[Expression 2 Extension Console]] || Safe || [[e2 docs console|<nowiki>[*]</nowiki>]] || Lets E2s return values from convars and run console commands on the player that spawned them.
 |-
-| [[Expression 2 Extension: Constraint Core]] || Safe || Allows the creation and manipulation of constraints between entities.
+| [[Expression 2 Extension Constraint Core]] || Safe || [[e2 docs custom constraintcore|<nowiki>[*]</nowiki>]] || Allows the creation and manipulation of constraints between entities.
 |-
-| [[Expression 2 Extension: Effect]] || Safe || Allows E2 to play arbitrary effects.
+| [[Expression 2 Extension Effect]] || Safe || [[e2 docs custom effects|<nowiki>[*]</nowiki>]] || Allows E2 to play arbitrary effects.
 |-
-| [[Expression 2 Extension: File]] || Safe || Allows reading and writing of files in the player's local data directory.
+| [[Expression 2 Extension File]] || Safe || [[e2 docs files|<nowiki>[*]</nowiki>]] || Allows reading and writing of files in the player's local data directory.
 |-
-| [[Expression 2 Extension: Find]] || Safe || Allows E2s to search for entities matching a filter.
+| [[Expression 2 Extension Find]] || Safe || [[e2 docs find|<nowiki>[*]</nowiki>]] || Allows E2s to search for entities matching a filter.
 |-
-| [[Expression 2 Extension: Holo]] || Safe || Allows E2s to create and manipulate non-solid models.
+| [[Expression 2 Extension Holo]] || Safe || [[e2 docs hologram|<nowiki>[*]</nowiki>]] || Allows E2s to create and manipulate non-solid models.
 |-
-| [[Expression 2 Extension: HTTP]] || '''Unsafe''' || Lets E2 make web requests to the real internet.
+| [[Expression 2 Extension HTTP]] || '''Unsafe''' || [[e2 docs http|<nowiki>[*]</nowiki>]] || Lets E2 make web requests to the real internet.
 |-
-| [[Expression 2 Extension: NPC]] || '''Unsafe''' || Allows controlling of NPCs.
+| [[Expression 2 Extension NPC]] || '''Unsafe''' || [[e2 docs npc|<nowiki>[*]</nowiki>]] || Allows controlling of NPCs.
 |-
-| [[Expression 2 Extension: Prop Core]] || '''Unsafe''' || Allows E2 to create and manipulate props.
+| [[Expression 2 Extension Prop Core]] || '''Unsafe''' || [[e2 docs custom prop|<nowiki>[*]</nowiki>]] || Allows E2 to create and manipulate props.
 |-
-| [[Expression 2 Extension: Ranger]] || Safe || Lets E2 chips trace rays and check for collisions.
+| [[Expression 2 Extension Ranger]] || Safe || [[e2 docs ranger|<nowiki>[*]</nowiki>]] || Lets E2 chips trace rays and check for collisions.
 |-
-| [[Expression 2 Extension: Remote Upload]] || Safe || Allows E2 to remotely change the source code of other E2s.
+| [[Expression 2 Extension Remote Upload]] || Safe || [[e2 docs custom remoteupload|<nowiki>[*]</nowiki>]] || Allows E2 to remotely change the source code of other E2s.
 |-
-| [[Expression 2 Extension: Serialization]] || Safe || Adds functions to serialize data structures into a string and back again.
+| [[Expression 2 Extension Serialization]] || Safe || [[e2 docs serialization|<nowiki>[*]</nowiki>]] || Adds functions to serialize data structures into a string and back again.
 |-
-| [[Expression 2 Extension: Sound]] || '''Unsafe''' || Allows E2 to play sounds.
+| [[Expression 2 Extension Sound]] || '''Unsafe''' || [[e2 docs sound|<nowiki>[*]</nowiki>]] || Allows E2 to play sounds.
 |-
-| [[Expression 2 Extension: Wiring]] || Safe || Allows the creation and deletion of wires between entities and getting wirelinks.
+| [[Expression 2 Extension Wiring]] || Safe || [[e2 docs custom wiring|<nowiki>[*]</nowiki>]] || Allows the creation and deletion of wires between entities and getting wirelinks.
 |}
 
 ===User-made extensions===
-Although not approved for use by the Wiremod development team for one reason or another, addon developers may list their third-party extensions here.
+Although not approved for use by the Wiremod development team for one reason or another, addon developers may list their third-party extensions here. Bear in mind that the safety and stability of your game and PC is not guaranteed while using external addons, and the Wire team will only resolve support for official extensions.
 
 '''Please check to ensure that the linked pages actually refer to a safe location. Steam Workshop pages will refer to https://steamcommunity.com.'''
 
 {|style="background:#E6E6FA"
 !align="left" width="200"| Extension
+!align="left" width="500"| Function Listing
 !align="left" width="600"| Description
 |-
-| [[Expression 2 Extension: placeholder]] || Placeholder description 1. <!-- Links to a page on this wiki -->
+| [[E2 Extension Camera|Camera (Wire Extras)]] || [[e2 docs custom camera|<nowiki>[*]</nowiki>]] || Placeholder description 1. <!-- Links to a page on this wiki -->
 |-
-| [https://steamcommunity.com/sharedfiles/filedetails/?id=160250458 Expression 2 Unofficial: Placeholder] || Placeholder description 2. <!-- Links to an external website. In this case, Wiremod's workshop page. -->
+| [[E2 Extension Holo Anim|Holo Anim (Wire Extras)]] || [[e2 docs custom holoanim|<nowiki>[*]</nowiki>]] || Placeholder description 1. <!-- Links to a page on this wiki -->
+|-
+| [[E2 Extension Light|Light (Wire Extras)]] || [[e2 docs custom light|<nowiki>[*]</nowiki>]] || Placeholder description 1. <!-- Links to a page on this wiki -->
+|-
+| [[E2 Extension State Control|State Control (Wire Extras)]] || [[e2 docs custom stcontrol|<nowiki>[*]</nowiki>]] || Placeholder description 1. <!-- Links to a page on this wiki -->
+|-
+| [[E2 Extension Trace System|Trace System (Wire Extras)]] || [[e2 docs custom tracesystem|<nowiki>[*]</nowiki>]] || Placeholder description 1. <!-- Links to a page on this wiki -->
+|-
+| [[E2 Extension Fast Trace|Fast Trace (Wire Extras)]] || [[e2 docs custom ftrace|<nowiki>[*]</nowiki>]] || Placeholder description 1. <!-- Links to a page on this wiki -->
+|-
+| [https://steamcommunity.com/sharedfiles/filedetails/?id=160250458 Extension Name Placeholder] || [[e2 docs custom placeholder|<nowiki>[*]</nowiki>]] || Placeholder description 2. <!-- Links to an external website. In this case, Wiremod's workshop page. -->
 |}
 
 ==Performance==
