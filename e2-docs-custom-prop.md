@@ -58,180 +58,180 @@
 
 ### ![Entity](Type-Entity.png "Entity") = propSpawn(![String](Type-String.png "String") Model)
 
- (40 ops)
+Use the model string or a template entity to spawn a prop. You can set the position and/or the rotation as well. The last number indicates frozen/unfrozen. (40 ops)
 
 ### ![Entity](Type-Entity.png "Entity") = propSpawn(![Entity](Type-Entity.png "Entity") Template)
 
- (40 ops)
+Entity template, Frozen Spawns a prop with the model of the template entity. If frozen is 0, then it will spawn unfrozen. (40 ops)
 
 ### ![Entity](Type-Entity.png "Entity") = propSpawn(![String](Type-String.png "String") Model, ![Vector](Type-Vector.png "Vector") Pos)
 
- (40 ops)
+Model path, Position, Frozen Spawns a prop with the model denoted by the string filepath at the position denoted by the vector. If frozen is 0, then it will spawn unfrozen. (40 ops)
 
 ### ![Entity](Type-Entity.png "Entity") = propSpawn(![Entity](Type-Entity.png "Entity") Template, ![Vector](Type-Vector.png "Vector") Pos)
 
- (40 ops)
+Entity template, Position, Frozen Spawns a prop with the model of the template entity at the position denoted by the vector. If frozen is 0, then it will spawn unfrozen. (40 ops)
 
 ### ![Entity](Type-Entity.png "Entity") = propSpawn(![String](Type-String.png "String") Model, ![Angle](Type-Angle.png "Angle") Rot)
 
- (40 ops)
+Model path, Rotation, Frozen Spawns a prop with the model denoted by the string filepath and rotated to the angle given. If frozen is 0, then it will spawn unfrozen. (40 ops)
 
 ### ![Entity](Type-Entity.png "Entity") = propSpawn(![Entity](Type-Entity.png "Entity") Template, ![Angle](Type-Angle.png "Angle") Rot)
 
- (40 ops)
+Rotation, Frozen Spawns a prop with the model of the template entity and rotated to the angle given. If frozen is 0, then it will spawn unfrozen. (40 ops)
 
 ### ![Entity](Type-Entity.png "Entity") = propSpawn(![String](Type-String.png "String") Model, ![Vector](Type-Vector.png "Vector") Pos, ![Angle](Type-Angle.png "Angle") Rot)
 
- (40 ops)
+Model path, Position, Rotation, Frozen Spawns a prop with the model denoted by the string file path, at the position denoted by the vector, and rotated to the angle given. If frozen is 0, then it will spawn unfrozen. (40 ops)
 
 ### ![Entity](Type-Entity.png "Entity") = propSpawn(![Entity](Type-Entity.png "Entity") Template, ![Vector](Type-Vector.png "Vector") Pos, ![Angle](Type-Angle.png "Angle") Rot)
 
- (40 ops)
+Position, Rotation, Frozen Spawns a prop with the model of the template entity, at the position denoted by the vector, and rotated to the angle given. If frozen is 0, then it will spawn unfrozen. (40 ops)
 
 ### ![Entity](Type-Entity.png "Entity") = seatSpawn(![String](Type-String.png "String") Model)
 
- (60 ops)
+Model path, Frozen Spawns a prop with the model denoted by the string filepath. If frozen is 0, then it will spawn unfrozen. (60 ops)
 
 ### ![Entity](Type-Entity.png "Entity") = seatSpawn(![String](Type-String.png "String") Model, ![Vector](Type-Vector.png "Vector") Pos, ![Angle](Type-Angle.png "Angle") Rot)
 
- (60 ops)
+Model path, Frozen Spawns a prop with the model denoted by the string filepath. If frozen is 0, then it will spawn unfrozen. (60 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propDelete()
 
- (10 ops)
+Deletes the specified prop. (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propBreak()
 
- (10 ops)
+Breaks/Explodes breakable/explodable props (Useful for Mines). (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):use()
 
- (10 ops)
+Simulates a player pressing their use key on the entity. (10 ops)
 
 ### ![Number](Type-Number.png "Number") = ![Table](Type-Table.png "Table"):propDelete()
 
- (30 ops)
+Deletes all the props in the given table, returns the amount of props deleted. (30 ops)
 
 ### ![Number](Type-Number.png "Number") = ![Array](Type-Array.png "Array"):propDelete()
 
- (30 ops)
+Deletes all the props in the given array, returns the amount of props deleted. (30 ops)
 
 ### propDeleteAll()
 
- (30 ops)
+Removes all entities spawned by this E2 (30 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propManipulate(![Vector](Type-Vector.png "Vector") Pos, ![Angle](Type-Angle.png "Angle") Rot, ![Number](Type-Number.png "Number") Freeze, ![Number](Type-Number.png "Number") Gravity)
 
- (10 ops)
+Allows to do any single prop core function in one term (position, rotation, freeze, gravity, notsolid) (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propFreeze(![Number](Type-Number.png "Number") Freeze)
 
- (10 ops)
+Passing 0 unfreezes the entity, everything else freezes it. (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propNotSolid(![Number](Type-Number.png "Number") Notsolid)
 
- (10 ops)
+Passing 0 makes the entity solid, everything else makes it non-solid. (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propDraw(![Number](Type-Number.png "Number") Drawenable)
 
- (10 ops)
+Passing 0 disables rendering for the entity (makes it really invisible) (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propShadow(![Number](Type-Number.png "Number") Shadowenable)
 
- (10 ops)
+Passing 0 disables rendering for the entity's shadow (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propGravity(![Number](Type-Number.png "Number") Gravity)
 
- (10 ops)
+Passing 0 makes the entity weightless, everything else makes it weighty. (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propDrag(![Number](Type-Number.png "Number") Drag)
 
- (10 ops)
+Passing 0 makes the entity not be affected by drag (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propInertia(![Vector](Type-Vector.png "Vector") Inertia)
 
- (10 ops)
+Sets the directional inertia (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propSetBuoyancy(![Number](Type-Number.png "Number") Buoyancy)
 
- (10 ops)
+Sets the prop's buoyancy ratio from 0 to 1 (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propSetFriction(![Number](Type-Number.png "Number") Friction)
 
- (10 ops)
+Sets prop's friction coefficient (default is 1) (10 ops)
 
 ### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):propGetFriction()
 
- (10 ops)
+Gets prop's friction coefficient (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propSetElasticity(![Number](Type-Number.png "Number") Elasticity)
 
- (10 ops)
+Sets prop's elasticity coefficient (default is 1) (10 ops)
 
 ### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):propGetElasticity()
 
- (10 ops)
+Gets prop's elasticity coefficient (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propMakePersistent(![Number](Type-Number.png "Number") Persistent)
 
- (10 ops)
+Setting to 1 will make the prop persistent. (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propPhysicalMaterial(![String](Type-String.png "String") Physprop)
 
- (10 ops)
+Changes the surface material of a prop (eg. wood, metal, ... See Material_surface_properties ). (10 ops)
 
 ### ![String](Type-String.png "String") = ![Entity](Type-Entity.png "Entity"):propPhysicalMaterial()
 
- (10 ops)
+Returns the surface material of a prop. (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propSetVelocity(![Vector](Type-Vector.png "Vector") Velocity)
 
- (10 ops)
+Sets the velocity of the prop for the next iteration (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propSetVelocityInstant(![Vector](Type-Vector.png "Vector") Velocity)
 
- (10 ops)
+Sets the initial velocity of the prop (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):propStatic(![Number](Type-Number.png "Number") Static)
 
- (10 ops)
+Sets to 1 to make the entity static (disables movement, physgun, unfreeze, drive...) or 0 to cancel. (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):reposition(![Vector](Type-Vector.png "Vector") Pos)
 
- (20 ops)
+Deprecated. Kept for backwards-compatibility. (20 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):setPos(![Vector](Type-Vector.png "Vector") Pos)
 
- (20 ops)
+Sets the position of an entity. (20 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):rerotate(![Angle](Type-Angle.png "Angle") Rot)
 
- (20 ops)
+Deprecated. Kept for backwards-compatibility. (20 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):setAng(![Angle](Type-Angle.png "Angle") Rot)
 
- (20 ops)
+Set the rotation of an entity. (20 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):parentTo(![Entity](Type-Entity.png "Entity") Target)
 
- (20 ops)
+Parents one entity to another. (20 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):deparent()
 
- (5 ops)
+Unparents an entity, so it moves freely again. (5 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):parentTo()
 
- (5 ops)
+Parents one entity to another. (5 ops)
 
 ### propSpawnEffect(![Number](Type-Number.png "Number") On)
 
- (1 ops)
+Set to 1 to enable prop spawn effect, 0 to disable. (1 ops)
 
 ### propSpawnUndo(![Number](Type-Number.png "Number") On)
 
- (1 ops)
+Set to 0 to force prop removal on E2 shutdown, and suppress Undo entries for props. (1 ops)
 
 ### ![Number](Type-Number.png "Number") = propCanCreate()
 
- (1 ops)
+Returns 1 when propSpawn() will successfully spawn a prop until the limit is reached. (1 ops)

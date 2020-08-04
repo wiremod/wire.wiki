@@ -58,472 +58,472 @@
 
 ### Stcontrol = noStControl()
 
- (1 ops)
+Returns invalid state control object (1 ops)
 
 ### Stcontrol = newStControl()
 
- (20 ops)
+Returns state control object with dynamic sampling time (20 ops)
 
 ### Stcontrol = newStControl(![Number](Type-Number.png "Number") Nto)
 
- (20 ops)
+Returns state control object with static sampling time (20 ops)
 
 ### Stcontrol = Stcontrol:getCopy()
 
- (20 ops)
+Returns state control object copy instance (20 ops)
 
 ### Stcontrol = Stcontrol:getCopy(![Number](Type-Number.png "Number") Nt)
 
- (20 ops)
+Returns state control object copy instance with static sampling time (20 ops)
 
 ### Stcontrol = Stcontrol:setGainP(![Number](Type-Number.png "Number") Np)
 
- (7 ops)
+Updates state control proportional term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGainI(![Number](Type-Number.png "Number") Ni)
 
- (7 ops)
+Updates state control integral term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGainD(![Number](Type-Number.png "Number") Nd)
 
- (7 ops)
+Updates state control derivative term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGainPI(![Number](Type-Number.png "Number") Np)
 
- (7 ops)
+Updates state control proportional term gain and integral term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGainPI(![Vector2](Type-Vector2.png "Vector2") Vv)
 
- (7 ops)
+Updates state control proportional term gain and integral term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGainPI(![Array](Type-Array.png "Array") Aa)
 
- (7 ops)
+Updates state control proportional term gain and integral term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGainPD(![Number](Type-Number.png "Number") Np)
 
- (7 ops)
+Updates state control proportional term gain and derivative term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGainPD(![Vector2](Type-Vector2.png "Vector2") Vv)
 
- (7 ops)
+Updates state control proportional term gain and derivative term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGainPD(![Array](Type-Array.png "Array") Aa)
 
- (7 ops)
+Updates state control proportional term gain and derivative term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGainID(![Number](Type-Number.png "Number") Ni)
 
- (7 ops)
+Updates state control integral term gain and derivative term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGainID(![Vector2](Type-Vector2.png "Vector2") Vv)
 
- (7 ops)
+Updates state control derivative term gain and derivative term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGainID(![Array](Type-Array.png "Array") Aa)
 
- (7 ops)
+Updates state control integral term gain and derivative term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGain(![Number](Type-Number.png "Number") Np, ![Number](Type-Number.png "Number") Ni)
 
- (7 ops)
+Updates state control proportional term gain, integral term gain and derivative term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGain(![Array](Type-Array.png "Array") Aa)
 
- (7 ops)
+Updates state control proportional term gain, integral term gain and derivative term gain (7 ops)
 
 ### Stcontrol = Stcontrol:setGain(![Vector](Type-Vector.png "Vector") Vv)
 
- (7 ops)
+Updates state control proportional term gain, integral term gain and derivative term gain (7 ops)
 
 ### Stcontrol = Stcontrol:remGainP()
 
- (7 ops)
+Removes state control proportional term gain (7 ops)
 
 ### Stcontrol = Stcontrol:remGainI()
 
- (7 ops)
+Removes state control integral term gain (7 ops)
 
 ### Stcontrol = Stcontrol:remGainD()
 
- (7 ops)
+Removes state control derivative term gain (7 ops)
 
 ### Stcontrol = Stcontrol:remGainPI()
 
- (7 ops)
+Removes state control proportional term gain and integral term gain (7 ops)
 
 ### Stcontrol = Stcontrol:remGainPD()
 
- (7 ops)
+Removes state control proportional term gain and derivative term gain (7 ops)
 
 ### Stcontrol = Stcontrol:remGainID()
 
- (7 ops)
+Removes state control integral term gain and derivative term gain (7 ops)
 
 ### Stcontrol = Stcontrol:remGain()
 
- (7 ops)
+Removes state control proportional term gain, integral term gain and derivative term gain (7 ops)
 
 ### ![Vector](Type-Vector.png "Vector") = Stcontrol:getGain()
 
- (3 ops)
+Returns state control proportional term gain, integral term gain and derivative term gain (3 ops)
 
 ### ![Vector2](Type-Vector2.png "Vector2") = Stcontrol:getGainPI()
 
- (3 ops)
+Returns state control proportional term gain and integral term gain (3 ops)
 
 ### ![Vector2](Type-Vector2.png "Vector2") = Stcontrol:getGainPD()
 
- (3 ops)
+Returns state control proportional term gain and derivative term gain (3 ops)
 
 ### ![Vector2](Type-Vector2.png "Vector2") = Stcontrol:getGainID()
 
- (3 ops)
+Returns state control integral term gain and derivative term gain (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getGainP()
 
- (3 ops)
+Returns state control proportional term gain (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getGainI()
 
- (3 ops)
+Returns state control integral term gain (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getGainD()
 
- (3 ops)
+Returns state control derivative term gain (3 ops)
 
 ### Stcontrol = Stcontrol:setBias(![Number](Type-Number.png "Number") Nn)
 
- (3 ops)
+Updates state control control bias (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getBias()
 
- (3 ops)
+Returns state control control bias (3 ops)
 
 ### ![String](Type-String.png "String") = Stcontrol:getType()
 
- (3 ops)
+Returns state control control type (3 ops)
 
 ### Stcontrol = Stcontrol:setWindup(![Number](Type-Number.png "Number") Nd)
 
- (3 ops)
+Updates state control windup lower bound and windup upper bound (3 ops)
 
 ### Stcontrol = Stcontrol:setWindup(![Array](Type-Array.png "Array") Aa)
 
- (3 ops)
+Updates state control windup lower bound and windup upper bound (3 ops)
 
 ### Stcontrol = Stcontrol:setWindup(![Vector2](Type-Vector2.png "Vector2") Vv)
 
- (3 ops)
+Updates state control windup lower bound and windup upper bound (3 ops)
 
 ### Stcontrol = Stcontrol:setWindupD(![Number](Type-Number.png "Number") Nd)
 
- (3 ops)
+Updates state control windup lower bound (3 ops)
 
 ### Stcontrol = Stcontrol:setWindupU(![Number](Type-Number.png "Number") Nu)
 
- (3 ops)
+Updates state control windup upper bound (3 ops)
 
 ### Stcontrol = Stcontrol:remWindup()
 
- (3 ops)
+Removes state control windup lower bound and windup upper bound (3 ops)
 
 ### Stcontrol = Stcontrol:remWindupD()
 
- (3 ops)
+Removes state control windup lower bound (3 ops)
 
 ### Stcontrol = Stcontrol:remWindupU()
 
- (3 ops)
+Removes state control windup upper bound (3 ops)
 
 ### ![Vector2](Type-Vector2.png "Vector2") = Stcontrol:getWindup()
 
- (3 ops)
+Returns state control windup lower bound and windup upper bound (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getWindupD()
 
- (3 ops)
+Returns state control windup lower bound (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getWindupU()
 
- (3 ops)
+Returns state control windup upper bound (3 ops)
 
 ### Stcontrol = Stcontrol:setPowerP(![Number](Type-Number.png "Number") Np)
 
- (8 ops)
+Updates state control proportional term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPowerI(![Number](Type-Number.png "Number") Ni)
 
- (8 ops)
+Updates state control integral term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPowerD(![Number](Type-Number.png "Number") Nd)
 
- (8 ops)
+Updates state control derivative term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPowerPI(![Number](Type-Number.png "Number") Np)
 
- (8 ops)
+Updates state control proportional term power and integral term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPowerPI(![Vector2](Type-Vector2.png "Vector2") Vv)
 
- (8 ops)
+Updates state control proportional term power and integral term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPowerPI(![Array](Type-Array.png "Array") Aa)
 
- (8 ops)
+Updates state control proportional term power and integral term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPowerPD(![Number](Type-Number.png "Number") Np)
 
- (8 ops)
+Updates state control proportional term power and derivative term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPowerPD(![Vector2](Type-Vector2.png "Vector2") Vv)
 
- (8 ops)
+Updates state control proportional term power and derivative term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPowerPD(![Array](Type-Array.png "Array") Aa)
 
- (8 ops)
+Updates state control proportional term power and derivative term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPowerID(![Number](Type-Number.png "Number") Ni)
 
- (8 ops)
+Updates state control integral term power and derivative term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPowerID(![Vector2](Type-Vector2.png "Vector2") Vv)
 
- (8 ops)
+Updates state control derivative term power and derivative term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPowerID(![Array](Type-Array.png "Array") Aa)
 
- (8 ops)
+Updates state control integral term power and derivative term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPower(![Number](Type-Number.png "Number") Np, ![Number](Type-Number.png "Number") Ni)
 
- (8 ops)
+Updates state control proportional term power, integral term power and derivative term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPower(![Array](Type-Array.png "Array") Aa)
 
- (8 ops)
+Updates state control proportional term power, integral term power and derivative term power (8 ops)
 
 ### Stcontrol = Stcontrol:setPower(![Vector](Type-Vector.png "Vector") Vv)
 
- (8 ops)
+Updates state control proportional term power, integral term power and derivative term power (8 ops)
 
 ### ![Vector](Type-Vector.png "Vector") = Stcontrol:getPower()
 
- (3 ops)
+Returns state control proportional term power, integral term power and derivative term power (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getPowerP()
 
- (3 ops)
+Returns state control proportional term power (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getPowerI()
 
- (3 ops)
+Returns state control integral term power (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getPowerD()
 
- (3 ops)
+Returns state control derivative term power (3 ops)
 
 ### ![Vector2](Type-Vector2.png "Vector2") = Stcontrol:getPowerPI()
 
- (3 ops)
+Returns state control proportional term power and integral term power (3 ops)
 
 ### ![Vector2](Type-Vector2.png "Vector2") = Stcontrol:getPowerPD()
 
- (3 ops)
+Returns state control proportional term power and derivative term power (3 ops)
 
 ### ![Vector2](Type-Vector2.png "Vector2") = Stcontrol:getPowerID()
 
- (3 ops)
+Returns state control integral term power and derivative term power (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getErrorNow()
 
- (3 ops)
+Returns state control process current error (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getErrorOld()
 
- (3 ops)
+Returns state control process passed error (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getErrorDelta()
 
- (3 ops)
+Returns state control process error delta (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getTimeNow()
 
- (3 ops)
+Returns state control process current time (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getTimeOld()
 
- (3 ops)
+Returns state control process passed time (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getTimeDelta()
 
- (3 ops)
+Returns state control dynamic process time delta (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getTimeSample()
 
- (3 ops)
+Returns state control static process time delta (3 ops)
 
 ### Stcontrol = Stcontrol:setTimeSample(![Number](Type-Number.png "Number") Nt)
 
- (3 ops)
+Updates state control static process time delta (3 ops)
 
 ### Stcontrol = Stcontrol:remTimeSample()
 
- (3 ops)
+Removes state control static process time delta (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getTimeBench()
 
- (3 ops)
+Returns state control process benchmark time (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getTimeRatio()
 
- (3 ops)
+Returns state control process time ratio (3 ops)
 
 ### Stcontrol = Stcontrol:setIsIntegral(![Number](Type-Number.png "Number") Nn)
 
- (3 ops)
+Updates integral enabled flag (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:isIntegral()
 
- (3 ops)
+Checks integral enabled flag (3 ops)
 
 ### Stcontrol = Stcontrol:setIsDerivative(![Number](Type-Number.png "Number") Nn)
 
- (3 ops)
+Updates derivative enabled flag (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:isDerivative()
 
- (3 ops)
+Checks derivative enabled flag (3 ops)
 
 ### Stcontrol = Stcontrol:setIsCombined(![Number](Type-Number.png "Number") Nn)
 
- (3 ops)
+Updates combined flag spreading proportional term gain across others (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:isCombined()
 
- (3 ops)
+Checks state control combined flag spreading proportional term gain across others (3 ops)
 
 ### Stcontrol = Stcontrol:setIsManual(![Number](Type-Number.png "Number") Nn)
 
- (3 ops)
+Updates state control manual control signal value (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:isManual()
 
- (3 ops)
+Checks state control manual control flag (3 ops)
 
 ### Stcontrol = Stcontrol:setManual(![Number](Type-Number.png "Number") Nn)
 
- (3 ops)
+Updates state control manual control value (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getManual()
 
- (3 ops)
+Returns state control manual control signal value (3 ops)
 
 ### Stcontrol = Stcontrol:setIsInverted(![Number](Type-Number.png "Number") Nn)
 
- (3 ops)
+Updates state control inverted feedback flag of the reference and set-point (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:isInverted()
 
- (3 ops)
+Checks state control inverted feedback flag of the reference and set-point (3 ops)
 
 ### Stcontrol = Stcontrol:setIsActive(![Number](Type-Number.png "Number") Nn)
 
- (3 ops)
+Updates state control activated working flag (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:isActive()
 
- (3 ops)
+Checks state control activated working flag (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getControl()
 
- (3 ops)
+Returns state control automated control signal signal (3 ops)
 
 ### ![Vector](Type-Vector.png "Vector") = Stcontrol:getControlTerm()
 
- (3 ops)
+Returns state control automated control term signal (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getControlTermP()
 
- (3 ops)
+Returns state control proportional automated control term signal (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getControlTermI()
 
- (3 ops)
+Returns state control integral automated control term signal (3 ops)
 
 ### ![Number](Type-Number.png "Number") = Stcontrol:getControlTermD()
 
- (3 ops)
+Returns state control derivative automated control term signal (3 ops)
 
 ### Stcontrol = Stcontrol:resState()
 
- (3 ops)
+Resets state control automated internal parameters (3 ops)
 
 ### Stcontrol = Stcontrol:setState(![Number](Type-Number.png "Number") Nr)
 
- (20 ops)
+Works state control automated internal parameters (20 ops)
 
 ### Stcontrol = Stcontrol:tuneAutoZN(![Number](Type-Number.png "Number") Uk)
 
- (7 ops)
+Tunes the state control using the Ziegler-Nichols auto-oscillation method (ZN) (7 ops)
 
 ### Stcontrol = Stcontrol:tuneAutoZN(![Number](Type-Number.png "Number") Uk, ![Number](Type-Number.png "Number") Ut)
 
- (7 ops)
+Tunes the state control using the Ziegler-Nichols auto-oscillation method with overshot option (ZN) (7 ops)
 
 ### Stcontrol = Stcontrol:tuneProcZN(![Number](Type-Number.png "Number") Uk, ![Number](Type-Number.png "Number") Ut)
 
- (7 ops)
+Tunes the state control using the Ziegler-Nichols plant process method (ZN) (7 ops)
 
 ### Stcontrol = Stcontrol:tuneProcCC(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
 
- (7 ops)
+Tunes the state control using the Choen-Coon method (CC) (7 ops)
 
 ### Stcontrol = Stcontrol:tuneProcCHRSP(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
 
- (7 ops)
+Tunes the state control using the Chien-Hrones-Reswick method (CHR) set point track (7 ops)
 
 ### Stcontrol = Stcontrol:tuneOverCHRSP(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
 
- (7 ops)
+Tunes the state control using the Chien-Hrones-Reswick method (CHR) set point track 20% overshot (7 ops)
 
 ### Stcontrol = Stcontrol:tuneProcCHRLR(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
 
- (7 ops)
+Tunes the state control using the Chien-Hrones-Reswick method (CHR) load rejection (7 ops)
 
 ### Stcontrol = Stcontrol:tuneOverCHRLR(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
 
- (7 ops)
+Tunes the state control using the Chien-Hrones-Reswick method (CHR) load rejection 20% overshot (7 ops)
 
 ### Stcontrol = Stcontrol:tuneAH(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
 
- (7 ops)
+Tunes the state control using the Astrom-Hagglund method (AH) (7 ops)
 
 ### Stcontrol = Stcontrol:tuneISE(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
 
- (7 ops)
+Tunes the state control using the integral square error method (ISE) (7 ops)
 
 ### Stcontrol = Stcontrol:tuneIAE(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
 
- (7 ops)
+Tunes the state control using the integral absolute error method (IAE) (7 ops)
 
 ### Stcontrol = Stcontrol:tuneITAE(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
 
- (7 ops)
+Tunes the state control using the integral of time-weighted absolute error method (ITAE) (7 ops)
 
 ### Stcontrol = Stcontrol:dumpItem(![Number](Type-Number.png "Number") Nn)
 
- (15 ops)
+Dumps state control to the chat area by number identifier (15 ops)
 
 ### Stcontrol = Stcontrol:dumpItem(![String](Type-String.png "String") Sn)
 
- (15 ops)
+Dumps state control to the chat area by string identifier (15 ops)
 
 ### Stcontrol = Stcontrol:dumpItem(![String](Type-String.png "String") Nt)
 
- (15 ops)
+Dumps state control by number identifier in the specified area by first argument (15 ops)
 
 ### Stcontrol = Stcontrol:dumpItem(![String](Type-String.png "String") Nt)
 
- (15 ops)
+Dumps state control by string identifier in the specified area by first argument (15 ops)
