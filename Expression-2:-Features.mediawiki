@@ -181,11 +181,11 @@ There is also a very helpful feature built into the editor called the E2 Helper.
 
 Directives define some of the basic functionality of how an E2 runs, such as its name, variables, and input trigger method.
 
-====@name directive====
+====@name====
 
 Shows the name of the chip when you mouse over it. This is separate from components named with the wire Namer tool.
 
-====@inputs directive====
+====@inputs====
 
 You can define varibles here which act as wireable inputs on the Expression 2 chip. Inputs are numbers unless otherwise specified.
 
@@ -200,7 +200,7 @@ You can define varibles here which act as wireable inputs on the Expression 2 ch
 | @inputs [C D E]:entity || Groups the inputs C, D and E, and types them as entity inputs. Used to save space & ease of typing.
 |}
 
-====@outputs directive====
+====@outputs====
 
 Variables in @outputs are everything you want the chip to tell the world. They are automatically always persistent.
 
@@ -213,7 +213,7 @@ Variables in @outputs are everything you want the chip to tell the world. They a
 | @outputs F:entity [X H]:array || Input rules for defining types applies here, too.
 |}
 
-====@persist directive====
+====@persist====
 
 Ordinarily, variables created in an E2's code are discarded after the end of the execution.
 
@@ -228,7 +228,7 @@ As before, persistent variables cannot be made local.
 | @persist C || Variable "C" retains its value from the last execution of the E2.
 |}
 
-====@trigger directive====
+====@trigger====
 
 The trigger directive can selectively enable or disable inputs from triggering executions.
 Possible values are all/none, but also a list of inputs.
@@ -246,12 +246,12 @@ Possible values are all/none, but also a list of inputs.
 
 More info can be found on the [https://github.com/adosikas/wire/wiki/E2%3A-Triggers Expression 2 Triggers <nowiki>[Adosikas]</nowiki>] page.
 
-====@model directive====
+====@model====
 
 The model directive can be used to set the model of your expression chip.
 @model *model path*
 
-====@autoupdate directive====
+====@autoupdate====
 
 Using the autoupdate directive will enable auto updating. What this means is that whenever you paste a duplication of an E2 with autoupdate enabled, the E2 will check your files for a new version of that E2 and upload it.
 Note:
