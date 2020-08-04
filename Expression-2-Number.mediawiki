@@ -335,5 +335,5 @@ Tip: You can also use N:toString(2) and S:toNumber(2) to perform bitwise manipul
 !align="left" width="60"| Returns
 !align="left" width="1000"| Description
 |-
-|toString(N,N) || [[Type-String.png]] || See [[Expression 2 Strings]].
+|toString(N,N) || [[Type-String.png]] || See [[Expression 2 String]].
 |}
