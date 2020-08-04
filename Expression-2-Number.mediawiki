@@ -16,6 +16,46 @@ It will also include syntax for comparison operations and bitwise ops.
 | <= || if ( A<=14 ) {} || Returns 1 when the right value is either ''less than or equal to'' the left value.
 |}
 
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|inrange(N₁,N₂,N₃) || [[Type-Number.png]] || Returns 1 when the value N₁ is in between the arguments N₂ and N₃.
+|-
+|max(N,N[,N,N]) || [[Type-Number.png]] || Selects the closest number to positive infinity and returns it.
+|}
+
+====Selection====
+These functions pick the highest or lowest value of a set of numbers, and returns that.
+
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|min(N,N[,N,N]) || [[Type-Number.png]] || Selects the closest number to negative infinity and returns it.<br>'''Requires 2 arguments, maximum of 4 arguments.'''
+|-
+|max(N,N[,N,N]) || [[Type-Number.png]] || Selects the closest number to positive infinity and returns it.<br>'''Requires 2 arguments, maximum of 4 arguments.'''
+|-
+|clamp(N₁,N₂,N₃) || [[Type-Number.png]] || Clamps the value N₁ to a minimum and maximum amount N₂ and N₃, and returns the clamped amount.
+|}
+
+====Infinity====
+Pray you don't have to use these.
+
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|isfinite(N) || [[Type-Number.png]] || Returns 1 (true) if the given value is a finite number.
+|-
+|isinf(N) || [[Type-Number.png]] || Returns 1 if the number is positive infinity, or -1 when it is negative infinity. Finite numbers return 0.
+|-
+|isnan(N) || [[Type-Number.png]] || Returns 1 when the given value is not a number (NaN).
+|}
+
 ==Arithmetic==
 haha numbers go wheeeeeeee
 
@@ -28,7 +68,7 @@ haha numbers go wheeeeeeee
 |-
 | - || A - B || Subtracts the right value from the left value, and returns the result.
 |-
-| <nowiki>*</nowiki> || C * D || Multiplies the right and left values together, and returns the result. ''This can also multiply vectors as a magnitude!''
+| <nowiki>*</nowiki> || C * D || Multiplies the right and left values together, and returns the result. ''This can also multiply vectors as a scalar magnitude!''
 |-
 | / || E / F || Divides the left value over the right value and returns an exact decimal answer.
 |-
@@ -37,8 +77,32 @@ haha numbers go wheeeeeeee
 | ^ || 4 ^ N || Raises the left value to the Nth power exponent, and returns the result.
 |}
 
-==Assignment==
-Number variables can be reassigned a new value based on an arithmetic operator by simply appending an equal sign after it.<br/>The format <code>A += B</code>, is equivalent to doing <code>A = A + B</code>. This works for any arithmetic operation.
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|sqrt(N) || [[Type-Number.png]] || Returns the square root of the given value.
+|-
+|cbrt(N) || [[Type-Number.png]] || Returns the cubic root of the given value.
+|-
+|root(N₁,N₂) || [[Type-Number.png]] || Returns the N₂th root of the value N₁
+|-
+|ln(N) || [[Type-Vector2.png]] || Performs a logarithm with base '''''e''''' on the given value.
+|-
+|log(N₁,N₂) || [[Type-Vector2.png]] || Performs a logarithm with an N₂th base on the given value N₁.
+|-
+|log2(N) || [[Type-Vector2.png]] || Performs a logarithm based 2 on the given value.
+|-
+|log10(N) || [[Type-Vector2.png]] || Performs a logarithm based 10 on the given value.
+|-
+|frexp(N) || [[Type-Vector2.png]] || Returns the mantissa and exponent of the given floating-point number as a vector2 (X component holds a mantissa, and Y component holds an exponent)
+|-
+|frac(N) || [[Type-Number.png]] || Returns the decimal (fractional) component of a number.<br>-1.4 returns -0.4, 2.6 returns 0.6. 
+|}
+
+====Assignment====
+Number variables can be reassigned a new value based on one of the basic arithmetic operators by simply appending an equal sign after it.<br/>The format <code>A += B</code>, is equivalent to doing <code>A = A + B</code>. This works for any arithmetic operation.
 
 There is also a shorthand form of this to increment/decrement a variable by just 1.
 
@@ -64,6 +128,83 @@ There is also a shorthand form of this to increment/decrement a variable by just
 | ^= || A ^= H || Sets A equal to A to the power of H.
 |}
 
+====Rounding====
+Rounds to the nearest integer.
+
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|round(N₁[,N₂]) || [[Type-Number.png]] || Rounds to the nearest integer, optionally up to N₂ number of decimal places, from .5 up and anything below down.
+|-
+|floor(N₁[,N₂]) || [[Type-Number.png]] || Rounds a number down towards -infinity, optionally up to N₂ number of decimal places.<br>''-1.4 returns -2, 2.6 returns 2.''
+|-
+|ceil(N₁[,N₂]) || [[Type-Number.png]] || Rounds a number up towards +infinity, optionally up to N₂ number of decimal places.<br>''-1.4 returns -1, 2.6 returns 3.''
+|-
+|int(N) || [[Type-Number.png]] || Rounds a number towards 0 to the nearest integer.<br>-1.4 returns -1, 2.6 returns 2.
+|-
+|frac(N) || [[Type-Number.png]] || Returns the decimal (fractional) component of a number.<br>-1.4 returns -0.4, 2.6 returns 0.6. 
+|}
+
+====Manipulation====
+General arithmetic functions that are used to modify & manipulate values which don't fit into the other categories
+
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|abs(N) || [[Type-Number.png]] || Returns the positive form (magnitude) of the value, aka, the absolute value of the number.
+|-
+|sign(N) || [[Type-Number.png]] || Returns the sign of the given value. 1 for positive values, -1 for negative values, and 0 for anything else.
+|-
+|wrap(N₁,N₂) || [[Type-Number.png]] || Performs (N₁+N₂) % (N₂*2) - N₂.<br>Performs a wrapping calculation around 0 with a range of N₂.<br>''wrap(89,90) returns 89, wrap(92,90) returns -88.''
+|-
+|isnan(N) || [[Type-Number.png]] || Returns 1 when the given value is not a number (NaN).
+|}
+
+==Trigonometric/Geometric==
+Scattah. A gift! For you!
+
+(Note that trig functions in E2 work with degree-based values.)
+
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|toRad(N) || [[Type-Number.png]] || Converts the value's unit from degrees into radians. 90° == 𝜋/2
+|-
+|toDeg(N) || [[Type-Number.png]] || Converts the value's unit from radians into degrees. 𝜋 radians == 180°
+|-
+|sin(N) || [[Type-Number.png]] || Returns the sine of value N. sin(90) = 1
+|-
+|cos(N) || [[Type-Number.png]] || Returns the cosine of value N. cos(0) = 1
+|-
+|tan(N) || [[Type-Number.png]] || Returns the tangent of value N. tan(45) = 1
+|-
+|asin(N) || [[Type-Number.png]] || Returns the sine inverse (arc sine) of value N.
+|-
+|acos(N) || [[Type-Number.png]] || Returns the cosine inverse (arc cosine) of value N.
+|-
+|atan(N) || [[Type-Number.png]] || Returns the tangent inverse (arc tangent) of value N.
+|-
+|isnan(N) || [[Type-Number.png]] || Returns 1 when the given value is not a number (NaN).
+|}
+
+==Mathematical Constants==
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|inf() || [[Type-Number.png]] || '''∞'''
+|-
+|pi() || [[Type-Number.png]] || '''𝜋'''
+|-
+|exp(N) || [[Type-Number.png]] || Returns '''''e''''' to the power of the Argument (same as e()^N but shorter and faster this way)
+|}
 
 ==Bitwise==
 '''Developed by:''' asiekierka, TomyLobo (made xor), and Divran (added operators)
@@ -90,5 +231,6 @@ Tip: You can also use N:toString(2) and S:toNumber(2) to perform bitwise manipul
 |-
 |bNot(N,N) || [[Type-Number.png]] || Performs a binary Not. The second argument is the length of the number you wish to perform Not on in bits.
 |}
+
 
 ==General function list==
