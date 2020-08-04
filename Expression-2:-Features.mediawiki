@@ -177,6 +177,88 @@ There is also a very helpful feature built into the editor called the E2 Helper.
 | function(A,B,C) || vector(2,4,10) || [[Type-Vector.png]] || Function which takes multiple arguments. Usually a return value, but not exclusively. (eg. soundPlay(...) on the E2 itself
 |}
 
+===Directives===
+
+Directives define some of the basic functionality of how an E2 runs, such as its name, variables, and input trigger method.
+
+====@name directive====
+
+Shows the name of the chip when you mouse over it. This is separate from components named with the wire Namer tool.
+
+====@inputs directive====
+
+You can define varibles here which act as wireable inputs on the Expression 2 chip. Inputs are numbers unless otherwise specified.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="1100"| Description
+|-
+| @inputs A || Shows "A" as am input in the Wire tool. Accepts numbers.
+|-
+| @inputs B:vector || Describes "B" as a vector input. 
+|-
+| @inputs [C D E]:entity || Groups the inputs C, D and E, and types them as entity inputs. Used to save space & ease of typing.
+|}
+
+====@outputs directive====
+
+Variables in @outputs are everything you want the chip to tell the world. They are automatically always persistent.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="1100"| Description
+|-
+| @outputs B || Allows wireable inputs to accept "B" as an output from the chip.
+|-
+| @outputs F:entity [X H]:array || Input rules for defining types applies here, too.
+|}
+
+====@persist directive====
+
+Ordinarily, variables created in an E2's code are discarded after the end of the execution.
+
+If you need to save a variable over multiple executions, or if a variable needs to be defined later in the code, you can persist it, and it will keep its value from the last execution.
+
+As before, persistent variables cannot be made local.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="1100"| Description
+|-
+| @persist C || Variable "C" retains its value from the last execution of the E2.
+|}
+
+====@trigger directive====
+
+The trigger directive can selectively enable or disable inputs from triggering executions.
+Possible values are all/none, but also a list of inputs.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="1100"| Description
+|-
+| @trigger all || Default behavior, inputs always trigger executions
+|-
+| @trigger none  || Will never trigger from inputs, only timers, etc
+|-
+| @trigger Time Button || Will only trigger if the inputs Time or Button has changed
+|}
+
+More info can be found on the [https://github.com/adosikas/wire/wiki/E2%3A-Triggers Expression 2 Triggers <nowiki>[Adosikas]</nowiki>] page.
+
+====@model directive====
+
+The model directive can be used to set the model of your expression chip.
+@model *model path*
+
+====@autoupdate directive====
+
+Using the autoupdate directive will enable auto updating. What this means is that whenever you paste a duplication of an E2 with autoupdate enabled, the E2 will check your files for a new version of that E2 and upload it.
+Note:
+* Only works on saved E2s.
+* To disable autoupdate, simply don't write @autoupdate
+* If you for some reason need to get an old version of your E2 from a dupe, you will have to temporarily change the name of your E2 so that the autoupdate feature doesn't find the file. Then it'll silently fail and leave you with the old code.
+
 ==Datatypes==
 Expression 2 uses several datatypes, and to keep the wiki at a reasonable size we use a shorthand for those datatypes. Here is a list of all the shorthands used and the datatype they represent.
 
@@ -302,82 +384,6 @@ Although not approved for use by the Wiremod development team for one reason or 
 |-
 | [https://steamcommunity.com/sharedfiles/filedetails/?id=160250458 Expression 2 Unofficial: Placeholder] || Placeholder description 2. <!-- Links to an external website. In this case, Wiremod's workshop page. -->
 |}
-
-==Directives==
-
-Directives define some of the basic functionality of how an E2 runs, such as its name, variables, and input trigger method.
-
-====@name directive====
-
-Shows the name of the chip when you mouse over it. This is separate from components named with the wire Namer tool.
-
-====@inputs directive====
-
-You can define varibles here which act as wireable inputs on the Expression 2 chip.
-
-{|style="background:#E6E6FA"
-!align="left" width="200"| Syntax
-!align="left" width="1100"| Description
-|-
-| @inputs A || Shows "A" as an input in the Wire tool.
-|}
-
-====@outputs directive====
-
-Variables in @outputs are everything you want the chip to tell the world. They are automatically always persistent.
-
-{|style="background:#E6E6FA"
-!align="left" width="200"| Syntax
-!align="left" width="1100"| Description
-|-
-| @inputs B || Allows wireable inputs to accept "B" as an output from the chip.
-|}
-
-====@persist directive====
-
-Ordinarily, variables created in an E2's code are discarded after the end of the execution.
-
-If you need to save a variable over multiple executions, or if a variable needs to be defined later in the code, you can persist it, and it will keep its value from the last execution.
-
-As before, persistent variables cannot be made local.
-
-{|style="background:#E6E6FA"
-!align="left" width="200"| Syntax
-!align="left" width="1100"| Description
-|-
-| @persist C || Variable "C" retains its value from the last execution of the E2.
-|}
-
-====@trigger directive====
-
-The trigger directive can selectively enable or disable inputs from triggering executions.
-Possible values are all/none, but also a list of inputs.
-
-{|style="background:#E6E6FA"
-!align="left" width="200"| Syntax
-!align="left" width="1100"| Description
-|-
-| @trigger all || Default behavior, inputs always trigger executions
-|-
-| @trigger none  || Will never trigger from inputs, only timers, etc
-|-
-| @trigger Time Button || Will only trigger if the inputs Time or Button has changed
-|}
-
-More info can be found on the [https://github.com/adosikas/wire/wiki/E2%3A-Triggers Expression 2 Triggers <nowiki>[Adosikas]</nowiki>] page.
-
-====@model directive====
-
-The model directive can be used to set the model of your expression chip.
-@model *model path*
-
-====@autoupdate directive====
-
-Using the autoupdate directive will enable auto updating. What this means is that whenever you paste a duplication of an E2 with autoupdate enabled, the E2 will check your files for a new version of that E2 and upload it.
-Note:
-* Only works on saved E2s.
-* To disable autoupdate, simply don't write @autoupdate
-* If you for some reason need to get an old version of your E2 from a dupe, you will have to temporarily change the name of your E2 so that the autoupdate feature doesn't find the file. Then it'll silently fail and leave you with the old code.
 
 ==User-defined Function System==
 '''Developed by:''' Rusketh
