@@ -259,6 +259,129 @@ Note:
 * To disable autoupdate, simply don't write @autoupdate
 * If you for some reason need to get an old version of your E2 from a dupe, you will have to temporarily change the name of your E2 so that the autoupdate feature doesn't find the file. Then it'll silently fail and leave you with the old code.
 
+==User-defined Function System==
+'''Developed by:''' Rusketh
+
+This allows the user to create functions in their E2 code. Functions must be defined before they are used, which means they are typically at the top of the code. Functions are created at runtime so they should only be declaired once, additionally this also allows you overwrite existing custom functions as long as the return type is not changed. Existing predefined functions may not be overwritten or changed.
+
+This example makes a function equivalent to the built-in entity(N) function.
+It takes one parameter, which is a number called EntityID, and returns an entity.
+Function names must start with a lowercase letter.
+
+ function entity doSomething(EntityID) {
+    return entity(EntityID)
+ }
+
+You can call it like any other function:
+
+ print(doSomething(1))
+
+If a function doesn't return anything, the return type should be "void" or can be left blank.
+
+ function void notReturningAnything() {
+    print("hi")
+ }
+
+If a parameter is not a number, then you need to specify its type using "ID:type", as in @persist/@inputs/@outputs directives.
+
+ function vector doSomethingElse(Number, Vector:vector) {
+    return Vector * Number
+ }
+
+Functions can also be defined as methods of another type. While inside the function body, the variable This is used to refer to the object on which this method is being called. The This variable does not obey usual scoping rules (see below).
+
+ function void entity:forceToward(Pos:vector, Mul) {
+    This:applyForce(Mul*(Pos-This:pos()))
+ }
+
+Functions will also run inside there own environment. See the 'E2 Variable Scopes' section for more information.
+
+==Callable strings==
+'''Developed by:''' Divran
+
+This extension is a replacement for the idea of having functions as objects. Because making functions objects was such a massive undertaking, it was made possible to use strings instead.
+
+The idea is to allow users to store references to functions in a table, or for use with callbacks, or other similar things.
+
+Example use:
+ function doSomething(Str:string) {
+    print("hello, " + Str)
+ }
+ 
+ SomeString = "doSomething"
+ SomeString("world")
+will print "hello, world"
+
+You can also retrieve returned values from functions. To do so, you must specify the type that the function returns. Example:
+ function string doSomething() {
+    return "hello, world"
+ }
+ 
+ Str = "doSomething"
+ ReturnValue = Str()[string]
+ print(ReturnValue) &#35;Will print "hello, world"
+
+This extension does not act the way you'd expect in a few situations. For example, let's say you made this function
+ function table:doSomething(Index) {
+    print(This[Index,number])
+ }
+
+How would you call this function? The way you call it is slightly strange, but necessary due to the way this works. Here's how to call it:
+ Str = "doSomething"
+ Str(table(1,2,3),2)) &#35; Will print '2'
+
+Now, there is a slight issue with this. If you make two similar functions, like so:
+ function table:doSomething(Index) {
+    print(This[Index,number])
+ }
+ function doSomething(This:table,Index) {
+    print(This[Index,number])
+ }
+If you do this, you will not be able to call the first of the two (table:doSomething(index)) because it will prioritize the second function.
+
+I hope you find this useful!
+
+==#include operator==
+
+'''Developed by:''' Divran, Rusketh
+
+This extension allows you to split up an E2 into several files and then include the code in those files in your main E2, which can help keep things more organized when your expressions gets more complex.
+
+{|style="background:#E6E6FA"
+!align="left" width="200"| Syntax
+!align="left" width="300"| Example
+!align="left" width="1250"| Description
+|-
+| &#35;include "" || &#35;include "myincludes/file" || The include line will be the location where the referenced E2 will be executed. <br/> Note that .txt is omitted.
+|}
+
+Apart from global variables, everything in the included E2 is run in their own environment. Also, all of the directives, except for name and model, is merged with the main E2.
+
+Remember to ''always'' use include inside an "if (first())" (or similar) statement.
+
+When reading an E2 that uses the include directive, you get the option to download just the main E2 or everything. Keep in mind that if you want to update the E2, you have to save the expressions in the same location as where the E2 expects to find them. If you don't do this, you will get a file not found error.
+
+Due to the nature of the include directive, it can only take a constant string, and not a variable.
+
+====Example====
+main.txt:
+<pre>
+ @name Include e2 main
+ 
+ #include "lib/functions"
+ 
+ includedFunction();
+</pre>
+
+lib/functions.txt:
+<pre>
+ @name Include e2 example
+
+ function includedFunction(){
+    print("Hello includes!")
+ }
+</pre>
+
 ==Datatypes==
 Expression 2 uses several datatypes, and to keep the wiki at a reasonable size we use a shorthand for those datatypes. Here is a list of all the shorthands used and the datatype they represent.
 
@@ -384,130 +507,6 @@ Although not approved for use by the Wiremod development team for one reason or 
 |-
 | [https://steamcommunity.com/sharedfiles/filedetails/?id=160250458 Expression 2 Unofficial: Placeholder] || Placeholder description 2. <!-- Links to an external website. In this case, Wiremod's workshop page. -->
 |}
-
-==User-defined Function System==
-'''Developed by:''' Rusketh
-
-This allows the user to create functions in their E2 code. Functions must be defined before they are used, which means they are typically at the top of the code. Functions are created at runtime so they should only be declaired once, additionally this also allows you overwrite existing custom functions as long as the return type is not changed. Existing predefined functions may not be overwritten or changed.
-
-This example makes a function equivalent to the built-in entity(N) function.
-It takes one parameter, which is a number called EntityID, and returns an entity.
-Function names must start with a lowercase letter.
-
- function entity doSomething(EntityID) {
-    return entity(EntityID)
- }
-
-You can call it like any other function:
-
- print(doSomething(1))
-
-If a function doesn't return anything, the return type should be "void" or can be left blank.
-
- function void notReturningAnything() {
-    print("hi")
- }
-
-If a parameter is not a number, then you need to specify its type using "ID:type", as in @persist/@inputs/@outputs directives.
-
- function vector doSomethingElse(Number, Vector:vector) {
-    return Vector * Number
- }
-
-Functions can also be defined as methods of another type. While inside the function body, the variable This is used to refer to the object on which this method is being called. The This variable does not obey usual scoping rules (see below).
-
- function void entity:forceToward(Pos:vector, Mul) {
-    This:applyForce(Mul*(Pos-This:pos()))
- }
-
-Functions will also run inside there own environment. See the 'E2 Variable Scopes' section for more information.
-
-==Callable strings==
-'''Developed by:''' Divran
-
-This extension is a replacement for the idea of having functions as objects. Because making functions objects was such a massive undertaking, it was made possible to use strings instead.
-
-The idea is to allow users to store references to functions in a table, or for use with callbacks, or other similar things.
-
-Example use:
- function doSomething(Str:string) {
-    print("hello, " + Str)
- }
- 
- SomeString = "doSomething"
- SomeString("world")
-will print "hello, world"
-
-You can also retrieve returned values from functions. To do so, you must specify the type that the function returns. Example:
- function string doSomething() {
-    return "hello, world"
- }
- 
- Str = "doSomething"
- ReturnValue = Str()[string]
- print(ReturnValue) &#35;Will print "hello, world"
-
-====Notable features====
-This extension does not act the way you'd expect in a few situations. For example, let's say you made this function
- function table:doSomething(Index) {
-    print(This[Index,number])
- }
-
-How would you call this function? The way you call it is slightly strange, but necessary due to the way this works. Here's how to call it:
- Str = "doSomething"
- Str(table(1,2,3),2)) &#35; Will print '2'
-
-Now, there is a slight issue with this. If you make two similar functions, like so:
- function table:doSomething(Index) {
-    print(This[Index,number])
- }
- function doSomething(This:table,Index) {
-    print(This[Index,number])
- }
-If you do this, you will not be able to call the first of the two (table:doSomething(index)) because it will prioritize the second function.
-
-I hope you find this useful!
-
-==#include operator==
-
-'''Developed by:''' Divran, Rusketh
-
-This extension allows you to split up an E2 into several files and then include the code in those files in your main E2, which can help keep things more organized when your expressions gets more complex.
-
-{|style="background:#E6E6FA"
-!align="left" width="200"| Syntax
-!align="left" width="300"| Example
-!align="left" width="1250"| Description
-|-
-| &#35;include "" || &#35;include "myincludes/file" || The include line will be the location where the referenced E2 will be executed. <br/> Note that .txt is omitted.
-|}
-
-Apart from global variables, everything in the included E2 is run in their own environment. Also, all of the directives, except for name and model, is merged with the main E2.
-
-Remember to ''always'' use include inside an "if (first())" (or similar) statement.
-
-When reading an E2 that uses the include directive, you get the option to download just the main E2 or everything. Keep in mind that if you want to update the E2, you have to save the expressions in the same location as where the E2 expects to find them. If you don't do this, you will get a file not found error.
-
-Due to the nature of the include directive, it can only take a constant string, and not a variable.
-
-====Example====
-main.txt:
-<pre>
- @name Include e2 main
- 
- #include "lib/functions"
- 
- includedFunction();
-</pre>
-
-lib/functions.txt:
-<pre>
- @name Include e2 example
-
- function includedFunction(){
-    print("Hello includes!")
- }
-</pre>
 
 ==Performance==
 Did some performance tests in Garry's Mod to see what it could churn out:
