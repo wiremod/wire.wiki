@@ -1,3 +1,5 @@
+'''''[[Expression 2: Features#Core extensions|<< Go back to Expression 2: Features]]'''''
+
 Timers in E2 are used to schedule ahead another execution. Whenever '''''anything''''' tells the expression to update itself, '''all of its code runs at once.'''
 
 How do you get it to only run certain pieces of your code? To do that, '''you'll want to check if the current execution was caused by a certain trigger or timer, using clk() functions.''' (Click, clock, whatever your preference.)
