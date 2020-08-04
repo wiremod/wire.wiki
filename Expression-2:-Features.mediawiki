@@ -197,7 +197,7 @@ You can define varibles here which act as wireable inputs on the Expression 2 ch
 |-
 | @inputs B:vector || Describes "B" as a vector input. 
 |-
-| @inputs [C D E]:entity || Groups the inputs C, D and E, and types them as entity inputs. Used to save space & ease of typing.
+| @inputs <nowiki>[C D E]</nowiki>:entity || Groups the inputs C, D and E, and types them as entity inputs. Used to save space & ease of typing.
 |}
 
 ====@outputs====
@@ -210,7 +210,7 @@ Variables in @outputs are everything you want the chip to tell the world. They a
 |-
 | @outputs B || Allows wireable inputs to accept "B" as an output from the chip.
 |-
-| @outputs F:entity [X H]:array || Input rules for defining types applies here, too.
+| @outputs F:entity <nowiki>[X H]</nowiki>:array || Input rules for defining types applies here, too.
 |}
 
 ====@persist====
