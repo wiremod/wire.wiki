@@ -394,17 +394,17 @@ You can click any of these data types to visit pages that list all of the releva
 |-
 |[[Type-Number.png]] || [[Expression 2 Number|Number]] || [[e2 docs number|<nowiki>[*]</nowiki>]]
 |-
-|[[Type-Vector2.png]] / [[Type-Vector.png]] / [[Type-Vector4.png]] || [[Expression 2 Vector|2D / 3D / 4D Vector]] || [[e2 docs vector2|<nowiki>[vector2]</nowiki>]] [[e2 docs vector|<nowiki>[vector3]</nowiki>]]
+|[[Type-Vector2.png]] / [[Type-Vector.png]] / [[Type-Vector4.png]] || [[Expression 2 Vector|2D / 3D / 4D Vector]] || [[e2 docs vector2|<nowiki>[vector2]</nowiki>]]<br>[[e2 docs vector|<nowiki>[vector3]</nowiki>]]
 |-
 |[[Type-Angle.png]] || [[Expression 2 Angle|Angle]] || [[e2 docs angle|<nowiki>[*]</nowiki>]]
 |-
 |[[Type-String.png]] || [[Expression 2 String|String]] || [[e2 docs string|<nowiki>[*]</nowiki>]]
 |-
-|[[Type-Entity.png]] || [[Expression 2 Entity|Entity]] || [[e2 docs entity|<nowiki>[entity]</nowiki>]] [[e2 docs player|<nowiki>[player]</nowiki>]]
+|[[Type-Entity.png]] || [[Expression 2 Entity|Entity]] || [[e2 docs entity|<nowiki>[entity]</nowiki>]]<br>[[e2 docs player|<nowiki>[player]</nowiki>]]
 |-
 |[[Type-Bone.png]] || [[Expression 2 Bone|Bone]] || [[e2 docs bone|<nowiki>[*]</nowiki>]]
 |-
-|[[Type-Array.png]] / [[Type-Table.png]] || [[Expression 2 Table|Array / Table]] || [[e2 docs array|<nowiki>[array]</nowiki>]] [[e2 docs table|<nowiki>[table]</nowiki>]]
+|[[Type-Array.png]] / [[Type-Table.png]] || [[Expression 2 Table|Array / Table]] || [[e2 docs array|<nowiki>[array]</nowiki>]]<br>[[e2 docs table|<nowiki>[table]</nowiki>]]
 |-
 |[[Type-WireLink.png]] || [[Expression 2 Wirelink|Wirelink]] || [[e2 docs wirelink|<nowiki>[*]</nowiki>]]
 |-
