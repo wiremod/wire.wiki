@@ -190,7 +190,7 @@ Shows the name of the chip when you mouse over it. This is separate from compone
 You can define varibles here which act as wireable inputs on the Expression 2 chip. Inputs are numbers unless otherwise specified.
 
 {|style="background:#E6E6FA"
-!align="left" width="200"| Syntax
+!align="left" width="400"| Syntax
 !align="left" width="1100"| Description
 |-
 | @inputs A || Shows "A" as am input in the Wire tool. Accepts numbers.
