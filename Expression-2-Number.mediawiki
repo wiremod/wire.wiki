@@ -1,3 +1,5 @@
+'''''[[Expression 2: Features#Datatypes|<< Go back to Expression 2: Features]]'''''
+
 This is a full list of functions provided by E2's number extension.
 It will also include syntax for comparison operations and bitwise ops.
 
