@@ -171,7 +171,7 @@ Rounds to the nearest integer.
 ==Trigonometric/Geometric==
 Scattah. A gift! For you!
 
-(Note that trig functions in E2 work with degree-based values unless using "r" functions.)
+(Note that trig functions in E2 work with degree-based values unless using the radian functions suffixed with "r".)
 
 {|style="background:#E6E6FA"
 !align="left" width="150"| Function
@@ -259,11 +259,17 @@ Scattah. A gift! For you!
 !align="left" width="60"| Returns
 !align="left" width="1000"| Description
 |-
-|inf() || [[Type-Number.png]] || '''∞'''
+|inf() || [[Type-Number.png]] || '''∞''' ''(equivalent to '''math.Huge()''')''
 |-
-|pi() || [[Type-Number.png]] || '''𝜋'''
+|pi() || [[Type-Number.png]] || '''𝜋''' ''(equivalent to '''3.141592653589793₂₃₈₄₆₂₆₄₃₃...''')''
 |-
-|exp(N) || [[Type-Number.png]] || Returns '''''e''''' to the power of the Argument (same as e()^N but shorter and faster this way)
+|_PI || [[Type-Number.png]] || Same as pi() but as a constant enumeration.
+|-
+|exp(N) || [[Type-Number.png]] || Returns Euler's constant '''''e''''' to the power of the Argument (same as '''e()'''^N but shorter and faster this way)
+|-
+|_E || [[Type-Number.png]] || Same as e() but as a constant enumeration.
+|-
+|_PHI || [[Type-Number.png]] || '''φ''' ''(equivalent to the golden ratio '''1+sqrt(5) divided by 2''')''
 |}
 
 ==Bitwise==
