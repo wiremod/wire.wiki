@@ -22,8 +22,6 @@ It will also include syntax for comparison operations and bitwise ops.
 !align="left" width="1000"| Description
 |-
 |inrange(N₁,N₂,N₃) || [[Type-Number.png]] || Returns 1 when the value N₁ is in between the arguments N₂ and N₃.
-|-
-|max(N,N[,N,N]) || [[Type-Number.png]] || Selects the closest number to positive infinity and returns it.
 |}
 
 ====Selection====
@@ -56,6 +54,23 @@ Pray you don't have to use these.
 |isnan(N) || [[Type-Number.png]] || Returns 1 when the given value is not a number (NaN).
 |}
 
+====Random numbers====
+Surprisingly not banned in 55 countries in regard to gambling regulations.
+
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|random([N]) || [[Type-Number.png]] || Returns a random float between 0-1. Optionally, multiply the result by the argument N.
+|-
+|random(N₁,N₂) || [[Type-Number.png]] || Returns a random floating value between the arguments N₁ and N₂.
+|-
+|randint(N) || [[Type-Number.png]] || Returns a random integer between 1 and the given value. (Seems to behave weirdly when given negative values...)
+|-
+|randint(N₁,N₂) || [[Type-Number.png]] || Returns a random integer between the values N₁ and N₂ inclusively.
+|}
+
 ==Arithmetic==
 haha numbers go wheeeeeeee
 
@@ -75,30 +90,6 @@ haha numbers go wheeeeeeee
 | % || E % F || Divides the left value over the right value, and returns the remainder of the division.
 |-
 | ^ || 4 ^ N || Raises the left value to the Nth power exponent, and returns the result.
-|}
-
-{|style="background:#E6E6FA"
-!align="left" width="150"| Function
-!align="left" width="60"| Returns
-!align="left" width="1000"| Description
-|-
-|sqrt(N) || [[Type-Number.png]] || Returns the square root of the given value.
-|-
-|cbrt(N) || [[Type-Number.png]] || Returns the cubic root of the given value.
-|-
-|root(N₁,N₂) || [[Type-Number.png]] || Returns the N₂th root of the value N₁
-|-
-|ln(N) || [[Type-Vector2.png]] || Performs a logarithm with base '''''e''''' on the given value.
-|-
-|log(N₁,N₂) || [[Type-Vector2.png]] || Performs a logarithm with an N₂th base on the given value N₁.
-|-
-|log2(N) || [[Type-Vector2.png]] || Performs a logarithm based 2 on the given value.
-|-
-|log10(N) || [[Type-Vector2.png]] || Performs a logarithm based 10 on the given value.
-|-
-|frexp(N) || [[Type-Vector2.png]] || Returns the mantissa and exponent of the given floating-point number as a vector2 (X component holds a mantissa, and Y component holds an exponent)
-|-
-|frac(N) || [[Type-Number.png]] || Returns the decimal (fractional) component of a number.<br>-1.4 returns -0.4, 2.6 returns 0.6. 
 |}
 
 ====Assignment====
@@ -128,6 +119,38 @@ There is also a shorthand form of this to increment/decrement a variable by just
 | ^= || A ^= H || Sets A equal to A to the power of H.
 |}
 
+====Advanced arithmetic functions====
+
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|abs(N) || [[Type-Number.png]] || Returns the positive form (magnitude) of the value, aka, the absolute value of the number.
+|-
+|sign(N) || [[Type-Number.png]] || Returns the sign of the given value. 1 for positive values, -1 for negative values, and 0 for anything else.
+|-
+|wrap(N₁,N₂) || [[Type-Number.png]] || Performs (N₁+N₂) % (N₂*2) - N₂.<br>Performs a wrapping calculation around 0 with a range of N₂.<br>''wrap(89,90) returns 89, wrap(92,90) returns -88.''
+|-
+|sqrt(N) || [[Type-Number.png]] || Returns the square root of the given value.
+|-
+|cbrt(N) || [[Type-Number.png]] || Returns the cubic root of the given value.
+|-
+|root(N₁,N₂) || [[Type-Number.png]] || Returns the N₂th root of the value N₁
+|-
+|ln(N) || [[Type-Number.png]] || Performs a logarithm with base '''''e''''' on the given value.
+|-
+|log(N₁,N₂) || [[Type-Number.png]] || Performs a logarithm with an N₂th base on the given value N₁.
+|-
+|log2(N) || [[Type-Number.png]] || Performs a logarithm based 2 on the given value.
+|-
+|log10(N) || [[Type-Number.png]] || Performs a logarithm based 10 on the given value.
+|-
+|frexp(N) || [[Type-Vector2.png]] || Returns the mantissa and exponent of the given floating-point number as a vector2 (X component holds a mantissa, and Y component holds an exponent)
+|-
+|frac(N) || [[Type-Number.png]] || Returns the decimal (fractional) component of a number.<br>-1.4 returns -0.4, 2.6 returns 0.6. 
+|}
+
 ====Rounding====
 Rounds to the nearest integer.
 
@@ -147,27 +170,10 @@ Rounds to the nearest integer.
 |frac(N) || [[Type-Number.png]] || Returns the decimal (fractional) component of a number.<br>-1.4 returns -0.4, 2.6 returns 0.6. 
 |}
 
-====Manipulation====
-General arithmetic functions that are used to modify & manipulate values which don't fit into the other categories
-
-{|style="background:#E6E6FA"
-!align="left" width="150"| Function
-!align="left" width="60"| Returns
-!align="left" width="1000"| Description
-|-
-|abs(N) || [[Type-Number.png]] || Returns the positive form (magnitude) of the value, aka, the absolute value of the number.
-|-
-|sign(N) || [[Type-Number.png]] || Returns the sign of the given value. 1 for positive values, -1 for negative values, and 0 for anything else.
-|-
-|wrap(N₁,N₂) || [[Type-Number.png]] || Performs (N₁+N₂) % (N₂*2) - N₂.<br>Performs a wrapping calculation around 0 with a range of N₂.<br>''wrap(89,90) returns 89, wrap(92,90) returns -88.''
-|-
-|isnan(N) || [[Type-Number.png]] || Returns 1 when the given value is not a number (NaN).
-|}
-
 ==Trigonometric/Geometric==
 Scattah. A gift! For you!
 
-(Note that trig functions in E2 work with degree-based values.)
+(Note that trig functions in E2 work with degree-based values unless using "r" functions.)
 
 {|style="background:#E6E6FA"
 !align="left" width="150"| Function
@@ -178,19 +184,75 @@ Scattah. A gift! For you!
 |-
 |toDeg(N) || [[Type-Number.png]] || Converts the value's unit from radians into degrees. 𝜋 radians == 180°
 |-
-|sin(N) || [[Type-Number.png]] || Returns the sine of value N. sin(90) = 1
+|sin(N) || [[Type-Number.png]] || Returns the sine of value N. ''sin(90) = 1''
 |-
-|cos(N) || [[Type-Number.png]] || Returns the cosine of value N. cos(0) = 1
+|cos(N) || [[Type-Number.png]] || Returns the cosine of value N. ''cos(0) = 1''
 |-
-|tan(N) || [[Type-Number.png]] || Returns the tangent of value N. tan(45) = 1
+|tan(N) || [[Type-Number.png]] || Returns the tangent of value N. ''tan(45) = 1''
 |-
-|asin(N) || [[Type-Number.png]] || Returns the sine inverse (arc sine) of value N.
+|asin(N) || [[Type-Number.png]] || Returns the sine inverse angle (arc sine) of value N.
 |-
-|acos(N) || [[Type-Number.png]] || Returns the cosine inverse (arc cosine) of value N.
+|acos(N) || [[Type-Number.png]] || Returns the cosine inverse angle (arc cosine) of value N.
 |-
-|atan(N) || [[Type-Number.png]] || Returns the tangent inverse (arc tangent) of value N.
+|atan(N) || [[Type-Number.png]] || Returns the tangent inverse angle (arc tangent) of value N.
 |-
-|isnan(N) || [[Type-Number.png]] || Returns 1 when the given value is not a number (NaN).
+|atan(N₁,N₂) || [[Type-Number.png]] || Returns the tangent inverse (arc tangent) of the values N₁/N₂. This function accounts for positive/negative values as appropriate, and arguments at or close to 0.
+|-
+|csc(N) || [[Type-Number.png]] || Returns the cosecant of the value N. ''(csc(A)=B/C : sin(A)=C/B)''
+|-
+|sec(N) || [[Type-Number.png]] || Returns the secant of the value N. ''(sec(A)=B/C : cos(A)=C/B)''
+|-
+|cot(N) || [[Type-Number.png]] || Returns the cotangent of the value N. ''(cot(A)=B/C : tan(A)=C/B)''
+|-
+|sinh(N) || [[Type-Number.png]] || Returns the hyperbolic sine of the value N.
+|-
+|cosh(N) || [[Type-Number.png]] || Returns the hyperbolic cosine of the value N.
+|-
+|tanh(N) || [[Type-Number.png]] || Returns the hyperbolic tangent of the value N.
+|-
+|csch(N) || [[Type-Number.png]] || Returns the hyperbolic cosecant of the value N.
+|-
+|sech(N) || [[Type-Number.png]] || Returns the hyperbolic secant of the value N.
+|-
+|coth(N) || [[Type-Number.png]] || Returns the hyperbolic cotangent of the value N.
+|}
+====Radian measure====
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|sinr(N) || [[Type-Number.png]] || Returns the sine of value N using radians. ''sinr(pi()/2) = 1''
+|-
+|cosr(N) || [[Type-Number.png]] || Returns the cosine of value N using radians. ''cosr(0) = 1''
+|-
+|tanr(N) || [[Type-Number.png]] || Returns the tangent of value N using radians. ''tanr(pi()/4) = 1''
+|-
+|asinr(N) || [[Type-Number.png]] || Returns the sine inverse angle (arc sine) of value N using radians.
+|-
+|acosr(N) || [[Type-Number.png]] || Returns the cosine inverse angle (arc cosine) of value N using radians.
+|-
+|atanr(N) || [[Type-Number.png]] || Returns the tangent inverse angle (arc tangent) of value N using radians.
+|-
+|atanr(N₁,N₂) || [[Type-Number.png]] || Returns the tangent inverse angle (arc tangent) of the values N₁/N₂, in radian measurement. This function accounts for positive/negative values as appropriate, and arguments at or close to 0.
+|-
+|cscr(N) || [[Type-Number.png]] || Returns the cosecant of the value N using radians. ''(csc(A)=B/C : sin(A)=C/B)''
+|-
+|secr(N) || [[Type-Number.png]] || Returns the secant of the value N using radians. ''(sec(A)=B/C : cos(A)=C/B)''
+|-
+|cotr(N) || [[Type-Number.png]] || Returns the cotangent of the value N using radians. ''(cot(A)=B/C : tan(A)=C/B)''
+|-
+|sinhr(N) || [[Type-Number.png]] || Returns the hyperbolic sine of the value N using radians.
+|-
+|coshr(N) || [[Type-Number.png]] || Returns the hyperbolic cosine of the value N using radians.
+|-
+|tanhr(N) || [[Type-Number.png]] || Returns the hyperbolic tangent of the value N using radians.
+|-
+|cschr(N) || [[Type-Number.png]] || Returns the hyperbolic cosecant of the value N using radians.
+|-
+|sechr(N) || [[Type-Number.png]] || Returns the hyperbolic secant of the value N using radians.
+|-
+|cothr(N) || [[Type-Number.png]] || Returns the hyperbolic cotangent of the value N using radians.
 |}
 
 ==Mathematical Constants==
@@ -232,5 +294,11 @@ Tip: You can also use N:toString(2) and S:toNumber(2) to perform bitwise manipul
 |bNot(N,N) || [[Type-Number.png]] || Performs a binary Not. The second argument is the length of the number you wish to perform Not on in bits.
 |}
 
-
 ==General function list==
+{|style="background:#E6E6FA"
+!align="left" width="150"| Function
+!align="left" width="60"| Returns
+!align="left" width="1000"| Description
+|-
+|toString(N,N) || [[Type-String.png]] || See [[Expression 2 Strings]].
+|}
