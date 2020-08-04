@@ -94,7 +94,6 @@ These functions don't really have anything to do with the timers system in E2, b
 {|style="background:#E6E6FA"
 !align="left" width="150"| String key
 !align="left" width="60"| Description
-!align="left" width="1000"| Description
 |-
 |year|| The current year, A.D.
 |-
