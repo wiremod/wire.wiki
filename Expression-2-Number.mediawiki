@@ -275,7 +275,36 @@ Scattah. A gift! For you!
 ==Bitwise==
 '''Developed by:''' asiekierka, TomyLobo (made xor), and Divran (added operators)
 
-Bitwise operators act on numbers as if they were decimal-represented binary numbers.The individual bits of a number have operations taken against them. Wikipedia has a good explanation of each function: [http://en.wikipedia.org/wiki/Bitwise_operation http://en.wikipedia.org/wiki/Bitwise_operation]
+Bitwise operators act on numbers as if they were decimal-represented binary numbers.The individual bits of a number have operations taken against them.
+
+For example, with 8 binary bits in a word, <code>00000000</code>, they can be either <code>0</code> or <code>1</code> each.<br>By performing bitwise operations, you're working on a logical level with each respective bit in an 8 bit word, compared with another word.
+
+{|style="background:#E6E6FA"
+!align="left" width="50"| Binary Operation
+!align="left" width="150"| Word 1
+!align="left" width="250"| Word 2
+!align="left" width="350"| Result
+!align="left" width="450"| Description
+|-
+|AND || 11111100 ''(252)'' || 00111111 ''(63)'' || 00111100 ''(60)''
+|| AND operation. Maintains a bit level of 1 when both bits at that register are 1. Otherwise, flips bits to 0.
+|-
+|OR || 11111100 ''(252)'' || 00111111 ''(63)'' || 11111111 ''(255)''
+|| OR operation. If there is a 1 on either word at that bit register, the resulting bit will be 1. Both bits must be 0 for a 0 bit.
+|-
+|XOR || 11111100 ''(252)'' || 00111111 ''(63)'' || 00111100 ''(60)''
+|| Exclusive OR operation. Checks if there's a difference between the bits. A word's bit register must be 1, and the other 0, for a 1 bit to result. However, a 0 bit occurs when both bits are 0 or when both bits are 1.
+|-
+|BSR || 11111100 ''(252)'' || - || 01111110 ''(126)''
+|| Bit shift right. Physically moves the bit registers one digit to the right.
+|-
+|BSL || 11111100 ''(252)'' || - || 111111000 ''(504)''
+|| Bit shift left. Physically moves the bit registers one digit to the left. Note that in E2, this is not limited to only 8 bits! In fact, E2 uses a 32 bit register. You will need to carry over the extra 256 to the ones place or discard it if you want to remain on 8 bits. It's up to your own implementation.
+|-
+|NOT || 11111100 ''(252)'' || - || 00000011 ''(3)''
+|| Binary NOT. Simply flips 1 bits to 0, and 0 bits to 1.
+|-
+|}
 
 Tip: You can also use N:toString(2) and S:toNumber(2) to perform bitwise manipulation using the string functions.
 {|style="background:#E6E6FA"
