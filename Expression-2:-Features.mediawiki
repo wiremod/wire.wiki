@@ -133,7 +133,7 @@ Wirelinks are syntactically similar to tables but operate on a different basis. 
 !align="left" width="800"| Syntax
 !align="left" width="1100"| Description
 |-
-| Wirelink["Output",type] || This will return the wire output named "Output" given by the wirelink entity.
+| Wirelink["Output",type] || This will return the value given by the wirelinked entity on their "Output" output.
 |-
 | Wirelink["Input",type] = 15 || You can change the inputs of a wirelinked entity directly through E2 code.
 |-
