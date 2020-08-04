@@ -37,7 +37,7 @@ This is why it's important to keep track of where and how you're scheduling your
 !align="left" width="60"| Returns
 !align="left" width="1000"| Description
 |-
-|interval(N) || - || Runs the E2 again in N milliseconds. Rounds up to the nearest game tick. (EG. 66 tick will round in 15ms increments)<br>''Same as using '''timer("interval",N)'''''
+|interval(N) || - || Runs the E2 again in N milliseconds. Rounds up to the nearest game tick. (EG. 66 tick will round in 15ms increments) ''Same as using '''timer("interval",N)'''''
 |-
 |timer(S,N) || - || Schedules a timer with the name '''S''' to run the E2 after '''N''' milliseconds.
 |-
