@@ -96,15 +96,15 @@ Returns what the npc is currently targeting (5 ops)
 
 Sets the npcs current target (5 ops)
 
-### ![Entity](Type-Entity.png "Entity"):npcRelationship(![Entity](Type-Entity.png "Entity") Rv2, ![String](Type-String.png "String") Rv3)
+### ![Entity](Type-Entity.png "Entity"):npcRelationship(![Entity](Type-Entity.png "Entity") Rv2, ![String](Type-String.png "String") Rv3, ![Number](Type-Number.png "Number") Rv4)
 
 Will set the NPC's relationship to the specified entity to the S input, priority N. Priority is any number between 0 and 999. The relationship string can be either "like", "neutral", "hate" or "fear". Same goes for all other relationship functions (5 ops)
 
-### ![Entity](Type-Entity.png "Entity"):npcRelationship(![String](Type-String.png "String") Rv2, ![String](Type-String.png "String") Rv3)
+### ![Entity](Type-Entity.png "Entity"):npcRelationship(![String](Type-String.png "String") Rv2, ![String](Type-String.png "String") Rv3, ![Number](Type-Number.png "Number") Rv4)
 
 Same as E:npcRelationship(entity,string,number), but sets relationship to an entire class specified by the first string. Example: "npc_manhack", "prop_physics" (5 ops)
 
-### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):npcRelationshipByOwner(![Entity](Type-Entity.png "Entity") Rv2, ![String](Type-String.png "String") Rv3)
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):npcRelationshipByOwner(![Entity](Type-Entity.png "Entity") Rv2, ![String](Type-String.png "String") Rv3, ![Number](Type-Number.png "Number") Rv4)
 
 Sets the NPC's relationship to all currently existing NPCs owned by player E. Returns number of entities added to relationships (5 ops)
 

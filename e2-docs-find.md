@@ -72,15 +72,15 @@ Returns the remaining available find calls (2 ops)
 
 Returns 1 if find functions can be used, 0 otherwise (2 ops)
 
-### ![Number](Type-Number.png "Number") = findInSphere(![Vector](Type-Vector.png "Vector") Center)
+### ![Number](Type-Number.png "Number") = findInSphere(![Vector](Type-Vector.png "Vector") Center, ![Number](Type-Number.png "Number") Radius)
 
 Finds entities in a sphere around V with a radius of N, returns the number found after filtering (30 ops)
 
-### ![Number](Type-Number.png "Number") = findInCone(![Vector](Type-Vector.png "Vector") Position, ![Vector](Type-Vector.png "Vector") Direction, ![Number](Type-Number.png "Number") Length)
+### ![Number](Type-Number.png "Number") = findInCone(![Vector](Type-Vector.png "Vector") Position, ![Vector](Type-Vector.png "Vector") Direction, ![Number](Type-Number.png "Number") Length, ![Number](Type-Number.png "Number") Degrees)
 
 Like findInSphere but with a http://mathworld.wolfram.com/SphericalCone.html Spherical cone, arguments are for position, direction, length, and degrees (works now) (30 ops)
 
-### ![Number](Type-Number.png "Number") = findInBox(![Vector](Type-Vector.png "Vector") Min)
+### ![Number](Type-Number.png "Number") = findInBox(![Vector](Type-Vector.png "Vector") Min, ![Vector](Type-Vector.png "Vector") Max)
 
 Like findInSphere but with a globally aligned box, the arguments are the diagonal corners of the box (30 ops)
 
@@ -320,23 +320,23 @@ Filters the list of entities by removing all entities that do NOT have this name
 
 Filters the list of entities by removing all entities that do have this name (5 ops)
 
-### ![Number](Type-Number.png "Number") = findClipToSphere(![Vector](Type-Vector.png "Vector") Center)
+### ![Number](Type-Number.png "Number") = findClipToSphere(![Vector](Type-Vector.png "Vector") Center, ![Number](Type-Number.png "Number") Radius)
 
 Filters the list of entities by removing all entities NOT within the specified sphere (center, radius) (5 ops)
 
-### ![Number](Type-Number.png "Number") = findClipFromSphere(![Vector](Type-Vector.png "Vector") Center)
+### ![Number](Type-Number.png "Number") = findClipFromSphere(![Vector](Type-Vector.png "Vector") Center, ![Number](Type-Number.png "Number") Radius)
 
 Filters the list of entities by removing all entities within the specified sphere (center, radius) (5 ops)
 
-### ![Number](Type-Number.png "Number") = findClipToRegion(![Vector](Type-Vector.png "Vector") Origin)
+### ![Number](Type-Number.png "Number") = findClipToRegion(![Vector](Type-Vector.png "Vector") Origin, ![Vector](Type-Vector.png "Vector") Perpendicular)
 
 Filters the list of entities by removing all entities NOT on the positive side of the defined plane. (Plane origin, vector perpendicular to the plane) You can define any convex hull using this (5 ops)
 
-### ![Number](Type-Number.png "Number") = findClipFromBox(![Vector](Type-Vector.png "Vector") Min)
+### ![Number](Type-Number.png "Number") = findClipFromBox(![Vector](Type-Vector.png "Vector") Min, ![Vector](Type-Vector.png "Vector") Max)
 
 Filters the list of entities by removing all entities within the specified box (5 ops)
 
-### ![Number](Type-Number.png "Number") = findClipToBox(![Vector](Type-Vector.png "Vector") Min)
+### ![Number](Type-Number.png "Number") = findClipToBox(![Vector](Type-Vector.png "Vector") Min, ![Vector](Type-Vector.png "Vector") Max)
 
 Filters the list of entities by removing all entities NOT within the specified box (5 ops)
 

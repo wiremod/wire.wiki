@@ -100,7 +100,7 @@ Returns the Nth entity E was constrained to (5 ops)
 
 Returns the first entity E was constrained to with the given constraint type (see the types list below) (5 ops)
 
-### ![Entity](Type-Entity.png "Entity") = ![Entity](Type-Entity.png "Entity"):isConstrainedTo(![String](Type-String.png "String") Constrainttype)
+### ![Entity](Type-Entity.png "Entity") = ![Entity](Type-Entity.png "Entity"):isConstrainedTo(![String](Type-String.png "String") Constrainttype, ![Number](Type-Number.png "Number") Index)
 
 Returns the Nth entity E was constrained to with the given constraint type (see the types list below) (5 ops)
 

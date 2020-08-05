@@ -188,11 +188,11 @@ Concatenates the array-part of the table (1 ops)
 
 Concatenates the array-part of the table, with a string delimiter (1 ops)
 
-### ![String](Type-String.png "String") = ![Table](Type-Table.png "Table"):concat(![String](Type-String.png "String") Delimiter)
+### ![String](Type-String.png "String") = ![Table](Type-Table.png "Table"):concat(![String](Type-String.png "String") Delimiter, ![Number](Type-Number.png "Number") Startindex)
 
 Concatenates the array-part of the table, starting at index N, with string S in between each (1 ops)
 
-### ![String](Type-String.png "String") = ![Table](Type-Table.png "Table"):concat(![String](Type-String.png "String") Delimiter, ![Number](Type-Number.png "Number") Startindex)
+### ![String](Type-String.png "String") = ![Table](Type-Table.png "Table"):concat(![String](Type-String.png "String") Delimiter, ![Number](Type-Number.png "Number") Startindex, ![Number](Type-Number.png "Number") Endindex)
 
 Concatenates the array-part of the table, starting at index N1 and ending at N2, with string S in between each (1 ops)
 
@@ -200,7 +200,7 @@ Concatenates the array-part of the table, starting at index N1 and ending at N2,
 
 Concatenates the array-part of the table, starting at index N (1 ops)
 
-### ![String](Type-String.png "String") = ![Table](Type-Table.png "Table"):concat(![Number](Type-Number.png "Number") Startindex)
+### ![String](Type-String.png "String") = ![Table](Type-Table.png "Table"):concat(![Number](Type-Number.png "Number") Startindex, ![Number](Type-Number.png "Number") Endindex)
 
 Concatenates the array-part of the table, starting at index N1 and ending at N2 (1 ops)
 
@@ -560,7 +560,7 @@ Removes and returns the last variable (10 ops)
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
-### ![Table](Type-Table.png "Table"):insertBone(![Number](Type-Number.png "Number"))
+### ![Table](Type-Table.png "Table"):insertBone(![Number](Type-Number.png "Number"), ![Bone](Type-Bone.png "Bone"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
@@ -576,27 +576,27 @@ Inserts the variable at the specified position. Moves all other indexes up one s
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
-### ![Table](Type-Table.png "Table"):insertMatrix(![Number](Type-Number.png "Number"))
+### ![Table](Type-Table.png "Table"):insertMatrix(![Number](Type-Number.png "Number"), ![Matrix](Type-Matrix.png "Matrix"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
-### ![Table](Type-Table.png "Table"):insertQuaternion(![Number](Type-Number.png "Number"))
+### ![Table](Type-Table.png "Table"):insertQuaternion(![Number](Type-Number.png "Number"), ![Quaternion](Type-Quaternion.png "Quaternion"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
-### ![Table](Type-Table.png "Table"):insertTable(![Number](Type-Number.png "Number"))
+### ![Table](Type-Table.png "Table"):insertTable(![Number](Type-Number.png "Number"), ![Table](Type-Table.png "Table"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
-### ![Table](Type-Table.png "Table"):insertAngle(![Number](Type-Number.png "Number"))
+### ![Table](Type-Table.png "Table"):insertAngle(![Number](Type-Number.png "Number"), ![Angle](Type-Angle.png "Angle"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
-### ![Table](Type-Table.png "Table"):insertVector(![Number](Type-Number.png "Number"))
+### ![Table](Type-Table.png "Table"):insertVector(![Number](Type-Number.png "Number"), ![Vector](Type-Vector.png "Vector"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
-### ![Table](Type-Table.png "Table"):insertNumber(![Number](Type-Number.png "Number"))
+### ![Table](Type-Table.png "Table"):insertNumber(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
@@ -616,7 +616,7 @@ Inserts the variable at the specified position. Moves all other indexes up one s
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
-### ![Table](Type-Table.png "Table"):insertEntity(![Number](Type-Number.png "Number"))
+### ![Table](Type-Table.png "Table"):insertEntity(![Number](Type-Number.png "Number"), ![Entity](Type-Entity.png "Entity"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
@@ -624,7 +624,7 @@ Inserts the variable at the specified position. Moves all other indexes up one s
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
-### ![Table](Type-Table.png "Table"):insertComplex(![Number](Type-Number.png "Number"))
+### ![Table](Type-Table.png "Table"):insertComplex(![Number](Type-Number.png "Number"), ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
@@ -632,11 +632,11 @@ Inserts the variable at the specified position. Moves all other indexes up one s
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
-### ![Table](Type-Table.png "Table"):insertString(![Number](Type-Number.png "Number"))
+### ![Table](Type-Table.png "Table"):insertString(![Number](Type-Number.png "Number"), ![String](Type-String.png "String"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 
-### ![Table](Type-Table.png "Table"):insertArray(![Number](Type-Number.png "Number"))
+### ![Table](Type-Table.png "Table"):insertArray(![Number](Type-Number.png "Number"), ![Array](Type-Array.png "Array"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
 

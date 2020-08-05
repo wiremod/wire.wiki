@@ -60,7 +60,7 @@
 
 Returns the gTable. The string determines group (1 ops)
 
-### Gtable = gTable(![String](Type-String.png "String") Groupname)
+### Gtable = gTable(![String](Type-String.png "String") Groupname, ![Number](Type-Number.png "Number") Shared)
 
 Returns the gTable. The string determines group, and the number determines wether or not the table should be shared (1 ops)
 
@@ -356,23 +356,23 @@ Returns 1/0 (1 ops)
 
 Resets the group back to "default" (1 ops)
 
-### gSetNum(![String](Type-String.png "String"))
+### gSetNum(![String](Type-String.png "String"), ![Number](Type-Number.png "Number"))
 
 Sets a variable of the number type at index S in the current group (8 ops)
 
-### gSetStr(![String](Type-String.png "String"))
+### gSetStr(![String](Type-String.png "String"), ![String](Type-String.png "String"))
 
 Sets a variable of the string type at index S in the current group (8 ops)
 
-### gSetAng(![String](Type-String.png "String"))
+### gSetAng(![String](Type-String.png "String"), ![Angle](Type-Angle.png "Angle"))
 
 Sets a variable of the angle type at index S in the current group (8 ops)
 
-### gSetEnt(![String](Type-String.png "String"))
+### gSetEnt(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"))
 
 Sets a variable of the entity type at index S in the current group (8 ops)
 
-### gSetVec(![String](Type-String.png "String"))
+### gSetVec(![String](Type-String.png "String"), ![Vector](Type-Vector.png "Vector"))
 
 Sets a variable of the vector type at index S in the current group (8 ops)
 
@@ -396,23 +396,23 @@ Gets a variable of the entity type from index S in the current group (8 ops)
 
 Gets a variable of the number type from index S in the current group (8 ops)
 
-### gSetVec(![Number](Type-Number.png "Number"))
+### gSetVec(![Number](Type-Number.png "Number"), ![Vector](Type-Vector.png "Vector"))
 
 Exactly the same as gSetVec(N:toString(),vector) (8 ops)
 
-### gSetEnt(![Number](Type-Number.png "Number"))
+### gSetEnt(![Number](Type-Number.png "Number"), ![Entity](Type-Entity.png "Entity"))
 
 Exactly the same as gSetEnt(N:toString(),entity) (8 ops)
 
-### gSetNum(![Number](Type-Number.png "Number"))
+### gSetNum(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Exactly the same as gSetNum(N:toString(),number) (8 ops)
 
-### gSetStr(![Number](Type-Number.png "Number"))
+### gSetStr(![Number](Type-Number.png "Number"), ![String](Type-String.png "String"))
 
 Exactly the same as gSetStr(N:toString(),string) (8 ops)
 
-### gSetAng(![Number](Type-Number.png "Number"))
+### gSetAng(![Number](Type-Number.png "Number"), ![Angle](Type-Angle.png "Angle"))
 
 Exactly the same as gSetAng(N:toString(),angle) (8 ops)
 

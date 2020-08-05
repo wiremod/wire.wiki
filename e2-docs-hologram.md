@@ -56,17 +56,17 @@
 
 # Hologram
 
-### ![Entity](Type-Entity.png "Entity") = holoCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position, ![Vector](Type-Vector.png "Vector") Scale, ![Angle](Type-Angle.png "Angle") Ang, ![Vector](Type-Vector.png "Vector") Color)
+### ![Entity](Type-Entity.png "Entity") = holoCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position, ![Vector](Type-Vector.png "Vector") Scale, ![Angle](Type-Angle.png "Angle") Ang, ![Vector](Type-Vector.png "Vector") Color, ![String](Type-String.png "String") Model)
 
 Index, Position, Scale, Angle, Color (RGB), Model
 Creates a new hologram entity (30 ops)
 
-### ![Entity](Type-Entity.png "Entity") = holoCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position, ![Vector](Type-Vector.png "Vector") Scale, ![Angle](Type-Angle.png "Angle") Ang, ![Vector4](Type-Vector4.png "Vector4") Color)
+### ![Entity](Type-Entity.png "Entity") = holoCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position, ![Vector](Type-Vector.png "Vector") Scale, ![Angle](Type-Angle.png "Angle") Ang, ![Vector4](Type-Vector4.png "Vector4") Color, ![String](Type-String.png "String") Model)
 
 Index, Position, Scale, Angle, Color (RGBA), Model
 Creates a new hologram entity (30 ops)
 
-### ![Entity](Type-Entity.png "Entity") = holoCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position, ![Vector](Type-Vector.png "Vector") Scale, ![Angle](Type-Angle.png "Angle") Ang)
+### ![Entity](Type-Entity.png "Entity") = holoCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position, ![Vector](Type-Vector.png "Vector") Scale, ![Angle](Type-Angle.png "Angle") Ang, ![Vector](Type-Vector.png "Vector") Color)
 
 Index, Position, Scale, Angle, Color (RGB)
 Creates a new hologram entity (30 ops)
@@ -76,17 +76,17 @@ Creates a new hologram entity (30 ops)
 Index, Position, Scale, Angle, Color (RGBA)
 Creates a new hologram entity (30 ops)
 
-### ![Entity](Type-Entity.png "Entity") = holoCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position, ![Vector](Type-Vector.png "Vector") Scale)
+### ![Entity](Type-Entity.png "Entity") = holoCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position, ![Vector](Type-Vector.png "Vector") Scale, ![Angle](Type-Angle.png "Angle") Ang)
 
 Index, Position, Scale, Angle
 Creates a new hologram entity (30 ops)
 
-### ![Entity](Type-Entity.png "Entity") = holoCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position)
+### ![Entity](Type-Entity.png "Entity") = holoCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position, ![Vector](Type-Vector.png "Vector") Scale)
 
 Index, Position, Scale
 Creates a new hologram entity (30 ops)
 
-### ![Entity](Type-Entity.png "Entity") = holoCreate(![Number](Type-Number.png "Number") Index)
+### ![Entity](Type-Entity.png "Entity") = holoCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position)
 
 Index, Position
 Creates a new hologram entity (30 ops)
@@ -108,7 +108,7 @@ Removes all holograms made by this E2 (20 ops)
 
  (20 ops)
 
-### holoReset(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Model, ![Vector](Type-Vector.png "Vector") Scale, ![Vector](Type-Vector.png "Vector") Color)
+### holoReset(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Model, ![Vector](Type-Vector.png "Vector") Scale, ![Vector](Type-Vector.png "Vector") Color, ![String](Type-String.png "String") Material)
 
 Similar to holoCreate, but reusing the old entity (20 ops)
 
@@ -129,7 +129,7 @@ Returns how many holograms can be created this execution (2 ops)
 
  (2 ops)
 
-### holoScale(![Number](Type-Number.png "Number") Index)
+### holoScale(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Scale)
 
 Sets the scale of the given hologram, as a multiplier (15 ops)
 
@@ -137,7 +137,7 @@ Sets the scale of the given hologram, as a multiplier (15 ops)
 
 Returns the scale of the given hologram (15 ops)
 
-### holoScaleUnits(![Number](Type-Number.png "Number") Index)
+### holoScaleUnits(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Size)
 
 Sets the scale of the given hologram, in source units (15 ops)
 
@@ -145,19 +145,19 @@ Sets the scale of the given hologram, in source units (15 ops)
 
 Returns the scale of the given hologram in source units (15 ops)
 
-### holoBoneScale(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Boneindex)
+### holoBoneScale(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Boneindex, ![Vector](Type-Vector.png "Vector") Scale)
 
 Sets the scale of the given hologram bone, as a multiplier (15 ops)
 
-### holoBoneScale(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Bone)
+### holoBoneScale(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Bone, ![Vector](Type-Vector.png "Vector") Scale)
 
 Sets the scale of the given hologram named bone, as a multiplier (15 ops)
 
-### ![Vector](Type-Vector.png "Vector") = holoBoneScale(![Number](Type-Number.png "Number") Index)
+### ![Vector](Type-Vector.png "Vector") = holoBoneScale(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Boneindex)
 
 Returns the scale of the given hologram bone (15 ops)
 
-### ![Vector](Type-Vector.png "Vector") = holoBoneScale(![Number](Type-Number.png "Number") Index)
+### ![Vector](Type-Vector.png "Vector") = holoBoneScale(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Bone)
 
 Returns the scale of the given hologram named bone (15 ops)
 
@@ -165,39 +165,39 @@ Returns the scale of the given hologram named bone (15 ops)
 
 Returns the maximum number of clipping planes allowed per hologram (1 ops)
 
-### holoClipEnabled(![Number](Type-Number.png "Number") Index)
+### holoClipEnabled(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Enabled)
 
 Enables / disables clipping for a hologram with specified index (15 ops)
 
-### holoClipEnabled(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Clipidx)
+### holoClipEnabled(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Clipidx, ![Number](Type-Number.png "Number") Enabled)
 
 Enables / disables clipping for a hologram with specified index. Clip index is for use with multiple clipping planes (15 ops)
 
-### holoClip(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Origin, ![Vector](Type-Vector.png "Vector") Normal)
+### holoClip(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Origin, ![Vector](Type-Vector.png "Vector") Normal, ![Number](Type-Number.png "Number") Isglobal)
 
 Defines a plane used to clip a hologram specified by it's position, direction and number 1/0 whether the position should be global or local to the hologram (15 ops)
 
-### holoClip(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Clipidx, ![Vector](Type-Vector.png "Vector") Origin, ![Vector](Type-Vector.png "Vector") Normal)
+### holoClip(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Clipidx, ![Vector](Type-Vector.png "Vector") Origin, ![Vector](Type-Vector.png "Vector") Normal, ![Number](Type-Number.png "Number") Isglobal)
 
 Defines a plane used to clip a hologram specified by it's index, position, direction and number 1/0 whether the position should be global or local to the hologram (15 ops)
 
-### holoClip(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Origin, ![Vector](Type-Vector.png "Vector") Normal)
+### holoClip(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Origin, ![Vector](Type-Vector.png "Vector") Normal, ![Entity](Type-Entity.png "Entity") Localent)
 
 Defines a plane used to clip a hologram specified by it's position, and direction local to the given entity (15 ops)
 
-### holoClip(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Clipidx, ![Vector](Type-Vector.png "Vector") Origin, ![Vector](Type-Vector.png "Vector") Normal)
+### holoClip(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Clipidx, ![Vector](Type-Vector.png "Vector") Origin, ![Vector](Type-Vector.png "Vector") Normal, ![Entity](Type-Entity.png "Entity") Localent)
 
 Defines a plane used to clip a hologram specified by it's index, position, and direction local to the given entity (15 ops)
 
-### holoPos(![Number](Type-Number.png "Number") Index)
+### holoPos(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position)
 
 Sets the position of the hologram (15 ops)
 
-### holoAng(![Number](Type-Number.png "Number") Index)
+### holoAng(![Number](Type-Number.png "Number") Index, ![Angle](Type-Angle.png "Angle") Ang)
 
 Sets the angle of the hologram (15 ops)
 
-### holoColor(![Number](Type-Number.png "Number") Index)
+### holoColor(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Color)
 
 Sets the color of the hologram (15 ops)
 
@@ -205,19 +205,19 @@ Sets the color of the hologram (15 ops)
 
 Sets the color and alpha of the hologram (15 ops)
 
-### holoColor(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Color)
+### holoColor(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Color, ![Number](Type-Number.png "Number") Alpha)
 
 Sets the color and alpha of the hologram (15 ops)
 
-### holoAlpha(![Number](Type-Number.png "Number") Index)
+### holoAlpha(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Alpha)
 
 Sets the transparency (0-255) of the hologram (15 ops)
 
-### holoShadow(![Number](Type-Number.png "Number") Index)
+### holoShadow(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Has_shadow)
 
 Enables the hologram's shadow (10 ops)
 
-### holoDisableShading(![Number](Type-Number.png "Number") Index)
+### holoDisableShading(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Disable)
 
 If 1, supresses engine lighting when drawing this hologram (10 ops)
 
@@ -231,59 +231,59 @@ See holoModelAny() (10 ops)
 Returns 1 if models outside of holoModelList can be used.
 Reads convar 'wire_holograms_modelany' (1 ops)
 
-### holoModel(![Number](Type-Number.png "Number") Index)
+### holoModel(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Model)
 
 Sets the model.
 Must be from holoModelList unless wire_holograms_modelany is 1 (see holoModelAny()) (10 ops)
 
-### holoModel(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Model)
+### holoModel(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Model, ![Number](Type-Number.png "Number") Skin)
 
 Sets the model and skin.
 Must be from holoModelList unless wire_holograms_modelany is 1 (see holoModelAny()) (10 ops)
 
-### holoSkin(![Number](Type-Number.png "Number") Index)
+### holoSkin(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Skin)
 
 Changes the skin of a hologram (10 ops)
 
-### holoMaterial(![Number](Type-Number.png "Number") Index)
+### holoMaterial(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Material)
 
 Sets the overlay material of the hologram (10 ops)
 
-### holoPlayerColor(![Number](Type-Number.png "Number") Index)
+### holoPlayerColor(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Color)
 
 Sets the sub-color of a hologram with player model such as clothes or physgun (10 ops)
 
-### holoRenderFX(![Number](Type-Number.png "Number") Index)
+### holoRenderFX(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Effect)
 
 Changes the RenderFX for a hologram (10 ops)
 
-### holoBodygroup(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Bgrp_id)
+### holoBodygroup(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Bgrp_id, ![Number](Type-Number.png "Number") Bgrp_subid)
 
 Index, Group ID, Group SubID
 Sets the bodygroups of the given hologram (10 ops)
 
-### ![Number](Type-Number.png "Number") = holoBodygroups(![Number](Type-Number.png "Number") Index)
+### ![Number](Type-Number.png "Number") = holoBodygroups(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Bgrp_id)
 
 Index, Group ID
 Returns the number of bodygroups in the Group ID of the given hologram (10 ops)
 
-### holoVisible(![Number](Type-Number.png "Number") Index, ![Entity](Type-Entity.png "Entity") Ply)
+### holoVisible(![Number](Type-Number.png "Number") Index, ![Entity](Type-Entity.png "Entity") Ply, ![Number](Type-Number.png "Number") Visible)
 
 If 0, prevents a specific player from seeing the hologram (10 ops)
 
-### holoVisible(![Number](Type-Number.png "Number") Index, ![Array](Type-Array.png "Array") Players)
+### holoVisible(![Number](Type-Number.png "Number") Index, ![Array](Type-Array.png "Array") Players, ![Number](Type-Number.png "Number") Visible)
 
 If 0, prevents an array of players from seeing the hologram (10 ops)
 
-### holoParent(![Number](Type-Number.png "Number") Index)
+### holoParent(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Otherindex)
 
 Parents the hologram to another hologram (40 ops)
 
-### holoParent(![Number](Type-Number.png "Number") Index)
+### holoParent(![Number](Type-Number.png "Number") Index, ![Entity](Type-Entity.png "Entity") Ent)
 
 Parents the hologram to an entity (40 ops)
 
-### holoParentAttachment(![Number](Type-Number.png "Number") Index, ![Entity](Type-Entity.png "Entity") Ent)
+### holoParentAttachment(![Number](Type-Number.png "Number") Index, ![Entity](Type-Entity.png "Entity") Ent, ![String](Type-String.png "String") Attachmentname)
 
 Parents the hologram to an entity's bone by its attachment name (40 ops)
 

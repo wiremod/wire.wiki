@@ -72,7 +72,7 @@ Returns a one-character string from it's ASCII code, where 32 = argument 1 = 255
 
 Returns the ASCII code of the 1st character in the string (20 ops)
 
-### ![Number](Type-Number.png "Number") = toByte(![String](Type-String.png "String"))
+### ![Number](Type-Number.png "Number") = toByte(![String](Type-String.png "String"), ![Number](Type-Number.png "Number"))
 
 Returns the ASCII code of the Nth character in the string (20 ops)
 
@@ -96,7 +96,7 @@ Returns N amount of characters starting from the leftmost character (20 ops)
 
 Returns N amount of characters starting from the rightmost character (20 ops)
 
-### ![String](Type-String.png "String") = ![String](Type-String.png "String"):sub(![Number](Type-Number.png "Number"))
+### ![String](Type-String.png "String") = ![String](Type-String.png "String"):sub(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Returns a substring, starting at the first number argument and ending at the second (20 ops)
 
@@ -140,7 +140,7 @@ Trims away spaces at the end of a string (20 ops)
 
 Returns the 1st occurrence of the string S using REGEX functions, returns 0 if not found (20 ops)
 
-### ![Number](Type-Number.png "Number") = ![String](Type-String.png "String"):findRE(![String](Type-String.png "String") Pattern)
+### ![Number](Type-Number.png "Number") = ![String](Type-String.png "String"):findRE(![String](Type-String.png "String") Pattern, ![Number](Type-Number.png "Number") Start)
 
 Returns the 1st occurrence of the string S starting at N and going to the end of the string using REGEX functions, returns 0 if not found (20 ops)
 
@@ -148,15 +148,15 @@ Returns the 1st occurrence of the string S starting at N and going to the end of
 
 Returns the 1st occurrence of the string S, returns 0 if not found (20 ops)
 
-### ![Number](Type-Number.png "Number") = ![String](Type-String.png "String"):find(![String](Type-String.png "String") Needle)
+### ![Number](Type-Number.png "Number") = ![String](Type-String.png "String"):find(![String](Type-String.png "String") Needle, ![Number](Type-Number.png "Number") Start)
 
 Returns the 1st occurrence of the string S starting at N and going to the end of the string, returns 0 if not found (20 ops)
 
-### ![String](Type-String.png "String") = ![String](Type-String.png "String"):replace(![String](Type-String.png "String") Needle)
+### ![String](Type-String.png "String") = ![String](Type-String.png "String"):replace(![String](Type-String.png "String") Needle, ![String](Type-String.png "String") New)
 
 Finds and replaces every occurrence of the first argument with the second argument (20 ops)
 
-### ![String](Type-String.png "String") = ![String](Type-String.png "String"):replaceRE(![String](Type-String.png "String") Pattern)
+### ![String](Type-String.png "String") = ![String](Type-String.png "String"):replaceRE(![String](Type-String.png "String") Pattern, ![String](Type-String.png "String") New)
 
 Finds and replaces every occurrence of the first argument using REGEX with the second argument (20 ops)
 
@@ -180,7 +180,7 @@ Formats a values exactly like Lua's [http://www.lua.org/manual/5.1/manual.html#p
 
 runs string.match(S, S2) and returns the sub-captures as an array (10 ops)
 
-### ![Array](Type-Array.png "Array") = ![String](Type-String.png "String"):match(![String](Type-String.png "String") Pattern)
+### ![Array](Type-Array.png "Array") = ![String](Type-String.png "String"):match(![String](Type-String.png "String") Pattern, ![Number](Type-Number.png "Number") Position)
 
 runs string.match(S, S2, N) and returns the sub-captures as an array (10 ops)
 
@@ -188,7 +188,7 @@ runs string.match(S, S2, N) and returns the sub-captures as an array (10 ops)
 
 runs string.gmatch(S, S2) and returns the captures in arrays in a table (10 ops)
 
-### ![Table](Type-Table.png "Table") = ![String](Type-String.png "String"):gmatch(![String](Type-String.png "String") Pattern)
+### ![Table](Type-Table.png "Table") = ![String](Type-String.png "String"):gmatch(![String](Type-String.png "String") Pattern, ![Number](Type-Number.png "Number") Position)
 
 runs string.gmatch(S, S2, N) and returns the captures in arrays in a table (10 ops)
 
@@ -196,7 +196,7 @@ runs string.gmatch(S, S2, N) and returns the captures in arrays in a table (10 o
 
 runs string.match(S, S2) and returns the first match or an empty string if the match failed (10 ops)
 
-### ![String](Type-String.png "String") = ![String](Type-String.png "String"):matchFirst(![String](Type-String.png "String") Pattern)
+### ![String](Type-String.png "String") = ![String](Type-String.png "String"):matchFirst(![String](Type-String.png "String") Pattern, ![Number](Type-Number.png "Number") Position)
 
 runs string.match(S, S2, N) and returns the first match or an empty string if the match failed (10 ops)
 
@@ -208,10 +208,10 @@ Returns the UTF-8 string from the given Unicode code-points (1 ops)
 
 Returns the UTF-8 string from the given Unicode code-points (1 ops)
 
-### ![Array](Type-Array.png "Array") = ![String](Type-String.png "String"):toUnicodeByte(![Number](Type-Number.png "Number") Startpos)
+### ![Array](Type-Array.png "Array") = ![String](Type-String.png "String"):toUnicodeByte(![Number](Type-Number.png "Number") Startpos, ![Number](Type-Number.png "Number") Endpos)
 
 Returns the Unicode code-points from the given UTF-8 string (1 ops)
 
-### ![Number](Type-Number.png "Number") = ![String](Type-String.png "String"):unicodeLength(![Number](Type-Number.png "Number") Startpos)
+### ![Number](Type-Number.png "Number") = ![String](Type-String.png "String"):unicodeLength(![Number](Type-Number.png "Number") Startpos, ![Number](Type-Number.png "Number") Endpos)
 
 Returns the length of the given UTF-8 string (1 ops)

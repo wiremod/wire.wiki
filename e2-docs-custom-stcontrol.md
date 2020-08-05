@@ -88,7 +88,7 @@ Updates state control integral term gain (7 ops)
 
 Updates state control derivative term gain (7 ops)
 
-### Stcontrol = Stcontrol:setGainPI(![Number](Type-Number.png "Number") Np)
+### Stcontrol = Stcontrol:setGainPI(![Number](Type-Number.png "Number") Np, ![Number](Type-Number.png "Number") Ni)
 
 Updates state control proportional term gain and integral term gain (7 ops)
 
@@ -100,7 +100,7 @@ Updates state control proportional term gain and integral term gain (7 ops)
 
 Updates state control proportional term gain and integral term gain (7 ops)
 
-### Stcontrol = Stcontrol:setGainPD(![Number](Type-Number.png "Number") Np)
+### Stcontrol = Stcontrol:setGainPD(![Number](Type-Number.png "Number") Np, ![Number](Type-Number.png "Number") Nd)
 
 Updates state control proportional term gain and derivative term gain (7 ops)
 
@@ -112,7 +112,7 @@ Updates state control proportional term gain and derivative term gain (7 ops)
 
 Updates state control proportional term gain and derivative term gain (7 ops)
 
-### Stcontrol = Stcontrol:setGainID(![Number](Type-Number.png "Number") Ni)
+### Stcontrol = Stcontrol:setGainID(![Number](Type-Number.png "Number") Ni, ![Number](Type-Number.png "Number") Nd)
 
 Updates state control integral term gain and derivative term gain (7 ops)
 
@@ -124,7 +124,7 @@ Updates state control derivative term gain and derivative term gain (7 ops)
 
 Updates state control integral term gain and derivative term gain (7 ops)
 
-### Stcontrol = Stcontrol:setGain(![Number](Type-Number.png "Number") Np, ![Number](Type-Number.png "Number") Ni)
+### Stcontrol = Stcontrol:setGain(![Number](Type-Number.png "Number") Np, ![Number](Type-Number.png "Number") Ni, ![Number](Type-Number.png "Number") Nd)
 
 Updates state control proportional term gain, integral term gain and derivative term gain (7 ops)
 
@@ -204,7 +204,7 @@ Returns state control control bias (3 ops)
 
 Returns state control control type (3 ops)
 
-### Stcontrol = Stcontrol:setWindup(![Number](Type-Number.png "Number") Nd)
+### Stcontrol = Stcontrol:setWindup(![Number](Type-Number.png "Number") Nd, ![Number](Type-Number.png "Number") Nu)
 
 Updates state control windup lower bound and windup upper bound (3 ops)
 
@@ -260,7 +260,7 @@ Updates state control integral term power (8 ops)
 
 Updates state control derivative term power (8 ops)
 
-### Stcontrol = Stcontrol:setPowerPI(![Number](Type-Number.png "Number") Np)
+### Stcontrol = Stcontrol:setPowerPI(![Number](Type-Number.png "Number") Np, ![Number](Type-Number.png "Number") Ni)
 
 Updates state control proportional term power and integral term power (8 ops)
 
@@ -272,7 +272,7 @@ Updates state control proportional term power and integral term power (8 ops)
 
 Updates state control proportional term power and integral term power (8 ops)
 
-### Stcontrol = Stcontrol:setPowerPD(![Number](Type-Number.png "Number") Np)
+### Stcontrol = Stcontrol:setPowerPD(![Number](Type-Number.png "Number") Np, ![Number](Type-Number.png "Number") Nd)
 
 Updates state control proportional term power and derivative term power (8 ops)
 
@@ -284,7 +284,7 @@ Updates state control proportional term power and derivative term power (8 ops)
 
 Updates state control proportional term power and derivative term power (8 ops)
 
-### Stcontrol = Stcontrol:setPowerID(![Number](Type-Number.png "Number") Ni)
+### Stcontrol = Stcontrol:setPowerID(![Number](Type-Number.png "Number") Ni, ![Number](Type-Number.png "Number") Nd)
 
 Updates state control integral term power and derivative term power (8 ops)
 
@@ -296,7 +296,7 @@ Updates state control derivative term power and derivative term power (8 ops)
 
 Updates state control integral term power and derivative term power (8 ops)
 
-### Stcontrol = Stcontrol:setPower(![Number](Type-Number.png "Number") Np, ![Number](Type-Number.png "Number") Ni)
+### Stcontrol = Stcontrol:setPower(![Number](Type-Number.png "Number") Np, ![Number](Type-Number.png "Number") Ni, ![Number](Type-Number.png "Number") Nd)
 
 Updates state control proportional term power, integral term power and derivative term power (8 ops)
 
@@ -460,55 +460,55 @@ Returns state control derivative automated control term signal (3 ops)
 
 Resets state control automated internal parameters (3 ops)
 
-### Stcontrol = Stcontrol:setState(![Number](Type-Number.png "Number") Nr)
+### Stcontrol = Stcontrol:setState(![Number](Type-Number.png "Number") Nr, ![Number](Type-Number.png "Number") Ny)
 
 Works state control automated internal parameters (20 ops)
 
-### Stcontrol = Stcontrol:tuneAutoZN(![Number](Type-Number.png "Number") Uk)
+### Stcontrol = Stcontrol:tuneAutoZN(![Number](Type-Number.png "Number") Uk, ![Number](Type-Number.png "Number") Ut)
 
 Tunes the state control using the Ziegler-Nichols auto-oscillation method (ZN) (7 ops)
 
-### Stcontrol = Stcontrol:tuneAutoZN(![Number](Type-Number.png "Number") Uk, ![Number](Type-Number.png "Number") Ut)
+### Stcontrol = Stcontrol:tuneAutoZN(![Number](Type-Number.png "Number") Uk, ![Number](Type-Number.png "Number") Ut, ![String](Type-String.png "String") Sm)
 
 Tunes the state control using the Ziegler-Nichols auto-oscillation method with overshot option (ZN) (7 ops)
 
-### Stcontrol = Stcontrol:tuneProcZN(![Number](Type-Number.png "Number") Uk, ![Number](Type-Number.png "Number") Ut)
+### Stcontrol = Stcontrol:tuneProcZN(![Number](Type-Number.png "Number") Uk, ![Number](Type-Number.png "Number") Ut, ![Number](Type-Number.png "Number") Ul)
 
 Tunes the state control using the Ziegler-Nichols plant process method (ZN) (7 ops)
 
-### Stcontrol = Stcontrol:tuneProcCC(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
+### Stcontrol = Stcontrol:tuneProcCC(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt, ![Number](Type-Number.png "Number") Nl)
 
 Tunes the state control using the Choen-Coon method (CC) (7 ops)
 
-### Stcontrol = Stcontrol:tuneProcCHRSP(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
+### Stcontrol = Stcontrol:tuneProcCHRSP(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt, ![Number](Type-Number.png "Number") Nl)
 
 Tunes the state control using the Chien-Hrones-Reswick method (CHR) set point track (7 ops)
 
-### Stcontrol = Stcontrol:tuneOverCHRSP(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
+### Stcontrol = Stcontrol:tuneOverCHRSP(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt, ![Number](Type-Number.png "Number") Nl)
 
 Tunes the state control using the Chien-Hrones-Reswick method (CHR) set point track 20% overshot (7 ops)
 
-### Stcontrol = Stcontrol:tuneProcCHRLR(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
+### Stcontrol = Stcontrol:tuneProcCHRLR(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt, ![Number](Type-Number.png "Number") Nl)
 
 Tunes the state control using the Chien-Hrones-Reswick method (CHR) load rejection (7 ops)
 
-### Stcontrol = Stcontrol:tuneOverCHRLR(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
+### Stcontrol = Stcontrol:tuneOverCHRLR(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt, ![Number](Type-Number.png "Number") Nl)
 
 Tunes the state control using the Chien-Hrones-Reswick method (CHR) load rejection 20% overshot (7 ops)
 
-### Stcontrol = Stcontrol:tuneAH(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
+### Stcontrol = Stcontrol:tuneAH(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt, ![Number](Type-Number.png "Number") Nl)
 
 Tunes the state control using the Astrom-Hagglund method (AH) (7 ops)
 
-### Stcontrol = Stcontrol:tuneISE(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
+### Stcontrol = Stcontrol:tuneISE(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt, ![Number](Type-Number.png "Number") Nl)
 
 Tunes the state control using the integral square error method (ISE) (7 ops)
 
-### Stcontrol = Stcontrol:tuneIAE(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
+### Stcontrol = Stcontrol:tuneIAE(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt, ![Number](Type-Number.png "Number") Nl)
 
 Tunes the state control using the integral absolute error method (IAE) (7 ops)
 
-### Stcontrol = Stcontrol:tuneITAE(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt)
+### Stcontrol = Stcontrol:tuneITAE(![Number](Type-Number.png "Number") Nk, ![Number](Type-Number.png "Number") Nt, ![Number](Type-Number.png "Number") Nl)
 
 Tunes the state control using the integral of time-weighted absolute error method (ITAE) (7 ops)
 
@@ -520,10 +520,10 @@ Dumps state control to the chat area by number identifier (15 ops)
 
 Dumps state control to the chat area by string identifier (15 ops)
 
-### Stcontrol = Stcontrol:dumpItem(![String](Type-String.png "String") Nt)
+### Stcontrol = Stcontrol:dumpItem(![String](Type-String.png "String") Nt, ![Number](Type-Number.png "Number") Nn)
 
 Dumps state control by number identifier in the specified area by first argument (15 ops)
 
-### Stcontrol = Stcontrol:dumpItem(![String](Type-String.png "String") Nt)
+### Stcontrol = Stcontrol:dumpItem(![String](Type-String.png "String") Nt, ![String](Type-String.png "String") Sn)
 
 Dumps state control by string identifier in the specified area by first argument (15 ops)

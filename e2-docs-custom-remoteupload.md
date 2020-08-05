@@ -64,7 +64,7 @@ Uploads the code from your computer to the server (1000 ops)
 
 Sets the E2's code with main file (250 ops)
 
-### ![Entity](Type-Entity.png "Entity"):remoteSetCode(![String](Type-String.png "String") Main)
+### ![Entity](Type-Entity.png "Entity"):remoteSetCode(![String](Type-String.png "String") Main, ![Table](Type-Table.png "Table") Includes)
 
 Sets the E2's code with main file & includes (250 ops)
 

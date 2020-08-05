@@ -60,7 +60,7 @@
 
 Same as vec2(0,0) (1 ops)
 
-### ![Vector2](Type-Vector2.png "Vector2") = vec2(![Number](Type-Number.png "Number"))
+### ![Vector2](Type-Vector2.png "Vector2") = vec2(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Makes a 2D vector (2 ops)
 
@@ -124,7 +124,7 @@ Converts the vector's magnitude from radians to radians (2 ops)
 
 Converts the vector's magnitude from radians to degrees (2 ops)
 
-### ![Vector2](Type-Vector2.png "Vector2") = clamp(![Vector2](Type-Vector2.png "Vector2") Input, ![Number](Type-Number.png "Number") Min)
+### ![Vector2](Type-Vector2.png "Vector2") = clamp(![Vector2](Type-Vector2.png "Vector2") Input, ![Number](Type-Number.png "Number") Min, ![Number](Type-Number.png "Number") Max)
 
 Returns a vector in the same direction as vector 1, with length clamped between argument 2(min) and argument 3(max) (3 ops)
 
@@ -148,7 +148,7 @@ Returns a copy of the 2D vector with Y replaced (use as Vec2 = Vec2:setY(...)) (
 
 Rounds XY to the nearest integer (4 ops)
 
-### ![Vector2](Type-Vector2.png "Vector2") = round(![Vector2](Type-Vector2.png "Vector2") Rv1)
+### ![Vector2](Type-Vector2.png "Vector2") = round(![Vector2](Type-Vector2.png "Vector2") Rv1, ![Number](Type-Number.png "Number") Decimals)
 
 Rounds XY to argument 2's decimal precision (4 ops)
 
@@ -156,7 +156,7 @@ Rounds XY to argument 2's decimal precision (4 ops)
 
 Rounds XY up to the nearest integer (4 ops)
 
-### ![Vector2](Type-Vector2.png "Vector2") = ceil(![Vector2](Type-Vector2.png "Vector2") Rv1)
+### ![Vector2](Type-Vector2.png "Vector2") = ceil(![Vector2](Type-Vector2.png "Vector2") Rv1, ![Number](Type-Number.png "Number") Decimals)
 
 Rounds XY up to argument 2's decimal precision (4 ops)
 
@@ -164,7 +164,7 @@ Rounds XY up to argument 2's decimal precision (4 ops)
 
 Rounds XY down to the nearest integer (4 ops)
 
-### ![Vector2](Type-Vector2.png "Vector2") = floor(![Vector2](Type-Vector2.png "Vector2") Rv1)
+### ![Vector2](Type-Vector2.png "Vector2") = floor(![Vector2](Type-Vector2.png "Vector2") Rv1, ![Number](Type-Number.png "Number") Decimals)
 
 Rounds XY down to argument 2's decimal precision (4 ops)
 
@@ -184,7 +184,7 @@ Returns the vector combining the highest value components of V1 and V2 (4 ops)
 
 Returns a vector combining the lowest value components of V1 and V2 (4 ops)
 
-### ![Vector2](Type-Vector2.png "Vector2") = mod(![Vector2](Type-Vector2.png "Vector2"))
+### ![Vector2](Type-Vector2.png "Vector2") = mod(![Vector2](Type-Vector2.png "Vector2"), ![Number](Type-Number.png "Number"))
 
 Returns the remainder after XY have been divided by argument 2 (4 ops)
 
@@ -196,11 +196,11 @@ Returns the remainder after the components of vector 1 have been divided by the 
 
 Clamps vector 1's XY between the XY of vector 2(min) and vector 3(max) (4 ops)
 
-### ![Vector2](Type-Vector2.png "Vector2") = mix(![Vector2](Type-Vector2.png "Vector2"), ![Vector2](Type-Vector2.png "Vector2"))
+### ![Vector2](Type-Vector2.png "Vector2") = mix(![Vector2](Type-Vector2.png "Vector2"), ![Vector2](Type-Vector2.png "Vector2"), ![Number](Type-Number.png "Number"))
 
 Combines vector 1's XY with vector 2's XY by a proportion given by argument 3 (between 0 and 1) (4 ops)
 
-### ![Vector2](Type-Vector2.png "Vector2") = bezier(![Vector2](Type-Vector2.png "Vector2") Startvec, ![Vector2](Type-Vector2.png "Vector2") Control, ![Vector2](Type-Vector2.png "Vector2") Endvec)
+### ![Vector2](Type-Vector2.png "Vector2") = bezier(![Vector2](Type-Vector2.png "Vector2") Startvec, ![Vector2](Type-Vector2.png "Vector2") Control, ![Vector2](Type-Vector2.png "Vector2") Endvec, ![Number](Type-Number.png "Number") Ratio)
 
 Returns the 2D position on the bezier curve between the starting and ending 2D vector, given by the ratio (value between 0 and 1) (4 ops)
 
@@ -228,7 +228,7 @@ Gets the vector nicely formatted as a string "[X,Y]" (5 ops)
 
 Returns a uniformly distributed, random, normalized direction vector (5 ops)
 
-### ![Vector2](Type-Vector2.png "Vector2") = randvec2(![Number](Type-Number.png "Number") Min)
+### ![Vector2](Type-Vector2.png "Vector2") = randvec2(![Number](Type-Number.png "Number") Min, ![Number](Type-Number.png "Number") Max)
 
 Returns a random vector with its components between N1 and N2 (5 ops)
 
@@ -244,7 +244,7 @@ Same as vec4(0,0,0,0) (1 ops)
 
 Makes a 4D vector (4 ops)
 
-### ![Vector4](Type-Vector4.png "Vector4") = vec4(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
+### ![Vector4](Type-Vector4.png "Vector4") = vec4(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Makes a 4D vector (4 ops)
 
@@ -252,7 +252,7 @@ Makes a 4D vector (4 ops)
 
 Converts a 2D vector into a 4D vector (the z and w components are set to 0) (4 ops)
 
-### ![Vector4](Type-Vector4.png "Vector4") = vec4(![Vector2](Type-Vector2.png "Vector2"), ![Number](Type-Number.png "Number"))
+### ![Vector4](Type-Vector4.png "Vector4") = vec4(![Vector2](Type-Vector2.png "Vector2"), ![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Converts a 2D vector into a 4D vector (the z and w components are set to the second and third arguments) (4 ops)
 
@@ -264,7 +264,7 @@ Creates a 4D vector from two 2D vectors (4 ops)
 
 Converts a 3D vector into a 4D vector (the w component is set to 0) (4 ops)
 
-### ![Vector4](Type-Vector4.png "Vector4") = vec4(![Vector](Type-Vector.png "Vector"))
+### ![Vector4](Type-Vector4.png "Vector4") = vec4(![Vector](Type-Vector.png "Vector"), ![Number](Type-Number.png "Number"))
 
 Converts a 3D vector into a 4D vector (the w component is set to the second argument) (4 ops)
 
@@ -340,7 +340,7 @@ Returns a copy of the 4D vector with W replaced (use as Vec4 = Vec4:setW(...)) (
 
 Rounds XYZW to the nearest integer (8 ops)
 
-### ![Vector4](Type-Vector4.png "Vector4") = round(![Vector4](Type-Vector4.png "Vector4") Rv1)
+### ![Vector4](Type-Vector4.png "Vector4") = round(![Vector4](Type-Vector4.png "Vector4") Rv1, ![Number](Type-Number.png "Number") Decimals)
 
 Rounds XYZW to argument 2's decimal precision (8 ops)
 
@@ -348,7 +348,7 @@ Rounds XYZW to argument 2's decimal precision (8 ops)
 
 Rounds XYZW up to the nearest integer (8 ops)
 
-### ![Vector4](Type-Vector4.png "Vector4") = ceil(![Vector4](Type-Vector4.png "Vector4") Rv1)
+### ![Vector4](Type-Vector4.png "Vector4") = ceil(![Vector4](Type-Vector4.png "Vector4") Rv1, ![Number](Type-Number.png "Number") Decimals)
 
 Rounds XYZW up to argument 2's decimal precision (8 ops)
 
@@ -356,7 +356,7 @@ Rounds XYZW up to argument 2's decimal precision (8 ops)
 
 Rounds XYZW down to the nearest integer (8 ops)
 
-### ![Vector4](Type-Vector4.png "Vector4") = floor(![Vector4](Type-Vector4.png "Vector4") Rv1)
+### ![Vector4](Type-Vector4.png "Vector4") = floor(![Vector4](Type-Vector4.png "Vector4") Rv1, ![Number](Type-Number.png "Number") Decimals)
 
 Rounds XYZW down to argument 2's decimal precision (8 ops)
 
@@ -376,7 +376,7 @@ Returns the vector combining the highest value components of V1 and V2 (13 ops)
 
 Returns a vector combining the lowest value components of V1 and V2 (13 ops)
 
-### ![Vector4](Type-Vector4.png "Vector4") = mod(![Vector4](Type-Vector4.png "Vector4"))
+### ![Vector4](Type-Vector4.png "Vector4") = mod(![Vector4](Type-Vector4.png "Vector4"), ![Number](Type-Number.png "Number"))
 
 Returns the remainder after XYZW have been divided by argument 2 (13 ops)
 
@@ -388,11 +388,11 @@ Returns the remainder after the components of vector 1 have been divided by the 
 
 Clamps vector 1's XYZW between the XYZW of vector 2(min) and vector 3(max) (13 ops)
 
-### ![Vector4](Type-Vector4.png "Vector4") = clamp(![Vector4](Type-Vector4.png "Vector4") Input, ![Number](Type-Number.png "Number") Min)
+### ![Vector4](Type-Vector4.png "Vector4") = clamp(![Vector4](Type-Vector4.png "Vector4") Input, ![Number](Type-Number.png "Number") Min, ![Number](Type-Number.png "Number") Max)
 
 Returns a vector in the same direction as vector 1, with length clamped between argument 2(min) and argument 3(max) (13 ops)
 
-### ![Vector4](Type-Vector4.png "Vector4") = mix(![Vector4](Type-Vector4.png "Vector4"), ![Vector4](Type-Vector4.png "Vector4"))
+### ![Vector4](Type-Vector4.png "Vector4") = mix(![Vector4](Type-Vector4.png "Vector4"), ![Vector4](Type-Vector4.png "Vector4"), ![Number](Type-Number.png "Number"))
 
 Combines vector 1's XYZW with vector 2's XYZW by a proportion given by argument 3 (between 0 and 1) (13 ops)
 
@@ -420,7 +420,7 @@ Converts the vector's magnitude from radians to degrees (5 ops)
 
 Returns a uniformly distributed, random, normalized direction vector (7 ops)
 
-### ![Vector4](Type-Vector4.png "Vector4") = randvec4(![Number](Type-Number.png "Number") Min)
+### ![Vector4](Type-Vector4.png "Vector4") = randvec4(![Number](Type-Number.png "Number") Min, ![Number](Type-Number.png "Number") Max)
 
 Returns a random vector with its components between N1 and N2 (7 ops)
 

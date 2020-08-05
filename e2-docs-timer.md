@@ -60,7 +60,7 @@
 
 Sets a one-time timer with name "interval" and delay in milliseconds (minimum delay for timers is 10ms) (20 ops)
 
-### timer(![String](Type-String.png "String") Rv1)
+### timer(![String](Type-String.png "String") Rv1, ![Number](Type-Number.png "Number") Rv2)
 
 Sets a one-time timer with entered name and delay in milliseconds (20 ops)
 

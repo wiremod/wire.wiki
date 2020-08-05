@@ -60,27 +60,27 @@
 
 Returns invalid flash trace object (1 ops)
 
-### Ftrace = ![Entity](Type-Entity.png "Entity"):setFTrace(![Vector](Type-Vector.png "Vector") Vp, ![Vector](Type-Vector.png "Vector") Vd)
+### Ftrace = ![Entity](Type-Entity.png "Entity"):setFTrace(![Vector](Type-Vector.png "Vector") Vp, ![Vector](Type-Vector.png "Vector") Vd, ![Number](Type-Number.png "Number") Nl)
 
 Returns flash trace local to the entity by origin position, direction vector, length distance (20 ops)
 
-### Ftrace = newFTrace(![Vector](Type-Vector.png "Vector") Vp, ![Vector](Type-Vector.png "Vector") Vd)
+### Ftrace = newFTrace(![Vector](Type-Vector.png "Vector") Vp, ![Vector](Type-Vector.png "Vector") Vd, ![Number](Type-Number.png "Number") Nl)
 
 Returns flash trace relative to the world by origin position, direction vector, length distance (20 ops)
 
-### Ftrace = ![Entity](Type-Entity.png "Entity"):setFTrace(![Vector](Type-Vector.png "Vector") Vp)
+### Ftrace = ![Entity](Type-Entity.png "Entity"):setFTrace(![Vector](Type-Vector.png "Vector") Vp, ![Vector](Type-Vector.png "Vector") Vd)
 
 Returns flash trace local to the entity by origin position, direction vector, length distance from direction vector (20 ops)
 
-### Ftrace = newFTrace(![Vector](Type-Vector.png "Vector") Vp)
+### Ftrace = newFTrace(![Vector](Type-Vector.png "Vector") Vp, ![Vector](Type-Vector.png "Vector") Vd)
 
 Returns flash trace relative to the world by origin position, direction vector, length distance from direction vector (20 ops)
 
-### Ftrace = ![Entity](Type-Entity.png "Entity"):setFTrace(![Vector](Type-Vector.png "Vector") Vp)
+### Ftrace = ![Entity](Type-Entity.png "Entity"):setFTrace(![Vector](Type-Vector.png "Vector") Vp, ![Number](Type-Number.png "Number") Nl)
 
 Returns flash trace relative to the entity by origin position, direction vector from up, length distance (20 ops)
 
-### Ftrace = newFTrace(![Vector](Type-Vector.png "Vector") Vp)
+### Ftrace = newFTrace(![Vector](Type-Vector.png "Vector") Vp, ![Number](Type-Number.png "Number") Nl)
 
 Returns flash trace relative to the world by origin position, direction vector from up, length distance (20 ops)
 
@@ -108,31 +108,31 @@ Returns flash trace local to the entity by zero origin position, zero direction 
 
 Returns flash trace relative to the world by zero origin position, zero direction vector, zero length distance (20 ops)
 
-### Ftrace = Ftrace:getCopy(![Entity](Type-Entity.png "Entity") Ee, ![Vector](Type-Vector.png "Vector") Vp, ![Vector](Type-Vector.png "Vector") Vd)
+### Ftrace = Ftrace:getCopy(![Entity](Type-Entity.png "Entity") Ee, ![Vector](Type-Vector.png "Vector") Vp, ![Vector](Type-Vector.png "Vector") Vd, ![Number](Type-Number.png "Number") Nl)
 
 Returns flash trace copy instance of the current object using other entity, origin, direction and length (20 ops)
 
-### Ftrace = Ftrace:getCopy(![Vector](Type-Vector.png "Vector") Vp, ![Vector](Type-Vector.png "Vector") Vd)
+### Ftrace = Ftrace:getCopy(![Vector](Type-Vector.png "Vector") Vp, ![Vector](Type-Vector.png "Vector") Vd, ![Number](Type-Number.png "Number") Nl)
 
 Returns flash trace copy instance of the current object using other origin, direction and length (20 ops)
 
-### Ftrace = Ftrace:getCopy(![Entity](Type-Entity.png "Entity") Ee, ![Vector](Type-Vector.png "Vector") Vp)
+### Ftrace = Ftrace:getCopy(![Entity](Type-Entity.png "Entity") Ee, ![Vector](Type-Vector.png "Vector") Vp, ![Vector](Type-Vector.png "Vector") Vd)
 
 Returns flash trace copy instance of the current object using other entity, origin and direction (20 ops)
 
-### Ftrace = Ftrace:getCopy(![Vector](Type-Vector.png "Vector") Vp)
+### Ftrace = Ftrace:getCopy(![Vector](Type-Vector.png "Vector") Vp, ![Vector](Type-Vector.png "Vector") Vd)
 
 Returns flash trace copy instance of the current object using other origin and direction (20 ops)
 
-### Ftrace = Ftrace:getCopy(![Entity](Type-Entity.png "Entity") Ee, ![Vector](Type-Vector.png "Vector") Vp)
+### Ftrace = Ftrace:getCopy(![Entity](Type-Entity.png "Entity") Ee, ![Vector](Type-Vector.png "Vector") Vp, ![Number](Type-Number.png "Number") Nl)
 
 Returns flash trace copy instance of the current object using other entity, origin and length (20 ops)
 
-### Ftrace = Ftrace:getCopy(![Vector](Type-Vector.png "Vector") Vp)
+### Ftrace = Ftrace:getCopy(![Vector](Type-Vector.png "Vector") Vp, ![Number](Type-Number.png "Number") Nl)
 
 Returns flash trace copy instance of the current object using other origin and length (20 ops)
 
-### Ftrace = Ftrace:getCopy(![Entity](Type-Entity.png "Entity") Ee)
+### Ftrace = Ftrace:getCopy(![Entity](Type-Entity.png "Entity") Ee, ![Vector](Type-Vector.png "Vector") Vp)
 
 Returns flash trace copy instance of the current object using other entity and origin (20 ops)
 
@@ -140,7 +140,7 @@ Returns flash trace copy instance of the current object using other entity and o
 
 Returns flash trace copy instance of the current object using other origin (20 ops)
 
-### Ftrace = Ftrace:getCopy(![Entity](Type-Entity.png "Entity") Ee)
+### Ftrace = Ftrace:getCopy(![Entity](Type-Entity.png "Entity") Ee, ![Number](Type-Number.png "Number") Nl)
 
 Returns flash trace copy instance of the current object using other entity and length (20 ops)
 
@@ -192,35 +192,35 @@ Removes all the options from the flash trace internal hit preferences (3 ops)
 
 Removes the option from the flash trace internal hit preferences (3 ops)
 
-### Ftrace = Ftrace:addHitSkip(![String](Type-String.png "String") Sm)
+### Ftrace = Ftrace:addHitSkip(![String](Type-String.png "String") Sm, ![Number](Type-Number.png "Number") Vn)
 
 Adds the option to the flash trace internal ignore hit list (3 ops)
 
-### Ftrace = Ftrace:remHitSkip(![String](Type-String.png "String") Sm)
+### Ftrace = Ftrace:remHitSkip(![String](Type-String.png "String") Sm, ![Number](Type-Number.png "Number") Vn)
 
 Removes the option from the flash trace internal ignore hit list (3 ops)
 
-### Ftrace = Ftrace:addHitOnly(![String](Type-String.png "String") Sm)
+### Ftrace = Ftrace:addHitOnly(![String](Type-String.png "String") Sm, ![Number](Type-Number.png "Number") Vn)
 
 Adds the option to the flash trace internal hit only list (3 ops)
 
-### Ftrace = Ftrace:remHitOnly(![String](Type-String.png "String") Sm)
+### Ftrace = Ftrace:remHitOnly(![String](Type-String.png "String") Sm, ![Number](Type-Number.png "Number") Vn)
 
 Removes the option from the flash trace internal only hit list (3 ops)
 
-### Ftrace = Ftrace:addHitSkip(![String](Type-String.png "String") Sm)
+### Ftrace = Ftrace:addHitSkip(![String](Type-String.png "String") Sm, ![String](Type-String.png "String") Vs)
 
 Adds the option to the flash trace internal ignore hit list (3 ops)
 
-### Ftrace = Ftrace:remHitSkip(![String](Type-String.png "String") Sm)
+### Ftrace = Ftrace:remHitSkip(![String](Type-String.png "String") Sm, ![String](Type-String.png "String") Vs)
 
 Removes the option from the flash trace internal ignore hit list (3 ops)
 
-### Ftrace = Ftrace:addHitOnly(![String](Type-String.png "String") Sm)
+### Ftrace = Ftrace:addHitOnly(![String](Type-String.png "String") Sm, ![String](Type-String.png "String") Vs)
 
 Adds the option to the flash trace internal hit only list (3 ops)
 
-### Ftrace = Ftrace:remHitOnly(![String](Type-String.png "String") Sm)
+### Ftrace = Ftrace:remHitOnly(![String](Type-String.png "String") Sm, ![String](Type-String.png "String") Vs)
 
 Removes the option from the flash trace internal only hit list (3 ops)
 
@@ -236,11 +236,11 @@ Moves the flash trace ray with its own direction and magnitude length (3 ops)
 
 Moves the flash trace ray with displacement vector (3 ops)
 
-### Ftrace = Ftrace:rayMove(![Number](Type-Number.png "Number") Nx, ![Number](Type-Number.png "Number") Ny)
+### Ftrace = Ftrace:rayMove(![Number](Type-Number.png "Number") Nx, ![Number](Type-Number.png "Number") Ny, ![Number](Type-Number.png "Number") Nz)
 
 Moves the flash trace ray with displacement as three numbers (3 ops)
 
-### Ftrace = Ftrace:rayMove(![Vector](Type-Vector.png "Vector") Vv)
+### Ftrace = Ftrace:rayMove(![Vector](Type-Vector.png "Vector") Vv, ![Number](Type-Number.png "Number") Nl)
 
 Moves the flash trace ray with direction vector, magnitude length (3 ops)
 
@@ -248,11 +248,11 @@ Moves the flash trace ray with direction vector, magnitude length (3 ops)
 
 Amends the flash trace ray direction using a vector (3 ops)
 
-### Ftrace = Ftrace:rayAmend(![Number](Type-Number.png "Number") Nx, ![Number](Type-Number.png "Number") Ny)
+### Ftrace = Ftrace:rayAmend(![Number](Type-Number.png "Number") Nx, ![Number](Type-Number.png "Number") Ny, ![Number](Type-Number.png "Number") Nz)
 
 Amends the flash trace ray direction using three numbers (3 ops)
 
-### Ftrace = Ftrace:rayAmend(![Vector](Type-Vector.png "Vector") Vv)
+### Ftrace = Ftrace:rayAmend(![Vector](Type-Vector.png "Vector") Vv, ![Number](Type-Number.png "Number") Nl)
 
 Amends the flash trace ray direction using vector and magnitude (3 ops)
 
@@ -264,7 +264,7 @@ Expands the flash trace ray with a number (3 ops)
 
 Expands the flash trace ray each component individually using a vector (3 ops)
 
-### Ftrace = Ftrace:rayMul(![Number](Type-Number.png "Number") Nx, ![Number](Type-Number.png "Number") Ny)
+### Ftrace = Ftrace:rayMul(![Number](Type-Number.png "Number") Nx, ![Number](Type-Number.png "Number") Ny, ![Number](Type-Number.png "Number") Nz)
 
 Expands the flash trace ray each component individually using three numbers (3 ops)
 
@@ -276,7 +276,7 @@ Contracts the flash trace ray with a number (3 ops)
 
 Contracts the flash trace ray each component individually using a vector (3 ops)
 
-### Ftrace = Ftrace:rayDiv(![Number](Type-Number.png "Number") Nx, ![Number](Type-Number.png "Number") Ny)
+### Ftrace = Ftrace:rayDiv(![Number](Type-Number.png "Number") Nx, ![Number](Type-Number.png "Number") Ny, ![Number](Type-Number.png "Number") Nz)
 
 Contracts the flash trace ray each component individually using three numbers (3 ops)
 
@@ -284,7 +284,7 @@ Contracts the flash trace ray each component individually using three numbers (3
 
 Aims the flash trace ray at a given position using a vector (3 ops)
 
-### Ftrace = Ftrace:rayAim(![Number](Type-Number.png "Number") Nx, ![Number](Type-Number.png "Number") Ny)
+### Ftrace = Ftrace:rayAim(![Number](Type-Number.png "Number") Nx, ![Number](Type-Number.png "Number") Ny, ![Number](Type-Number.png "Number") Nz)
 
 Aims the flash trace ray at a given position using three numbers (3 ops)
 
@@ -332,11 +332,11 @@ Returns flash trace world origin position converted to entity local axis (3 ops)
 
 Returns flash trace local origin position converted to entity world axis (3 ops)
 
-### ![Vector](Type-Vector.png "Vector") = Ftrace:getPosLocal(![Vector](Type-Vector.png "Vector") Vp)
+### ![Vector](Type-Vector.png "Vector") = Ftrace:getPosLocal(![Vector](Type-Vector.png "Vector") Vp, ![Angle](Type-Angle.png "Angle") Va)
 
 Returns flash trace world origin position converted to position/angle local axis (7 ops)
 
-### ![Vector](Type-Vector.png "Vector") = Ftrace:getPosWorld(![Vector](Type-Vector.png "Vector") Vp)
+### ![Vector](Type-Vector.png "Vector") = Ftrace:getPosWorld(![Vector](Type-Vector.png "Vector") Vp, ![Angle](Type-Angle.png "Angle") Va)
 
 Returns flash trace local origin position converted to position/angle world axis (7 ops)
 
@@ -424,15 +424,15 @@ Samples the flash trace and updates the trace-result by base position, angle (12
 
 Samples the flash trace and updates the trace-result by position, base angle (12 ops)
 
-### Ftrace = Ftrace:smpLocal(![Vector](Type-Vector.png "Vector") Vp)
+### Ftrace = Ftrace:smpLocal(![Vector](Type-Vector.png "Vector") Vp, ![Angle](Type-Angle.png "Angle") Va)
 
 Samples the flash trace and updates the trace-result by position, angle (12 ops)
 
-### Ftrace = Ftrace:smpLocal(![Entity](Type-Entity.png "Entity") Ve)
+### Ftrace = Ftrace:smpLocal(![Entity](Type-Entity.png "Entity") Ve, ![Vector](Type-Vector.png "Vector") Vp)
 
 Samples the flash trace and updates the trace-result by position, entity angle (12 ops)
 
-### Ftrace = Ftrace:smpLocal(![Entity](Type-Entity.png "Entity") Ve)
+### Ftrace = Ftrace:smpLocal(![Entity](Type-Entity.png "Entity") Ve, ![Angle](Type-Angle.png "Angle") Va)
 
 Samples the flash trace and updates the trace-result by entity position, angle (12 ops)
 
@@ -452,15 +452,15 @@ Samples the flash trace and updates the trace-result by entity position and angl
 
 Samples the flash trace and updates the trace-result by position vector and entity forward (12 ops)
 
-### Ftrace = Ftrace:smpWorld(![Vector](Type-Vector.png "Vector") Vp)
+### Ftrace = Ftrace:smpWorld(![Vector](Type-Vector.png "Vector") Vp, ![Angle](Type-Angle.png "Angle") Va)
 
 Samples the flash trace and updates the trace-result by position, angle (12 ops)
 
-### Ftrace = Ftrace:smpWorld(![Entity](Type-Entity.png "Entity") Ve)
+### Ftrace = Ftrace:smpWorld(![Entity](Type-Entity.png "Entity") Ve, ![Vector](Type-Vector.png "Vector") Vp)
 
 Samples the flash trace and updates the trace-result by position, entity angle (12 ops)
 
-### Ftrace = Ftrace:smpWorld(![Entity](Type-Entity.png "Entity") Ve)
+### Ftrace = Ftrace:smpWorld(![Entity](Type-Entity.png "Entity") Ve, ![Angle](Type-Angle.png "Angle") Va)
 
 Samples the flash trace and updates the trace-result by entity position, angle (12 ops)
 
@@ -564,10 +564,10 @@ Dumps the flash trace to the chat area by number identifier (15 ops)
 
 Dumps the flash trace to the chat area by string identifier (15 ops)
 
-### Ftrace = Ftrace:dumpItem(![String](Type-String.png "String") Nt)
+### Ftrace = Ftrace:dumpItem(![String](Type-String.png "String") Nt, ![Number](Type-Number.png "Number") Nn)
 
 Dumps the flash trace by number identifier in the specified area by first argument (15 ops)
 
-### Ftrace = Ftrace:dumpItem(![String](Type-String.png "String") Nt)
+### Ftrace = Ftrace:dumpItem(![String](Type-String.png "String") Nt, ![String](Type-String.png "String") Sn)
 
 Dumps the flash trace by string identifier in the specified area by first argument (15 ops)

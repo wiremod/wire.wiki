@@ -72,7 +72,7 @@ Loads the frame with specified name (15 ops)
 
 Loads the frame with specified index (15 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpOrder(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpOrder(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Order)
 
 Sets the order at which the object will be rendered (15 ops)
 
@@ -80,11 +80,11 @@ Sets the order at which the object will be rendered (15 ops)
 
 Returns the order at which the object is rendered (15 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpOrderAbove(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpOrderAbove(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Abovethis)
 
  (15 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpOrderBelow(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpOrderBelow(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Belowthis)
 
  (15 ops)
 
@@ -100,7 +100,7 @@ Creates an outline box. First 2D vector is the position, second is size (15 ops)
 
 Creates a rounded box. First 2D vector is the position, second is size (15 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpRadius(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpRadius(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Radius)
 
 Changes the corner radius of the rounded box object (15 ops)
 
@@ -116,19 +116,19 @@ Creates a text object (15 ops)
 
 Creates a text layout object (15 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpSetText(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpSetText(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Text)
 
 Changes the text of the text object (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpAlign(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpAlign(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Halign)
 
 Changes the horizontal alignment. Works on: text and text layout. Number can be 0, 1 or 2 (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpAlign(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Halign)
+### ![WireLink](Type-WireLink.png "WireLink"):egpAlign(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Halign, ![Number](Type-Number.png "Number") Valign)
 
 Changes the horizontal and vertical alignment. Works on: text and text layout. Numbers can be 0, 1 or 2 (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpFiltering(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpFiltering(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Filtering)
 
 Changes the texture filter used to draw the object. Works on objects that draw a material. See _TEXFILTER constants (POINT=sharp, ANISOTROPIC=blurry/default) (10 ops)
 
@@ -136,11 +136,11 @@ Changes the texture filter used to draw the object. Works on objects that draw a
 
 Changes the texture filter used to draw all EGP Objects. Works only on EGP Screens. See _TEXFILTER constants (POINT=sharp, ANISOTROPIC=blurry/default) (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpFont(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpFont(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Font)
 
 Changes the font of the text object (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpFont(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Font)
+### ![WireLink](Type-WireLink.png "WireLink"):egpFont(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Font, ![Number](Type-Number.png "Number") Size)
 
 Changes the font and size of the text object (10 ops)
 
@@ -148,7 +148,7 @@ Changes the font and size of the text object (10 ops)
 
 Creates a polygon with specified points as 2D/4D vectors (x,y)/(x,y,u,v) (20 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpPoly(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpPoly(![Number](Type-Number.png "Number") Index, ![Array](Type-Array.png "Array") Args)
 
 Creates a polygon with specified points as array of 2D/4D vectors (x,y)/(x,y,u,v) (20 ops)
 
@@ -156,11 +156,11 @@ Creates a polygon with specified points as array of 2D/4D vectors (x,y)/(x,y,u,v
 
 Creates a outline polygon with specified points as 2D/4D vectors (x,y)/(x,y,u,v) (20 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpPolyOutline(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpPolyOutline(![Number](Type-Number.png "Number") Index, ![Array](Type-Array.png "Array") Args)
 
 Creates a outline polygon with specified points as array of 2D/4D vectors (x,y)/(x,y,u,v) (20 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpAddVertices(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpAddVertices(![Number](Type-Number.png "Number") Index, ![Array](Type-Array.png "Array") Args)
 
  (20 ops)
 
@@ -168,7 +168,7 @@ Creates a outline polygon with specified points as array of 2D/4D vectors (x,y)/
 
 Creates a curve with specified points as 2D/4D vectors (x,y)/(x,y,u,v) (20 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpLineStrip(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpLineStrip(![Number](Type-Number.png "Number") Index, ![Array](Type-Array.png "Array") Args)
 
 Creates a curve with specified points as array of 2D/4D vectors (x,y)/(x,y,u,v) (20 ops)
 
@@ -200,11 +200,11 @@ Creates a wedge object. Wedge objects are like circles, except they have a cake-
 
 Creates a outline wedge object. Wedge objects are like circles, except they have a cake-piece-like mouth which you can change using egpSize (15 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egp3DTracker(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egp3DTracker(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Pos)
 
 Creates a 3D tracker object at specified world position (15 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpPos(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpPos(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Pos)
 
 Changes the world position of the 3D tracker object (10 ops)
 
@@ -212,7 +212,7 @@ Changes the world position of the 3D tracker object (10 ops)
 
 Changes the size of the object (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpSize(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpSize(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Size)
 
 Changes the size of the text/line/outline object (10 ops)
 
@@ -220,11 +220,11 @@ Changes the size of the text/line/outline object (10 ops)
 
 Changes the position of the object (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpAngle(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpAngle(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Angle)
 
 Changes the angle of the object (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpAngle(![Number](Type-Number.png "Number") Index, ![Vector2](Type-Vector2.png "Vector2") Worldpos, ![Vector2](Type-Vector2.png "Vector2") Axispos)
+### ![WireLink](Type-WireLink.png "WireLink"):egpAngle(![Number](Type-Number.png "Number") Index, ![Vector2](Type-Vector2.png "Vector2") Worldpos, ![Vector2](Type-Vector2.png "Vector2") Axispos, ![Number](Type-Number.png "Number") Angle)
 
 Rotates the object around the first vec2 with the second vec2 as offset at angle N (10 ops)
 
@@ -232,27 +232,27 @@ Rotates the object around the first vec2 with the second vec2 as offset at angle
 
 Changes the color and alpha of the object (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpColor(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpColor(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Color)
 
 Changes the color of the object (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpColor(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") R, ![Number](Type-Number.png "Number") G, ![Number](Type-Number.png "Number") B)
+### ![WireLink](Type-WireLink.png "WireLink"):egpColor(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") R, ![Number](Type-Number.png "Number") G, ![Number](Type-Number.png "Number") B, ![Number](Type-Number.png "Number") A)
 
 Changes the color and alpha of the object (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpAlpha(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpAlpha(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") A)
 
 Changes the alpha (transparency) of an object (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpMaterial(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpMaterial(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Material)
 
 Changes the material of the object (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpMaterialFromScreen(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpMaterialFromScreen(![Number](Type-Number.png "Number") Index, ![Entity](Type-Entity.png "Entity") Gpu)
 
 Sets the material of the object to a current snapshot of the target screen. Note that this only works for players which see both the egp as well the target screen at that time (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpFidelity(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpFidelity(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Fidelity)
 
 Changes the fidelity of the object (the number of vertices the circle will use) (10 ops)
 
@@ -260,11 +260,11 @@ Changes the fidelity of the object (the number of vertices the circle will use) 
 
 Returns the fidelity of the object (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpParent(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpParent(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Parentindex)
 
 Parents the object to another object. Parented objects' positions are local to their parent (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpParent(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpParent(![Number](Type-Number.png "Number") Index, ![Entity](Type-Entity.png "Entity") Parent)
 
 Parents the 3D tracker object to an entity (10 ops)
 
@@ -352,7 +352,7 @@ Returns an array whose keys are bound to object index, and value being the type 
 
 Returns the type of the object with specified index (10 ops)
 
-### ![WireLink](Type-WireLink.png "WireLink"):egpCopy(![Number](Type-Number.png "Number") Index)
+### ![WireLink](Type-WireLink.png "WireLink"):egpCopy(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Fromindex)
 
 Copies the settings of the second object into the first. If the first object does not exist, it's created (15 ops)
 

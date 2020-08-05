@@ -100,7 +100,7 @@ Shuts down the E2 with specified script error message (2 ops)
 
 If the argument is 0, shut down the E2 with an error message (2 ops)
 
-### assert(![Number](Type-Number.png "Number") Condition)
+### assert(![Number](Type-Number.png "Number") Condition, ![String](Type-String.png "String") Reason)
 
 If the first argument is 0, shut down the E2 with the given error message string (2 ops)
 

@@ -80,11 +80,11 @@ Returns an array of all entities wired to the output S (10 ops)
 
 Returns the entity the input S is wired to (10 ops)
 
-### ![Vector](Type-Vector.png "Vector") = ioSetOutput(![String](Type-String.png "String"))
+### ![Vector](Type-Vector.png "Vector") = ioSetOutput(![String](Type-String.png "String"), ![Vector](Type-Vector.png "Vector"))
 
 Trigger the output S of the E2 with the vector value (5 ops)
 
-### ![Array](Type-Array.png "Array") = ioSetOutput(![String](Type-String.png "String"))
+### ![Array](Type-Array.png "Array") = ioSetOutput(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"))
 
 Trigger the output S of the E2 with the array value (5 ops)
 
@@ -92,15 +92,15 @@ Trigger the output S of the E2 with the array value (5 ops)
 
 Trigger the output S of the E2 with the vector4 value (5 ops)
 
-### ![Angle](Type-Angle.png "Angle") = ioSetOutput(![String](Type-String.png "String"))
+### ![Angle](Type-Angle.png "Angle") = ioSetOutput(![String](Type-String.png "String"), ![Angle](Type-Angle.png "Angle"))
 
 Trigger the output S of the E2 with the angle value (5 ops)
 
-### ![Number](Type-Number.png "Number") = ioSetOutput(![String](Type-String.png "String"))
+### ![Number](Type-Number.png "Number") = ioSetOutput(![String](Type-String.png "String"), ![Number](Type-Number.png "Number"))
 
 Trigger the output S of the E2 with the number value (5 ops)
 
-### ![Quaternion](Type-Quaternion.png "Quaternion") = ioSetOutput(![String](Type-String.png "String"))
+### ![Quaternion](Type-Quaternion.png "Quaternion") = ioSetOutput(![String](Type-String.png "String"), ![Quaternion](Type-Quaternion.png "Quaternion"))
 
 Trigger the output S of the E2 with the quaternion value (5 ops)
 
@@ -116,7 +116,7 @@ Trigger the output S of the E2 with the ftrace value (5 ops)
 
 Trigger the output S of the E2 with the vector2 value (5 ops)
 
-### ![Table](Type-Table.png "Table") = ioSetOutput(![String](Type-String.png "String"))
+### ![Table](Type-Table.png "Table") = ioSetOutput(![String](Type-String.png "String"), ![Table](Type-Table.png "Table"))
 
 Trigger the output S of the E2 with the table value (5 ops)
 
@@ -132,19 +132,19 @@ Trigger the output S of the E2 with the stcontrol value (5 ops)
 
 Trigger the output S of the E2 with the effect value (5 ops)
 
-### ![Entity](Type-Entity.png "Entity") = ioSetOutput(![String](Type-String.png "String"))
+### ![Entity](Type-Entity.png "Entity") = ioSetOutput(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"))
 
 Trigger the output S of the E2 with the entity value (5 ops)
 
-### ![Matrix](Type-Matrix.png "Matrix") = ioSetOutput(![String](Type-String.png "String"))
+### ![Matrix](Type-Matrix.png "Matrix") = ioSetOutput(![String](Type-String.png "String"), ![Matrix](Type-Matrix.png "Matrix"))
 
 Trigger the output S of the E2 with the matrix value (5 ops)
 
-### ![Bone](Type-Bone.png "Bone") = ioSetOutput(![String](Type-String.png "String"))
+### ![Bone](Type-Bone.png "Bone") = ioSetOutput(![String](Type-String.png "String"), ![Bone](Type-Bone.png "Bone"))
 
 Trigger the output S of the E2 with the bone value (5 ops)
 
-### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = ioSetOutput(![String](Type-String.png "String"))
+### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = ioSetOutput(![String](Type-String.png "String"), ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
 
 Trigger the output S of the E2 with the complex value (5 ops)
 
@@ -156,7 +156,7 @@ Trigger the output S of the E2 with the ranger value (5 ops)
 
 Trigger the output S of the E2 with the wirelink value (5 ops)
 
-### ![String](Type-String.png "String") = ioSetOutput(![String](Type-String.png "String"))
+### ![String](Type-String.png "String") = ioSetOutput(![String](Type-String.png "String"), ![String](Type-String.png "String"))
 
 Trigger the output S of the E2 with the string value (5 ops)
 

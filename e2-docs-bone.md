@@ -160,7 +160,7 @@ Gets the principal components of Bs inertia tensor in the form vec(Ixx, Iyy, Izz
 
 Applies force to the bone according to the given vector's direction and magnitude (30 ops)
 
-### ![Bone](Type-Bone.png "Bone"):applyOffsetForce(![Vector](Type-Vector.png "Vector") Force)
+### ![Bone](Type-Bone.png "Bone"):applyOffsetForce(![Vector](Type-Vector.png "Vector") Force, ![Vector](Type-Vector.png "Vector") Pos)
 
 Applies force to the bone according to the first vector from the location of the second (30 ops)
 

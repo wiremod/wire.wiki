@@ -144,15 +144,15 @@ Sets a variable at specified index. Deprecated, use R[N,matrix2] = X instead (5 
 
 Sets a variable at specified index. Deprecated, use R[N,ftrace] = X instead (5 ops)
 
-### ![Entity](Type-Entity.png "Entity") = ![Array](Type-Array.png "Array"):setEntity(![Number](Type-Number.png "Number"))
+### ![Entity](Type-Entity.png "Entity") = ![Array](Type-Array.png "Array"):setEntity(![Number](Type-Number.png "Number"), ![Entity](Type-Entity.png "Entity"))
 
 Sets a variable at specified index. Deprecated, use R[N,entity] = X instead (5 ops)
 
-### ![Angle](Type-Angle.png "Angle") = ![Array](Type-Array.png "Array"):setAngle(![Number](Type-Number.png "Number"))
+### ![Angle](Type-Angle.png "Angle") = ![Array](Type-Array.png "Array"):setAngle(![Number](Type-Number.png "Number"), ![Angle](Type-Angle.png "Angle"))
 
 Sets a variable at specified index. Deprecated, use R[N,angle] = X instead (5 ops)
 
-### ![Bone](Type-Bone.png "Bone") = ![Array](Type-Array.png "Array"):setBone(![Number](Type-Number.png "Number"))
+### ![Bone](Type-Bone.png "Bone") = ![Array](Type-Array.png "Array"):setBone(![Number](Type-Number.png "Number"), ![Bone](Type-Bone.png "Bone"))
 
 Sets a variable at specified index. Deprecated, use R[N,bone] = X instead (5 ops)
 
@@ -168,7 +168,7 @@ Sets a variable at specified index. Deprecated, use R[N,tracedata] = X instead (
 
 Sets a variable at specified index. Deprecated, use R[N,stcontrol] = X instead (5 ops)
 
-### ![String](Type-String.png "String") = ![Array](Type-Array.png "Array"):setString(![Number](Type-Number.png "Number"))
+### ![String](Type-String.png "String") = ![Array](Type-Array.png "Array"):setString(![Number](Type-Number.png "Number"), ![String](Type-String.png "String"))
 
 Sets a variable at specified index. Deprecated, use R[N,string] = X instead (5 ops)
 
@@ -176,7 +176,7 @@ Sets a variable at specified index. Deprecated, use R[N,string] = X instead (5 o
 
 Sets a variable at specified index. Deprecated, use R[N,vector4] = X instead (5 ops)
 
-### ![Number](Type-Number.png "Number") = ![Array](Type-Array.png "Array"):setNumber(![Number](Type-Number.png "Number"))
+### ![Number](Type-Number.png "Number") = ![Array](Type-Array.png "Array"):setNumber(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Sets a variable at specified index. Deprecated, use R[N,number] = X instead (5 ops)
 
@@ -196,19 +196,19 @@ Sets a variable at specified index. Deprecated, use R[N,vector2] = X instead (5 
 
 Sets a variable at specified index. Deprecated, use R[N,ranger] = X instead (5 ops)
 
-### ![Matrix](Type-Matrix.png "Matrix") = ![Array](Type-Array.png "Array"):setMatrix(![Number](Type-Number.png "Number"))
+### ![Matrix](Type-Matrix.png "Matrix") = ![Array](Type-Array.png "Array"):setMatrix(![Number](Type-Number.png "Number"), ![Matrix](Type-Matrix.png "Matrix"))
 
 Sets a variable at specified index. Deprecated, use R[N,matrix] = X instead (5 ops)
 
-### ![Vector](Type-Vector.png "Vector") = ![Array](Type-Array.png "Array"):setVector(![Number](Type-Number.png "Number"))
+### ![Vector](Type-Vector.png "Vector") = ![Array](Type-Array.png "Array"):setVector(![Number](Type-Number.png "Number"), ![Vector](Type-Vector.png "Vector"))
 
 Sets a variable at specified index. Deprecated, use R[N,vector] = X instead (5 ops)
 
-### ![Quaternion](Type-Quaternion.png "Quaternion") = ![Array](Type-Array.png "Array"):setQuaternion(![Number](Type-Number.png "Number"))
+### ![Quaternion](Type-Quaternion.png "Quaternion") = ![Array](Type-Array.png "Array"):setQuaternion(![Number](Type-Number.png "Number"), ![Quaternion](Type-Quaternion.png "Quaternion"))
 
 Sets a variable at specified index. Deprecated, use R[N,quaternion] = X instead (5 ops)
 
-### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = ![Array](Type-Array.png "Array"):setComplex(![Number](Type-Number.png "Number"))
+### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = ![Array](Type-Array.png "Array"):setComplex(![Number](Type-Number.png "Number"), ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
 
 Sets a variable at specified index. Deprecated, use R[N,complex] = X instead (5 ops)
 
@@ -288,7 +288,7 @@ Saves the data at the end of the array (7 ops)
 
 Saves the data at the end of the array (7 ops)
 
-### ![Vector](Type-Vector.png "Vector") = ![Array](Type-Array.png "Array"):insertVector(![Number](Type-Number.png "Number"))
+### ![Vector](Type-Vector.png "Vector") = ![Array](Type-Array.png "Array"):insertVector(![Number](Type-Number.png "Number"), ![Vector](Type-Vector.png "Vector"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (7 ops)
 
@@ -296,7 +296,7 @@ Inserts the variable at the specified position. Moves all other indexes up one s
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (7 ops)
 
-### ![String](Type-String.png "String") = ![Array](Type-Array.png "Array"):insertString(![Number](Type-Number.png "Number"))
+### ![String](Type-String.png "String") = ![Array](Type-Array.png "Array"):insertString(![Number](Type-Number.png "Number"), ![String](Type-String.png "String"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (7 ops)
 
@@ -312,15 +312,15 @@ Inserts the variable at the specified position. Moves all other indexes up one s
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (7 ops)
 
-### ![Bone](Type-Bone.png "Bone") = ![Array](Type-Array.png "Array"):insertBone(![Number](Type-Number.png "Number"))
+### ![Bone](Type-Bone.png "Bone") = ![Array](Type-Array.png "Array"):insertBone(![Number](Type-Number.png "Number"), ![Bone](Type-Bone.png "Bone"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (7 ops)
 
-### ![Angle](Type-Angle.png "Angle") = ![Array](Type-Array.png "Array"):insertAngle(![Number](Type-Number.png "Number"))
+### ![Angle](Type-Angle.png "Angle") = ![Array](Type-Array.png "Array"):insertAngle(![Number](Type-Number.png "Number"), ![Angle](Type-Angle.png "Angle"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (7 ops)
 
-### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = ![Array](Type-Array.png "Array"):insertComplex(![Number](Type-Number.png "Number"))
+### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = ![Array](Type-Array.png "Array"):insertComplex(![Number](Type-Number.png "Number"), ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (7 ops)
 
@@ -336,7 +336,7 @@ Inserts the variable at the specified position. Moves all other indexes up one s
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (7 ops)
 
-### ![Number](Type-Number.png "Number") = ![Array](Type-Array.png "Array"):insertNumber(![Number](Type-Number.png "Number"))
+### ![Number](Type-Number.png "Number") = ![Array](Type-Array.png "Array"):insertNumber(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (7 ops)
 
@@ -348,15 +348,15 @@ Inserts the variable at the specified position. Moves all other indexes up one s
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (7 ops)
 
-### ![Matrix](Type-Matrix.png "Matrix") = ![Array](Type-Array.png "Array"):insertMatrix(![Number](Type-Number.png "Number"))
+### ![Matrix](Type-Matrix.png "Matrix") = ![Array](Type-Array.png "Array"):insertMatrix(![Number](Type-Number.png "Number"), ![Matrix](Type-Matrix.png "Matrix"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (7 ops)
 
-### ![Entity](Type-Entity.png "Entity") = ![Array](Type-Array.png "Array"):insertEntity(![Number](Type-Number.png "Number"))
+### ![Entity](Type-Entity.png "Entity") = ![Array](Type-Array.png "Array"):insertEntity(![Number](Type-Number.png "Number"), ![Entity](Type-Entity.png "Entity"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (7 ops)
 
-### ![Quaternion](Type-Quaternion.png "Quaternion") = ![Array](Type-Array.png "Array"):insertQuaternion(![Number](Type-Number.png "Number"))
+### ![Quaternion](Type-Quaternion.png "Quaternion") = ![Array](Type-Array.png "Array"):insertQuaternion(![Number](Type-Number.png "Number"), ![Quaternion](Type-Quaternion.png "Quaternion"))
 
 Inserts the variable at the specified position. Moves all other indexes up one step to compensate (7 ops)
 
@@ -732,11 +732,11 @@ Concatenates all values in the array (1 ops)
 
 Concatenates all values in the array with the specified string in between each (1 ops)
 
-### ![String](Type-String.png "String") = ![Array](Type-Array.png "Array"):concat(![String](Type-String.png "String") Delimiter)
+### ![String](Type-String.png "String") = ![Array](Type-Array.png "Array"):concat(![String](Type-String.png "String") Delimiter, ![Number](Type-Number.png "Number") Startindex)
 
 Concatenates all values in the array, starting at index N, with string S in between each (1 ops)
 
-### ![String](Type-String.png "String") = ![Array](Type-Array.png "Array"):concat(![String](Type-String.png "String") Delimiter, ![Number](Type-Number.png "Number") Startindex)
+### ![String](Type-String.png "String") = ![Array](Type-Array.png "Array"):concat(![String](Type-String.png "String") Delimiter, ![Number](Type-Number.png "Number") Startindex, ![Number](Type-Number.png "Number") Endindex)
 
 Concatenates all values in the array, starting at index N1 and ending at N2, with string S in between each (1 ops)
 
@@ -744,7 +744,7 @@ Concatenates all values in the array, starting at index N1 and ending at N2, wit
 
 Concatenates all values in the array, starting at index N (1 ops)
 
-### ![String](Type-String.png "String") = ![Array](Type-Array.png "Array"):concat(![Number](Type-Number.png "Number") Startindex)
+### ![String](Type-String.png "String") = ![Array](Type-Array.png "Array"):concat(![Number](Type-Number.png "Number") Startindex, ![Number](Type-Number.png "Number") Endindex)
 
 Concatenates all values in the array, starting at index N1 and ending at N2 (1 ops)
 

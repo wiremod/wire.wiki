@@ -116,23 +116,23 @@ Same as eyeTrace, except it also works when the player (for example) is holding 
 
 You input max range, it returns ranger data (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = ranger(![Number](Type-Number.png "Number") Distance, ![Number](Type-Number.png "Number") Xskew)
+### ![RangerData](Type-RangerData.png "RangerData") = ranger(![Number](Type-Number.png "Number") Distance, ![Number](Type-Number.png "Number") Xskew, ![Number](Type-Number.png "Number") Yskew)
 
 Same as above with added inputs for X and Y skew (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = ranger(![Entity](Type-Entity.png "Entity") Ent)
+### ![RangerData](Type-RangerData.png "RangerData") = ranger(![Entity](Type-Entity.png "Entity") Ent, ![Number](Type-Number.png "Number") Distance)
 
 Same as ranger(distance): You input max range, it returns ranger data, only used on another entity (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerAngle(![Number](Type-Number.png "Number") Distance, ![Number](Type-Number.png "Number") Xangle)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerAngle(![Number](Type-Number.png "Number") Distance, ![Number](Type-Number.png "Number") Xangle, ![Number](Type-Number.png "Number") Yangle)
 
 You input the distance, x-angle and y-angle (both in degrees) it returns ranger data (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerOffset(![Vector](Type-Vector.png "Vector") From)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerOffset(![Vector](Type-Vector.png "Vector") From, ![Vector](Type-Vector.png "Vector") To)
 
 You input two vector points, it returns ranger data (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerOffset(![Number](Type-Number.png "Number") Distance, ![Vector](Type-Vector.png "Vector") From)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerOffset(![Number](Type-Number.png "Number") Distance, ![Vector](Type-Vector.png "Vector") From, ![Vector](Type-Vector.png "Vector") Direction)
 
 You input the range, a position vector, and a direction vector and it returns ranger data (20 ops)
 
@@ -208,46 +208,46 @@ Returns the texture of the surface the ranger is pointed at (2 ops)
 
 Converts the trace data into an E2-style table and returns it. Remember that this returns the raw data, so for matType and hitGroup, it is recommend that you use the functions instead of this table (2 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerHull(![Number](Type-Number.png "Number") Distance)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerHull(![Number](Type-Number.png "Number") Distance, ![Vector](Type-Vector.png "Vector") Size)
 
 Inputs: Distance, Hull BoxSize (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerHull(![Number](Type-Number.png "Number") Distance, ![Vector](Type-Vector.png "Vector") Mins)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerHull(![Number](Type-Number.png "Number") Distance, ![Vector](Type-Vector.png "Vector") Mins, ![Vector](Type-Vector.png "Vector") Maxs)
 
 Input: Distance, Hull MinSize, Hull MaxSize (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerHull(![Number](Type-Number.png "Number") Distance, ![Number](Type-Number.png "Number") Xskew, ![Number](Type-Number.png "Number") Yskew)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerHull(![Number](Type-Number.png "Number") Distance, ![Number](Type-Number.png "Number") Xskew, ![Number](Type-Number.png "Number") Yskew, ![Vector](Type-Vector.png "Vector") Size)
 
 Inputs: Distance, X Skew, Y Skew, Hull BoxSize (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerHull(![Number](Type-Number.png "Number") Distance, ![Number](Type-Number.png "Number") Xskew, ![Number](Type-Number.png "Number") Yskew, ![Vector](Type-Vector.png "Vector") Mins)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerHull(![Number](Type-Number.png "Number") Distance, ![Number](Type-Number.png "Number") Xskew, ![Number](Type-Number.png "Number") Yskew, ![Vector](Type-Vector.png "Vector") Mins, ![Vector](Type-Vector.png "Vector") Maxs)
 
 Inputs: Distance, X Skew, Y Skew, Hull MinSize, Hull MaxSize (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerAngleHull(![Number](Type-Number.png "Number") Distance, ![Number](Type-Number.png "Number") Xangle, ![Number](Type-Number.png "Number") Yangle)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerAngleHull(![Number](Type-Number.png "Number") Distance, ![Number](Type-Number.png "Number") Xangle, ![Number](Type-Number.png "Number") Yangle, ![Vector](Type-Vector.png "Vector") Size)
 
 Inputs: Distance, X Angle, Y Angle, Hull BoxSize (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerAngleHull(![Number](Type-Number.png "Number") Distance, ![Number](Type-Number.png "Number") Xangle, ![Number](Type-Number.png "Number") Yangle, ![Vector](Type-Vector.png "Vector") Mins)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerAngleHull(![Number](Type-Number.png "Number") Distance, ![Number](Type-Number.png "Number") Xangle, ![Number](Type-Number.png "Number") Yangle, ![Vector](Type-Vector.png "Vector") Mins, ![Vector](Type-Vector.png "Vector") Maxs)
 
 Inputs: Distance, X Angle, Y Angle, Hull MinSize, Hull MaxSize (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerOffsetHull(![Vector](Type-Vector.png "Vector") Startpos, ![Vector](Type-Vector.png "Vector") Endpos)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerOffsetHull(![Vector](Type-Vector.png "Vector") Startpos, ![Vector](Type-Vector.png "Vector") Endpos, ![Vector](Type-Vector.png "Vector") Size)
 
 Inputs: StartPos, EndPos, Hull BoxSize (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerOffsetHull(![Vector](Type-Vector.png "Vector") Startpos, ![Vector](Type-Vector.png "Vector") Endpos, ![Vector](Type-Vector.png "Vector") Mins)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerOffsetHull(![Vector](Type-Vector.png "Vector") Startpos, ![Vector](Type-Vector.png "Vector") Endpos, ![Vector](Type-Vector.png "Vector") Mins, ![Vector](Type-Vector.png "Vector") Maxs)
 
 Inputs: StartPos, EndPos, Hull MinSize, Hull MaxSize (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerOffsetHull(![Number](Type-Number.png "Number") Distance, ![Vector](Type-Vector.png "Vector") Startpos, ![Vector](Type-Vector.png "Vector") Direction)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerOffsetHull(![Number](Type-Number.png "Number") Distance, ![Vector](Type-Vector.png "Vector") Startpos, ![Vector](Type-Vector.png "Vector") Direction, ![Vector](Type-Vector.png "Vector") Size)
 
 Inputs: Distance, StartPos, Direction, Hull BoxSize (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerOffsetHull(![Number](Type-Number.png "Number") Distance, ![Vector](Type-Vector.png "Vector") Startpos, ![Vector](Type-Vector.png "Vector") Direction, ![Vector](Type-Vector.png "Vector") Mins)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerOffsetHull(![Number](Type-Number.png "Number") Distance, ![Vector](Type-Vector.png "Vector") Startpos, ![Vector](Type-Vector.png "Vector") Direction, ![Vector](Type-Vector.png "Vector") Mins, ![Vector](Type-Vector.png "Vector") Maxs)
 
 Inputs: Distance, StartPos, Direction, Hull MinSize, Hull MaxSize (20 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = rangerOffsetHull(![Entity](Type-Entity.png "Entity") Ent, ![Vector](Type-Vector.png "Vector") From)
+### ![RangerData](Type-RangerData.png "RangerData") = rangerOffsetHull(![Entity](Type-Entity.png "Entity") Ent, ![Vector](Type-Vector.png "Vector") From, ![Vector](Type-Vector.png "Vector") To)
 
 Use entity collision box for the ranger. Inputs: Entity, StartPos, EndPos (20 ops)

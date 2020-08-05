@@ -84,7 +84,7 @@ Returns the last json error (1 ops)
 
 Encodes a table into a string using json (50 ops)
 
-### ![String](Type-String.png "String") = jsonEncode(![Table](Type-Table.png "Table") Data)
+### ![String](Type-String.png "String") = jsonEncode(![Table](Type-Table.png "Table") Data, ![Number](Type-Number.png "Number") Prettyprint)
 
 Encodes a table into a string using json (50 ops)
 

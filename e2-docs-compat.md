@@ -76,7 +76,7 @@ Returns the number of deaths of the team associated with the team number (10 ops
 
 Returns the number of kills of the team associated with the team number (10 ops)
 
-### setColor(![Number](Type-Number.png "Number") R, ![Number](Type-Number.png "Number") G)
+### setColor(![Number](Type-Number.png "Number") R, ![Number](Type-Number.png "Number") G, ![Number](Type-Number.png "Number") B)
 
 Sets the color of the E2 chip (10 ops)
 
@@ -84,7 +84,7 @@ Sets the color of the E2 chip (10 ops)
 
 Applies force to the E2 chip according to the given vector's direction and magnitude (30 ops)
 
-### applyOffsetForce(![Vector](Type-Vector.png "Vector") Force)
+### applyOffsetForce(![Vector](Type-Vector.png "Vector") Force, ![Vector](Type-Vector.png "Vector") Position)
 
 Applies force to the E2 chip according to the first vector from the location of the second (30 ops)
 

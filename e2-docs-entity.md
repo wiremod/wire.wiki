@@ -268,7 +268,7 @@ Returns the material of an entity (10 ops)
 
 Sets the material of an entity (10 ops)
 
-### ![Entity](Type-Entity.png "Entity"):setSubMaterial(![Number](Type-Number.png "Number") Index)
+### ![Entity](Type-Entity.png "Entity"):setSubMaterial(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Material)
 
  (10 ops)
 
@@ -284,7 +284,7 @@ Sets the skin of an entity (10 ops)
 
 Gets Es number of skins (10 ops)
 
-### ![Entity](Type-Entity.png "Entity"):setBodygroup(![Number](Type-Number.png "Number") Bgrp_id)
+### ![Entity](Type-Entity.png "Entity"):setBodygroup(![Number](Type-Number.png "Number") Bgrp_id, ![Number](Type-Number.png "Number") Bgrp_subid)
 
 Group ID, Group SubID
 Sets the bodygroups of the given entity (10 ops)
@@ -318,7 +318,7 @@ Is the entity frozen? (10 ops)
 
 Applies force to the entity according to the given vector's direction and magnitude (30 ops)
 
-### ![Entity](Type-Entity.png "Entity"):applyOffsetForce(![Vector](Type-Vector.png "Vector") Force)
+### ![Entity](Type-Entity.png "Entity"):applyOffsetForce(![Vector](Type-Vector.png "Vector") Force, ![Vector](Type-Vector.png "Vector") Position)
 
 Applies force to the entity according to the first vector from the location of the second (30 ops)
 
@@ -414,11 +414,11 @@ Converts entity to string (5 ops)
 
 Removes the trail from E (5 ops)
 
-### ![Entity](Type-Entity.png "Entity"):setTrails(![Number](Type-Number.png "Number") Startsize, ![Number](Type-Number.png "Number") Endsize, ![Number](Type-Number.png "Number") Length, ![String](Type-String.png "String") Material, ![Vector](Type-Vector.png "Vector") Color)
+### ![Entity](Type-Entity.png "Entity"):setTrails(![Number](Type-Number.png "Number") Startsize, ![Number](Type-Number.png "Number") Endsize, ![Number](Type-Number.png "Number") Length, ![String](Type-String.png "String") Material, ![Vector](Type-Vector.png "Vector") Color, ![Number](Type-Number.png "Number") Alpha)
 
 StartSize, EndSize, Length, Material, Color (RGB), Alpha. Adds a trail to E with the specified attributes (30 ops)
 
-### ![Entity](Type-Entity.png "Entity"):setTrails(![Number](Type-Number.png "Number") Startsize, ![Number](Type-Number.png "Number") Endsize, ![Number](Type-Number.png "Number") Length, ![String](Type-String.png "String") Material, ![Vector](Type-Vector.png "Vector") Color, ![Number](Type-Number.png "Number") Alpha, ![Number](Type-Number.png "Number") Attachmentid)
+### ![Entity](Type-Entity.png "Entity"):setTrails(![Number](Type-Number.png "Number") Startsize, ![Number](Type-Number.png "Number") Endsize, ![Number](Type-Number.png "Number") Length, ![String](Type-String.png "String") Material, ![Vector](Type-Vector.png "Vector") Color, ![Number](Type-Number.png "Number") Alpha, ![Number](Type-Number.png "Number") Attachmentid, ![Number](Type-Number.png "Number") Additive)
 
 StartSize, EndSize, Length, Material, Color (RGB), Alpha, AttachmentID, Additive. Adds a trail to E with the specified attributes (30 ops)
 

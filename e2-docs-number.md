@@ -56,10 +56,6 @@
 
 # Number
 
-### ![Number](Type-Number.png "Number") = min(![Number](Type-Number.png "Number"))
-
-Returns the lowest value Argument (1 ops)
-
 ### ![Number](Type-Number.png "Number") = min(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Returns the lowest value Argument (1 ops)
@@ -68,15 +64,19 @@ Returns the lowest value Argument (1 ops)
 
 Returns the lowest value Argument (1 ops)
 
-### ![Number](Type-Number.png "Number") = max(![Number](Type-Number.png "Number"))
+### ![Number](Type-Number.png "Number") = min(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
-Returns the highest value Argument (1 ops)
+Returns the lowest value Argument (1 ops)
 
 ### ![Number](Type-Number.png "Number") = max(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Returns the highest value Argument (1 ops)
 
 ### ![Number](Type-Number.png "Number") = max(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
+
+Returns the highest value Argument (1 ops)
+
+### ![Number](Type-Number.png "Number") = max(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Returns the highest value Argument (1 ops)
 
@@ -100,7 +100,7 @@ Returns the Magnitude of the Argument (2 ops)
 
 Rounds the Argument up to the nearest Integer (2 ops)
 
-### ![Number](Type-Number.png "Number") = ceil(![Number](Type-Number.png "Number") Value)
+### ![Number](Type-Number.png "Number") = ceil(![Number](Type-Number.png "Number") Value, ![Number](Type-Number.png "Number") Decimals)
 
 Rounds Argument 1 up to Argument 2's decimal precision (2 ops)
 
@@ -108,7 +108,7 @@ Rounds Argument 1 up to Argument 2's decimal precision (2 ops)
 
 Rounds the Argument down to the nearest Integer (2 ops)
 
-### ![Number](Type-Number.png "Number") = floor(![Number](Type-Number.png "Number") Value)
+### ![Number](Type-Number.png "Number") = floor(![Number](Type-Number.png "Number") Value, ![Number](Type-Number.png "Number") Decimals)
 
 Rounds Argument 1 down to Argument 2's decimal precision (2 ops)
 
@@ -116,7 +116,7 @@ Rounds Argument 1 down to Argument 2's decimal precision (2 ops)
 
 Rounds the Argument to the nearest Integer (2 ops)
 
-### ![Number](Type-Number.png "Number") = round(![Number](Type-Number.png "Number") Value)
+### ![Number](Type-Number.png "Number") = round(![Number](Type-Number.png "Number") Value, ![Number](Type-Number.png "Number") Decimals)
 
 Rounds Argument 1 to Argument 2's decimal precision (2 ops)
 
@@ -128,19 +128,19 @@ Returns the Integer part of the Argument (always rounds towards zero) (2 ops)
 
 Returns the Fractional part (decimal places) of the Argument (2 ops)
 
-### ![Number](Type-Number.png "Number") = mod(![Number](Type-Number.png "Number"))
+### ![Number](Type-Number.png "Number") = mod(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Modulo, returns the Remainder after Argument 1 has been divided by Argument 2. Note "mod(-1, 3) = -1" (2 ops)
 
-### ![Number](Type-Number.png "Number") = wrap(![Number](Type-Number.png "Number"))
+### ![Number](Type-Number.png "Number") = wrap(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Performs (n1 + n2) % (n2 * 2) - n2 (2 ops)
 
-### ![Number](Type-Number.png "Number") = clamp(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
+### ![Number](Type-Number.png "Number") = clamp(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 If Arg1 = Arg3 (max) returns Arg3; otherwise returns Arg1 (2 ops)
 
-### ![Number](Type-Number.png "Number") = inrange(![Number](Type-Number.png "Number") Value, ![Number](Type-Number.png "Number") Min)
+### ![Number](Type-Number.png "Number") = inrange(![Number](Type-Number.png "Number") Value, ![Number](Type-Number.png "Number") Min, ![Number](Type-Number.png "Number") Max)
 
 Returns 1 if N is in the interval [N2; N3], 0 otherwise. This means it is equivalent to ((N2 <= N) & (N <= N3)) (2 ops)
 
@@ -156,7 +156,7 @@ Returns a random floating-point number between 0 and 1 [0 <= x < 1 ] (2 ops)
 
 Returns a random floating-point number between 0 and the specified value [0 <= x < a ] (2 ops)
 
-### ![Number](Type-Number.png "Number") = random(![Number](Type-Number.png "Number"))
+### ![Number](Type-Number.png "Number") = random(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Returns a random floating-point number between the specified interval [a <= x < b ] (2 ops)
 
@@ -164,7 +164,7 @@ Returns a random floating-point number between the specified interval [a <= x < 
 
 Returns a random integer from 1 to the specified value [1 <= x <= a ] (2 ops)
 
-### ![Number](Type-Number.png "Number") = randint(![Number](Type-Number.png "Number"))
+### ![Number](Type-Number.png "Number") = randint(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Returns a random integer in the specified interval [a <= x <= b ] (2 ops)
 
@@ -176,7 +176,7 @@ Returns the Square Root of the Argument (2 ops)
 
 Returns the Cube Root of the Argument (2 ops)
 
-### ![Number](Type-Number.png "Number") = root(![Number](Type-Number.png "Number"))
+### ![Number](Type-Number.png "Number") = root(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Returns the Nth Root of the first Argument (2 ops)
 
@@ -204,7 +204,7 @@ Returns the logarithm to base 2 of the Argument (2 ops)
 
 Returns the logarithm to base 10 of the Argument (2 ops)
 
-### ![Number](Type-Number.png "Number") = log(![Number](Type-Number.png "Number"))
+### ![Number](Type-Number.png "Number") = log(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Returns the logarithm to base Argument 2 of Argument 1 (2 ops)
 
@@ -236,7 +236,7 @@ Returns the inverse sine of the argument, in degrees (2 ops)
 
 Returns the inverse tangent of the argument, in degrees (2 ops)
 
-### ![Number](Type-Number.png "Number") = atan(![Number](Type-Number.png "Number"))
+### ![Number](Type-Number.png "Number") = atan(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Returns the inverse tangent of the arguments (arg1 / arg2), in degrees. This function accounts for positive/negative arguments, and arguments at or close to 0 (2 ops)
 
@@ -300,7 +300,7 @@ Returns the inverse sine of the argument, in radians (2 ops)
 
 Returns the inverse tangent of the argument, in radians (2 ops)
 
-### ![Number](Type-Number.png "Number") = atanr(![Number](Type-Number.png "Number"))
+### ![Number](Type-Number.png "Number") = atanr(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
 Returns the inverse tangent of the arguments (arg1 / arg2), in radians. This function accounts for positive/negative arguments, and arguments at or close to 0 (2 ops)
 
@@ -360,7 +360,7 @@ Formats a number as a string. (Numbers may be concatenated into a string without
 
 Formats a number as a string. (Numbers may be concatenated into a string without using this function) (15 ops)
 
-### ![String](Type-String.png "String") = toString(![Number](Type-Number.png "Number") Number)
+### ![String](Type-String.png "String") = toString(![Number](Type-Number.png "Number") Number, ![Number](Type-Number.png "Number") Base)
 
 Formats a number as a string, using argument 2 as the base. i.e. using 16 for base would convert the number to hex (25 ops)
 

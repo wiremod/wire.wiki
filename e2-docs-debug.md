@@ -68,19 +68,19 @@ Prints all arguments to the chat area, seperated by a tab. Automatically does to
 
 Posts a string to the chat of Es driver. Returns 1 if the text was printed, 0 if not (100 ops)
 
-### hint(![String](Type-String.png "String") Text)
+### hint(![String](Type-String.png "String") Text, ![Number](Type-Number.png "Number") Duration)
 
 Displays a hint popup with message S for N seconds (N being clamped between 0.7 and 7) (100 ops)
 
-### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):hintDriver(![String](Type-String.png "String") Text)
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):hintDriver(![String](Type-String.png "String") Text, ![Number](Type-Number.png "Number") Duration)
 
 Displays a hint popup to the driver of vehicle E, with message S for N seconds (N being clamped between 0.7 and 7). Same return value as printDriver (100 ops)
 
-### print(![Number](Type-Number.png "Number") Print_type)
+### print(![Number](Type-Number.png "Number") Print_type, ![String](Type-String.png "String") Text)
 
 Same as print(S), but can make the text show up in different places. N can be one of the following: _HUD_PRINTCENTER, _HUD_PRINTCONSOLE, _HUD_PRINTNOTIFY, _HUD_PRINTTALK (100 ops)
 
-### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):printDriver(![Number](Type-Number.png "Number") Print_type)
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):printDriver(![Number](Type-Number.png "Number") Print_type, ![String](Type-String.png "String") Text)
 
 Same as EE:printDriver(S), but can make the text show up in different places. N can be one of the following: _HUD_PRINTCENTER, _HUD_PRINTCONSOLE, _HUD_PRINTNOTIFY, _HUD_PRINTTALK (100 ops)
 

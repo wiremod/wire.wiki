@@ -56,43 +56,43 @@
 
 # Custom/tracesystem
 
-### ![Vector](Type-Vector.png "Vector") = rayPlaneIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos)
+### ![Vector](Type-Vector.png "Vector") = rayPlaneIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Vector](Type-Vector.png "Vector") Normal)
 
  (0 ops)
 
-### ![Vector](Type-Vector.png "Vector") = rayFaceIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Vector](Type-Vector.png "Vector") Normal, ![Vector](Type-Vector.png "Vector") Size)
+### ![Vector](Type-Vector.png "Vector") = rayFaceIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Vector](Type-Vector.png "Vector") Normal, ![Vector](Type-Vector.png "Vector") Size, ![Number](Type-Number.png "Number") Ang)
 
  (0 ops)
 
-### ![Vector](Type-Vector.png "Vector") = rayPolygonIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Vertex1, ![Vector](Type-Vector.png "Vector") Vertex2)
+### ![Vector](Type-Vector.png "Vector") = rayPolygonIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Vertex1, ![Vector](Type-Vector.png "Vector") Vertex2, ![Vector](Type-Vector.png "Vector") Vertex3)
 
  (0 ops)
 
-### ![Vector](Type-Vector.png "Vector") = rayAABBoxIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos)
+### ![Vector](Type-Vector.png "Vector") = rayAABBoxIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Vector](Type-Vector.png "Vector") Size)
 
  (0 ops)
 
-### ![Vector](Type-Vector.png "Vector") = rayOBBoxIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Vector](Type-Vector.png "Vector") Size)
+### ![Vector](Type-Vector.png "Vector") = rayOBBoxIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Vector](Type-Vector.png "Vector") Size, ![Angle](Type-Angle.png "Angle") Ang)
 
  (0 ops)
 
-### ![Vector](Type-Vector.png "Vector") = rayCircleIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Vector](Type-Vector.png "Vector") Normal)
+### ![Vector](Type-Vector.png "Vector") = rayCircleIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Vector](Type-Vector.png "Vector") Normal, ![Number](Type-Number.png "Number") Radius)
 
  (0 ops)
 
-### ![Vector](Type-Vector.png "Vector") = raySphereIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos)
+### ![Vector](Type-Vector.png "Vector") = raySphereIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Number](Type-Number.png "Number") Radius)
 
  (0 ops)
 
-### ![Vector](Type-Vector.png "Vector") = rayAAEllipsoidIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos)
+### ![Vector](Type-Vector.png "Vector") = rayAAEllipsoidIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Vector](Type-Vector.png "Vector") Size)
 
  (0 ops)
 
-### ![Vector](Type-Vector.png "Vector") = rayOEllipsoidIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Vector](Type-Vector.png "Vector") Size)
+### ![Vector](Type-Vector.png "Vector") = rayOEllipsoidIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Vector](Type-Vector.png "Vector") Size, ![Angle](Type-Angle.png "Angle") Ang)
 
  (0 ops)
 
-### ![Vector](Type-Vector.png "Vector") = coneSphereIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Number](Type-Number.png "Number") Radius)
+### ![Vector](Type-Vector.png "Vector") = coneSphereIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Vector](Type-Vector.png "Vector") Pos, ![Number](Type-Number.png "Number") Radius, ![Number](Type-Number.png "Number") Ang)
 
  (0 ops)
 
@@ -104,7 +104,7 @@
 
  (0 ops)
 
-### ![String](Type-String.png "String") = tsShapeCreate(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Model, ![Number](Type-Number.png "Number") Radius, ![Number](Type-Number.png "Number") Rotation, ![Vector](Type-Vector.png "Vector") Pos, ![Vector](Type-Vector.png "Vector") Normal, ![Vector](Type-Vector.png "Vector") Size, ![Angle](Type-Angle.png "Angle") Ang, ![Vector](Type-Vector.png "Vector") Vertex1, ![Vector](Type-Vector.png "Vector") Vertex2)
+### ![String](Type-String.png "String") = tsShapeCreate(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Model, ![Number](Type-Number.png "Number") Radius, ![Number](Type-Number.png "Number") Rotation, ![Vector](Type-Vector.png "Vector") Pos, ![Vector](Type-Vector.png "Vector") Normal, ![Vector](Type-Vector.png "Vector") Size, ![Angle](Type-Angle.png "Angle") Ang, ![Vector](Type-Vector.png "Vector") Vertex1, ![Vector](Type-Vector.png "Vector") Vertex2, ![Vector](Type-Vector.png "Vector") Vertex3)
 
  (0 ops)
 
@@ -112,43 +112,43 @@
 
  (0 ops)
 
-### ![String](Type-String.png "String") = tsShapePolygon(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Vertex1, ![Vector](Type-Vector.png "Vector") Vertex2)
+### ![String](Type-String.png "String") = tsShapePolygon(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Vertex1, ![Vector](Type-Vector.png "Vector") Vertex2, ![Vector](Type-Vector.png "Vector") Vertex3)
 
  (0 ops)
 
-### ![String](Type-String.png "String") = tsShapeModel(![Number](Type-Number.png "Number") Index)
+### ![String](Type-String.png "String") = tsShapeModel(![Number](Type-Number.png "Number") Index, ![String](Type-String.png "String") Model)
 
  (0 ops)
 
-### ![String](Type-String.png "String") = tsShapeRadius(![Number](Type-Number.png "Number") Index)
+### ![String](Type-String.png "String") = tsShapeRadius(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Radius)
 
  (0 ops)
 
-### ![String](Type-String.png "String") = tsShapeRotation(![Number](Type-Number.png "Number") Index)
+### ![String](Type-String.png "String") = tsShapeRotation(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Rotation)
 
  (0 ops)
 
-### ![String](Type-String.png "String") = tsShapePos(![Number](Type-Number.png "Number") Index)
+### ![String](Type-String.png "String") = tsShapePos(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Pos)
 
  (0 ops)
 
-### ![String](Type-String.png "String") = tsShapeVertices(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Vertex1, ![Vector](Type-Vector.png "Vector") Vertex2)
+### ![String](Type-String.png "String") = tsShapeVertices(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Vertex1, ![Vector](Type-Vector.png "Vector") Vertex2, ![Vector](Type-Vector.png "Vector") Vertex3)
 
  (0 ops)
 
-### ![String](Type-String.png "String") = tsShapeAng(![Number](Type-Number.png "Number") Index)
+### ![String](Type-String.png "String") = tsShapeAng(![Number](Type-Number.png "Number") Index, ![Angle](Type-Angle.png "Angle") Ang)
 
  (0 ops)
 
-### ![String](Type-String.png "String") = tsShapeNormal(![Number](Type-Number.png "Number") Index)
+### ![String](Type-String.png "String") = tsShapeNormal(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Normal)
 
  (0 ops)
 
-### ![String](Type-String.png "String") = tsShapeSize(![Number](Type-Number.png "Number") Index)
+### ![String](Type-String.png "String") = tsShapeSize(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Size)
 
  (0 ops)
 
-### ![String](Type-String.png "String") = tsShapeParent(![Number](Type-Number.png "Number") Index)
+### ![String](Type-String.png "String") = tsShapeParent(![Number](Type-Number.png "Number") Index, ![Entity](Type-Entity.png "Entity") Parent)
 
  (0 ops)
 
@@ -160,39 +160,39 @@
 
  (0 ops)
 
-### Tracedata = tsRayPlaneIntersection(![Vector](Type-Vector.png "Vector") Start)
+### Tracedata = tsRayPlaneIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir)
 
  (0 ops)
 
-### Tracedata = tsRayFaceIntersection(![Vector](Type-Vector.png "Vector") Start)
+### Tracedata = tsRayFaceIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir)
 
  (0 ops)
 
-### Tracedata = tsRayPolygonIntersection(![Vector](Type-Vector.png "Vector") Start)
+### Tracedata = tsRayPolygonIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir)
 
  (0 ops)
 
-### Tracedata = tsRayBoxIntersection(![Vector](Type-Vector.png "Vector") Start)
+### Tracedata = tsRayBoxIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir)
 
  (0 ops)
 
-### Tracedata = tsRayCircleIntersection(![Vector](Type-Vector.png "Vector") Start)
+### Tracedata = tsRayCircleIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir)
 
  (0 ops)
 
-### Tracedata = tsRaySphereIntersection(![Vector](Type-Vector.png "Vector") Start)
+### Tracedata = tsRaySphereIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir)
 
  (0 ops)
 
-### Tracedata = tsRayEllipsoidIntersection(![Vector](Type-Vector.png "Vector") Start)
+### Tracedata = tsRayEllipsoidIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir)
 
  (0 ops)
 
-### Tracedata = tsRayIntersection(![Vector](Type-Vector.png "Vector") Start)
+### Tracedata = tsRayIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir)
 
  (0 ops)
 
-### Tracedata = tsConeSphereIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir)
+### Tracedata = tsConeSphereIntersection(![Vector](Type-Vector.png "Vector") Start, ![Vector](Type-Vector.png "Vector") Dir, ![Number](Type-Number.png "Number") Angle)
 
  (0 ops)
 

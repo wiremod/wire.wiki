@@ -60,10 +60,6 @@
 
  (25 ops)
 
-### cameraCreate(![Number](Type-Number.png "Number") Index)
-
- (25 ops)
-
 ### cameraCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position)
 
  (25 ops)
@@ -72,7 +68,11 @@
 
  (25 ops)
 
-### cameraPos(![Number](Type-Number.png "Number") Index)
+### cameraCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position, ![Angle](Type-Angle.png "Angle") Ang, ![Number](Type-Number.png "Number") Zoom)
+
+ (25 ops)
+
+### cameraPos(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position)
 
  (10 ops)
 
@@ -80,7 +80,7 @@
 
  (2 ops)
 
-### cameraAng(![Number](Type-Number.png "Number") Index)
+### cameraAng(![Number](Type-Number.png "Number") Index, ![Angle](Type-Angle.png "Angle") Ang)
 
  (10 ops)
 
@@ -88,11 +88,11 @@
 
  (2 ops)
 
-### cameraToggle(![Number](Type-Number.png "Number") Index)
+### cameraToggle(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Toggle)
 
  (15 ops)
 
-### cameraToggle(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Toggle)
+### cameraToggle(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Toggle, ![Entity](Type-Entity.png "Entity") Vehicle)
 
  (20 ops)
 
@@ -100,11 +100,11 @@
 
  (2 ops)
 
-### cameraZoom(![Number](Type-Number.png "Number") Index)
+### cameraZoom(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Zoom)
 
  (15 ops)
 
-### cameraZoom(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Zoom)
+### cameraZoom(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Zoom, ![Number](Type-Number.png "Number") Time)
 
  (15 ops)
 
@@ -112,7 +112,7 @@
 
  (2 ops)
 
-### cameraParent(![Number](Type-Number.png "Number") Index)
+### cameraParent(![Number](Type-Number.png "Number") Index, ![Entity](Type-Entity.png "Entity") Parent)
 
  (10 ops)
 

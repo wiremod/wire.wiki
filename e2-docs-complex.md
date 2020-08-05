@@ -64,7 +64,7 @@ Returns complex zero (2 ops)
 
 Converts a real number to complex (returns complex number with real part N and imaginary part 0) (2 ops)
 
-### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = comp(![Number](Type-Number.png "Number") A)
+### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = comp(![Number](Type-Number.png "Number") A, ![Number](Type-Number.png "Number") B)
 
 Returns a + b*i (2 ops)
 
@@ -104,11 +104,11 @@ Raises Euler's constant e to the power of C (2 ops)
 
 Calculates the natural logarithm of C (2 ops)
 
-### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = log(![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") Base)
+### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = log(![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") Base, ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") Z)
 
 Calculates the logarithm of C2 to a complex base C (2 ops)
 
-### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = log(![Number](Type-Number.png "Number") Base)
+### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = log(![Number](Type-Number.png "Number") Base, ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") Z)
 
 Calculates the logarithm of C to a real base N (2 ops)
 

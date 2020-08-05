@@ -72,7 +72,7 @@ Creates a quaternion with real and "i" parts equal to C (1 ops)
 
 Converts a vector to a quaternion (returns V.x*i + V.y*j + V.z*k) (1 ops)
 
-### ![Quaternion](Type-Quaternion.png "Quaternion") = quat(![Number](Type-Number.png "Number") Real, ![Number](Type-Number.png "Number") I, ![Number](Type-Number.png "Number") J)
+### ![Quaternion](Type-Quaternion.png "Quaternion") = quat(![Number](Type-Number.png "Number") Real, ![Number](Type-Number.png "Number") I, ![Number](Type-Number.png "Number") J, ![Number](Type-Number.png "Number") K)
 
 Returns N+N2i+N3j+N4k (1 ops)
 
@@ -80,7 +80,7 @@ Returns N+N2i+N3j+N4k (1 ops)
 
 Converts A to a quaternion (6 ops)
 
-### ![Quaternion](Type-Quaternion.png "Quaternion") = quat(![Vector](Type-Vector.png "Vector") Forward)
+### ![Quaternion](Type-Quaternion.png "Quaternion") = quat(![Vector](Type-Vector.png "Vector") Forward, ![Vector](Type-Vector.png "Vector") Up)
 
 Creates a quaternion given forward (V) and up (V2) vectors (15 ops)
 
@@ -152,11 +152,11 @@ Calculates natural logarithm of Q (7 ops)
 
 Changes quaternion Q so that the represented rotation is by an angle between 0 and 180 degrees (by coder0xff) (2 ops)
 
-### ![Quaternion](Type-Quaternion.png "Quaternion") = slerp(![Quaternion](Type-Quaternion.png "Quaternion") Q0, ![Quaternion](Type-Quaternion.png "Quaternion") Q1)
+### ![Quaternion](Type-Quaternion.png "Quaternion") = slerp(![Quaternion](Type-Quaternion.png "Quaternion") Q0, ![Quaternion](Type-Quaternion.png "Quaternion") Q1, ![Number](Type-Number.png "Number") T)
 
 Performs spherical linear interpolation between Q and Q2. Returns Q for N=0, Q2 for N=1 (13 ops)
 
-### ![Quaternion](Type-Quaternion.png "Quaternion") = nlerp(![Quaternion](Type-Quaternion.png "Quaternion") Q0, ![Quaternion](Type-Quaternion.png "Quaternion") Q1)
+### ![Quaternion](Type-Quaternion.png "Quaternion") = nlerp(![Quaternion](Type-Quaternion.png "Quaternion") Q0, ![Quaternion](Type-Quaternion.png "Quaternion") Q1, ![Number](Type-Number.png "Number") T)
 
 Performs linear interpolation between Q and Q2. Returns normalized Q for N=0, Q2 for N=1. (13 ops)
 
@@ -172,7 +172,7 @@ Returns vector pointing right for Q (7 ops)
 
 Returns vector pointing up for Q (7 ops)
 
-### ![Quaternion](Type-Quaternion.png "Quaternion") = qRotation(![Vector](Type-Vector.png "Vector") Axis)
+### ![Quaternion](Type-Quaternion.png "Quaternion") = qRotation(![Vector](Type-Vector.png "Vector") Axis, ![Number](Type-Number.png "Number") Ang)
 
 Returns quaternion for rotation about axis V by angle N (9 ops)
 

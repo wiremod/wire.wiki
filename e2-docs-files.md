@@ -92,11 +92,11 @@ Returns the maximum file size that can be uploaded or downloaded. Default is 300
 
 Returns 1 if the file can be written (5 ops)
 
-### fileWrite(![String](Type-String.png "String") Filename)
+### fileWrite(![String](Type-String.png "String") Filename, ![String](Type-String.png "String") Data)
 
 Writes string data to the file overwriting it (20 ops)
 
-### fileAppend(![String](Type-String.png "String") Filename)
+### fileAppend(![String](Type-String.png "String") Filename, ![String](Type-String.png "String") Data)
 
 Adds string data to the end of the file (20 ops)
 

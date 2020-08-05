@@ -60,10 +60,6 @@
 
  (25 ops)
 
-### lightCreate(![Number](Type-Number.png "Number") Index)
-
- (25 ops)
-
 ### lightCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position)
 
  (25 ops)
@@ -76,7 +72,11 @@
 
  (25 ops)
 
-### lightPos(![Number](Type-Number.png "Number") Index)
+### lightCreate(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position, ![Vector](Type-Vector.png "Vector") Color, ![Number](Type-Number.png "Number") Distance, ![Number](Type-Number.png "Number") Brightness)
+
+ (25 ops)
+
+### lightPos(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Position)
 
  (10 ops)
 
@@ -84,7 +84,7 @@
 
  (5 ops)
 
-### lightColor(![Number](Type-Number.png "Number") Index)
+### lightColor(![Number](Type-Number.png "Number") Index, ![Vector](Type-Vector.png "Vector") Color)
 
  (10 ops)
 
@@ -92,7 +92,7 @@
 
  (5 ops)
 
-### lightToggle(![Number](Type-Number.png "Number") Index)
+### lightToggle(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Toggle)
 
  (10 ops)
 
@@ -100,7 +100,7 @@
 
  (2 ops)
 
-### lightDistance(![Number](Type-Number.png "Number") Index)
+### lightDistance(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Distance)
 
  (8 ops)
 
@@ -108,7 +108,7 @@
 
  (2 ops)
 
-### lightBrightness(![Number](Type-Number.png "Number") Index)
+### lightBrightness(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Brightness)
 
  (8 ops)
 
@@ -116,11 +116,11 @@
 
  (2 ops)
 
-### lightParent(![Number](Type-Number.png "Number") Index)
+### lightParent(![Number](Type-Number.png "Number") Index, ![Number](Type-Number.png "Number") Parent)
 
  (10 ops)
 
-### lightParent(![Number](Type-Number.png "Number") Index)
+### lightParent(![Number](Type-Number.png "Number") Index, ![Entity](Type-Entity.png "Entity") Parent)
 
  (10 ops)
 

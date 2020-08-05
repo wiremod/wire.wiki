@@ -204,19 +204,19 @@ Is the player pressing their Look right key? (2 ops)
 
 Is the player pressing the KEY_ enumeration [S]? For example, 'W', 'K', '4', 'COMMA' (2 ops)
 
-### runOnKeys(![Entity](Type-Entity.png "Entity") Ply)
+### runOnKeys(![Entity](Type-Entity.png "Entity") Ply, ![Number](Type-Number.png "Number") On)
 
 If set to 1, E2 will run when specified player presses/releases their key (20 ops)
 
-### runOnKeys(![Entity](Type-Entity.png "Entity") Ply, ![Number](Type-Number.png "Number") On)
-
- (20 ops)
-
-### runOnKeys(![Array](Type-Array.png "Array") Plys)
+### runOnKeys(![Entity](Type-Entity.png "Entity") Ply, ![Number](Type-Number.png "Number") On, ![Array](Type-Array.png "Array") Filter)
 
  (20 ops)
 
 ### runOnKeys(![Array](Type-Array.png "Array") Plys, ![Number](Type-Number.png "Number") On)
+
+ (20 ops)
+
+### runOnKeys(![Array](Type-Array.png "Array") Plys, ![Number](Type-Number.png "Number") On, ![Array](Type-Array.png "Array") Filter)
 
  (20 ops)
 
