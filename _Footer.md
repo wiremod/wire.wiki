@@ -14,7 +14,7 @@ Informational: [gametick](e2-docs-gametick), [serverinfo](e2-docs-serverinfo), [
 
 ### Additional Extensions
 Disabled by default: [constraintcore](e2-docs-custom-constraintcore), [effects](e2-docs-custom-effects), [propcore](e2-docs-custom-prop), [remoteupload](e2-docs-custom-remoteupload), [wiring](e2-docs-custom-wiring)  
-Wire-Extras ([repo](https://github.com/wiremod/wire-extras)): [camera](e2-docs-custom-camera), [ftrace](e2-docs-custom-ftrace), [holoanim](e2-docs-custom-holoanim), [light](e2-docs-custom-light), [stcontrol](e2-docs-custom-stcontrol) ,[tracesystem](e2-docs-custom-tracesystem)
+Wire-Extras ([repo](https://github.com/wiremod/wire-extras)): [camera](e2-docs-custom-camera), [ftrace](e2-docs-custom-ftrace), [holoanim](e2-docs-custom-holoanim), [light](e2-docs-custom-light), [stcontrol](e2-docs-custom-stcontrol), [tracesystem](e2-docs-custom-tracesystem)
 
 Please do not alter the `e2 docs ...` pages manually.  
 They are automatically generated from E2Helper descriptions, please submit a pull request to those instead.
