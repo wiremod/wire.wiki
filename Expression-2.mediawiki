@@ -43,7 +43,7 @@ Can also be used to check if a variable has changed.
 |-
 | &#35;endif || &#35;endif || '''Must be preceded by &#35;ifdef or &#35;else.''' Closes the &#35;ifdef Statement.
 |-
-| switch () {} || switch (A) {case B, print("A equals B") break case C, print("A equals C") break default, print("A is something else") break} || Runs the case that is equal to A, otherwise runs default.
+| switch () {} || switch (A) {`case B,` print("A equals B")` break` case C,` print("A equals C")` break` default,` print("A is something else")` break`} || Runs the case that is equal to A, otherwise runs default. (Linebreaks marked by `)
 |}
 
 =====Variables=====
