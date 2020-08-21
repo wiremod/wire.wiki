@@ -104,8 +104,8 @@ E2 features three types of loop: while loops, for loops and foreach loops. These
 |-
 | continue || if (A) {continue} || '''Can only be used within a while/for/foreach loop'''. This will immediately return to the start of the loop, skipping any following instructions.
 |-
-| break || if (A) {break} || '''Can only be used within a while/for/foreach loop''' (or switch-case statement). This will immediately go to the end of the loop and exit it, skipping any following instructions.
-}
+| break || if (A) {break} || '''Can only be used within a while/for/foreach loop''' (or switch-case statement, see above). This will immediately go to the end of the loop and exit it, skipping any following instructions.
+|}
 
 ===Performance===
 Did some performance tests in Garry's Mod to see what it could churn out:
