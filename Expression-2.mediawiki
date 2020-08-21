@@ -100,7 +100,7 @@ E2 features three types of loop: while loops, for loops and foreach loops. These
 |-
 | for () {} || for (I = A, B[, C]) {} || Adds a value C to a Variable over every iteration until it equals a value B.  If a step C is not specified it will be set to one. Note that A and B are evaluated only once - if they are calculated from variables that the loop sets to new values, this will not change the number of iterations.
 |-
-| foreach () {} || foreach(K,V:type=Table) {} || Loops over each element of the specified type in Table. Assigns the key to K and the value to V. Elements that are not of the specified types are skipped. Elements can be added, removed, or modified, however elements that are added will not be processed in the current loop. '''Will only loop through string indexes when using tables'''.
+| foreach () {} || foreach(K,V:type=Table) {} || Loops over each element of the specified type in Table. Assigns the key to K and the value to V. Elements that are not of the specified types are skipped. Elements can be added, removed, or modified, however elements that are added will not be processed in the current loop. On tables, it loops over the string keys by default. Use `foreach(K:number, ...` to loop over the number keys instead.
 |-
 | continue || if (A) {continue} || '''Can only be used within a while/for/foreach loop'''. This will immediately return to the start of the loop, skipping any following instructions.
 |-
