@@ -1,4 +1,4 @@
-{{Entity
+\{\{Entity
 |cat=Wire Display
 
 |func=Spawns EGP Screen, Emitter or HUD.
@@ -16,7 +16,7 @@
 ;[[Type-Entity.png]] User : The entity of the player who is using the screen (aiming at the screen and pressing the Use key.)
 ;[[Type-Wirelink.png]] link : The wirelink to the screen, needed when you want to do something with it
 
-}}
+\}\}
 
 ===Hints===
 *EGP v3 is in the official wire SVN.
