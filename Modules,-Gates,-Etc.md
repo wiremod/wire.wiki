@@ -1,5 +1,5 @@
 # Visuals
-* Cam Controller
+*[Cam Controller](https://github.com/wiremod/wire/wiki/Cam-Controller)
 * Colorer
 * FX Emitter
 * GPULib Switcher
