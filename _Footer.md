@@ -20,7 +20,7 @@ Please do not alter the `e2 docs ...` pages manually.
 They are automatically generated from E2Helper descriptions, please submit a pull request to those instead.
 
 ### Tutorials by orignally by @adosikas
-* (Start with this) [Learning and getting help](E2:-Learning-and-getting-help)
+* (Start with this) [[Learning and getting help|E2:-Learning-and-getting-help]]
 * (Read this next) [[Triggers|E2:-Triggers]] 
-* Thematic sections: [EGP](E2:-EGP) | [Chat Commands](E2:-Chat Command) | [Find Functions](E2:-Find-Functions) | [Physics](E2:-Physics)
-* Generic info: [Tips and Tricks](E2:-Tips-and-Ticks)
+* Thematic sections: [[EGP|E2:-EGP]] | [[Chat Commands|E2:-Chat Command]] | [[Find Functions|E2:-Find-Functions]] | [[Physics|E2:-Physics]]
+* Generic info: [[Tips and Tricks|E2:-Tips-and-Ticks]]
