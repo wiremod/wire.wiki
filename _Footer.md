@@ -1,6 +1,8 @@
 Yes, the old main E2 wiki page is now broken. The new wiki pages are generated separately for all modules, see below for an index.  
 Yes, it is far from optimal, maybe someone will get around to making it great again.
 
+## Table of Contents
+
 ### Default Extensions
 Basic Features: [core](e2-docs-core), [debug](e2-docs-debug), [number](e2-docs-number), [selfaware](e2-docs-selfaware), 
 [string](e2-docs-string), [timer](e2-docs-timer)  
