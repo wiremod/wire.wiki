@@ -1,4 +1,4 @@
-[[Jump to table of contents|#table-of-contents]]
+[Jump to table of contents](#table-of-contents)
 
 # Table
 
