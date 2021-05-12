@@ -72,6 +72,10 @@ e2function number getConstantE() = e2function number e()
 ```
 This creates a function ``getConstantE()`` which does the same thing as ``e()``. Note you still need to include the arguments inside both functions.
 
+## Setting op costs
+To set operator costs, use the ``__e2setcost(number cost)`` function.  
+Call it before your ``e2function ...`` calls.
+
 # Creating documentation
 To create documentation for an E2 core, like how we detailed in *Location*, create a file named cl_<mycore>.lua. This file will run on every client in order to create E2 descriptions for them.
 
