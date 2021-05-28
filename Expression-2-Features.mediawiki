@@ -382,6 +382,27 @@ lib/functions.txt:
  }
 </pre>
 
+===Constants / Enums===
+Expression2 gives you access to Constant values / ENUMS in the form of variables that are all uppercase and begin with an underscore.
+
+They can be either number or strings right now, and currently do not have descriptions in the E2Helper.
+
+One example of a constant is _PI.
+
+====Example====
+This will print "Oh no!" if fileStatus() is not _FILE_OK, which is 1 internally.
+<pre>
+@name Constant Values
+if(first()){
+    fileLoad("hello_world.txt")
+    runOnFile(1)
+}elseif(fileClk()){
+    if(fileStatus() != _FILE_OK) {
+        print("Oh no!")
+    }
+}
+</pre>
+
 ==Datatypes==
 Expression 2 uses several datatypes, and to keep the wiki at a reasonable size we use a shorthand for those datatypes. Here is a list of all the shorthands used and the datatype they represent.
 
@@ -626,8 +647,9 @@ Also, you must run wire_expression2_reload in order for enabling/disabling exten
 
 ==See Also==
 *[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html Expression 2 Guide]
-*[https://web.archive.org/web/20160521002143/http://www.wiremod.com/forum/expression-2-discussion-help/11698-e2-highlighting-notepad.html Expression 2 syntax higlighting for Notepad++]
+*[https://web.archive.org/web/20160521002143/http://www.wiremod.com/forum/expression-2-discussion-help/11698-e2-highlighting-notepad.html Expression 2 Syntax Higlighting for Notepad++]
 *[https://web.archive.org/web/20130313203732/http://www.wiremod.com/forum/expression-1-2/19467-e2edit-write-e2-anywhere.html E2Edit, a stand alone expression 2 editor. By itsbth]
+*[https://github.com/Vurv78/E2Syntax Expression2 Syntax Highlighting for VSCode]
 
 ==Credits==
 I would like to extend thanks to all of the following people who have made contributions to Expression 2 in one way or another, making it into what it is today.
