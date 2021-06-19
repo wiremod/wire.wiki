@@ -3,6 +3,8 @@ Yes, it is far from optimal, maybe someone will get around to making it great ag
 
 ## Table of Contents
 
+[Basic Syntax](Expression-2#Syntax)
+
 ### Default Extensions
 Basic Features: [core](e2-docs-core), [debug](e2-docs-debug), [number](e2-docs-number), [selfaware](e2-docs-selfaware), 
 [string](e2-docs-string), [timer](e2-docs-timer)  
