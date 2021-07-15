@@ -1,15 +1,17 @@
 This guide will tell you everything about creating a custom Expression2 Core for use in addons or pull requests.  
-Note that we will use types for documenting lua parameters and any with a question mark after represents the ability to be left as nil.
+
+*Note that we will use types for documenting lua parameters and any with a question mark after the type like ``number?`` represents the ability to be left as nil.*
 
 # Location
 Custom E2 Cores will always need to be located at ``lua/entities/gmod_wire_expression2/core/custom``.  
-An example file named "mycoolstuff.lua" would be located like so:
+
+An example file named "mycoolstuff.lua" would be located here:
 ``lua/entities/gmod_wire_expression2/core/custom/mycoolstuff.lua``
 
 For files you want to run on the client (For E2Helper descriptions), prefix their filename with ``cl_``. So ``mycoolstuff.lua`` would turn into ``cl_mycoolstuff.lua``.
 
 # Preprocessor
-As you will note by looking at Expression2 core files and might be confused by, they have some non-lua features like ``e2function ...``
+As you will note, looking at Expression2 core files they have some non-lua features like ``e2function ...``
 
 This is because wiremod runs these functions after [preprocessing](https://en.wikipedia.org/wiki/Preprocessing) each E2 Core file, which abstracts away the manual lua function calls you'd have to do to create functions, so it is much easier to make E2Functions.
 
@@ -84,8 +86,9 @@ Once you are inside a clienside core file, documentation for a function may look
 ```lua
 E2Helper.Descriptions["print(...)"] = "A function that prints to your console"
 E2Helper.Descriptions["helloWorld(t)"] = "A function that takes a table returns the number of items in it."
+E2Helper.Descriptions["applyForce(e:v)"] = "Applies force on a prop with vector v" -- This is E:applyForce(v)
 ```
-Note that these descriptions are in their e2helper format, so they use typeids inside of the parenthesis for each parameter.  
+Note that these descriptions are in their e2helper/signature format, so they use typeids inside of the parenthesis for each parameter.  
 There's also no documentation for return type.
 
 <!-- ## Constant documentation
@@ -93,5 +96,5 @@ Make it happen someone :v)
 -->
 
 # Closure
-This is about everything you need to know or would be useful for creating an E2 Core.
+This is about everything you need to know or would be useful for creating an E2 Core.  
 Note you should always be careful with making your cores not lag the server as well as safe for users to not be able to abuse. There are many out there that are able to crash servers simply because of easy to abuse code.
