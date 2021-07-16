@@ -141,4 +141,22 @@ You can call as many functions to retrieve results as you want, and even refine 
 
 # Examples
 
-TBD
+Find entities in a box
+```golo
+Size = 1000 # Corner distance from chip
+
+Chip = entity()
+Corner1 = Chip:toWorld( vec(Size) )
+Corner2 = Chip:toWorld( vec(-Size) )
+
+holoCreate(1, Corner1, vec(1 + Size*0.0015) )
+holoCreate(2, Corner2, vec(1 + Size*0.0015) )
+
+findExcludeEntity(Chip) # Blacklist the chip from being found
+findExcludeClass("gmod_wire_hologram") # Blacklist any entities with the class 'gmod_wire_hologram'
+findInBox( Corner1, Corner2 )
+
+Res = findToArray()
+
+print( format("Found %u entities in the box!", Res:count()) )
+```
