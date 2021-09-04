@@ -555,6 +555,8 @@ Although not approved for use by the Wiremod development team for one reason or 
 | [[E2 Extension Fast Trace|Fast Trace (Wire Extras)]] || [[e2 docs custom ftrace|<nowiki>[*]</nowiki>]] || Placeholder description 1. <!-- Links to a page on this wiki -->
 |-
 | [https://steamcommunity.com/sharedfiles/filedetails/?id=160250458 Extension Name Placeholder] || [[e2 docs custom placeholder|<nowiki>[*]</nowiki>]] || Placeholder description 2. <!-- Links to an external website. In this case, Wiremod's workshop page. -->
+|-
+| [https://steamcommunity.com/sharedfiles/filedetails/?id=2466875474 WebAudio] || [[*]](https://github.com/Vurv78/WebAudio/wiki) || Play audio from the web safely and efficiently
 |}
 
 ==Performance==
