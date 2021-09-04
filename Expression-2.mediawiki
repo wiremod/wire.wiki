@@ -44,7 +44,11 @@ Can also be used to check if a variable has changed.
 | &#35;endif || &#35;endif || '''Must be preceded by &#35;ifdef or &#35;else.''' Closes the &#35;ifdef Statement.
 |-
 | switch () {} || switch (A) {`case B,` print("A equals B")` break` case C,` print("A equals C")` break` default,` print("A is something else")` break`} || Runs the case that is equal to A, otherwise runs default. (Linebreaks marked by `)
-|}
+|-
+| try {} || try {<br/>error("Hello world!")<br/>} || Runs the code inside of the ``try {}`` block, and if it encounters any errors, it will call the catch block.
+|-
+| catch (Err) {} || catch(Err) {<br/>assert(Err == "Hello world!")<br/>} || '''Must be preceded by try {}''' If the try {} block did not run successfully, the catch block {} will be run with the variable inside of the parenthesis () set to the error message string.
+||}
 
 =====Variables=====
 
@@ -88,6 +92,12 @@ Note:
 * To disable autoupdate, simply don't write @autoupdate
 * If you for some reason need to get an old version of your E2 from a dupe, you will have to temporarily change the name of your E2 so that the autoupdate feature doesn't find the file. Then it'll silently fail and leave you with the old code.
 
+=====@strict directive=====
+'''Developed by:''' Vurv
+
+The strict directive tells the E2 whether to report undefined or incorrect behavior in E2. For example if you try to applyForce a NULL / Invalid Entity / Prop that does not exist, it will warn you rather than do nothing. This is useful for debugging and generally to keep your E2 efficient and safe. It is not enabled by default as to keep backwards compatibility with old E2s.
+@strict
+
 ===Loops===
 E2 features three types of loop: while loops, for loops and foreach loops. These allow instructions to be repeated many times in one execution, rather than relying on multiple executions to perform repeat tasks. Be aware that loops that perform too many instructions during an execution will exceed the E2's op quota and cause it to stop running (see "Performance" below).
 
@@ -99,6 +109,8 @@ E2 features three types of loop: while loops, for loops and foreach loops. These
 | while () {} || while (A) {B++} || Any instructions between the braces will repeat, as long as the condition between the parentheses is true. If the condition is false, the instructions will be skipped and the E2 will continue from the end of the loop. Note that the condition is only checked at the very start of each loop.
 |-
 | for () {} || for (I = A, B[, C]) {} || Adds a value C to a Variable over every iteration until it equals a value B.  If a step C is not specified it will be set to one. Note that A and B are evaluated only once - if they are calculated from variables that the loop sets to new values, this will not change the number of iterations.
+|-
+| do {} while(A)|| do { print("hi!") } while(perf()) ||This is the same as a ``while (A) {}`` loop, however it checks the condition at the end of the loop. This is useful in cases where you want to run the loop at least once before checking the state.
 |-
 | foreach () {} || foreach(K,V:type=Table) {} || Loops over each element of the specified type in Table. Assigns the key to K and the value to V. Elements that are not of the specified types are skipped. Elements can be added, removed, or modified, however elements that are added will not be processed in the current loop. On tables, it loops over the string keys by default. Use `foreach(K:number, ...` to loop over the number keys instead.
 |-
