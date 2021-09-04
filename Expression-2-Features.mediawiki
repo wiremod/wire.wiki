@@ -49,6 +49,10 @@ Can also be used to check if a variable has changed.
 |-
 | switch () {} || switch (A) {<br/>case B, print(), break<br/>case C, case D, print(), break<br/>default, print(), break<br/>} || Runs the case that is equal to A, otherwise runs default.<br/>"break" in a switchcase stops the switch from continuing further down the code, and exits the switch block. It may be possible that you'd want two cases to do the same thing. For that, you don't have to break after each case. Both cases can lead to the same code.
 |-
+| try {} || try {<br/>error("Hello world!")<br/>} || Runs the code inside of the ``try {}`` block, and if it encounters any errors, it will call the catch block.
+|-
+| catch (Err) {} || catch(Err) {<br/>assert(Err == "Hello world!")<br/>} || '''Must be preceded by try {}''' If the try {} block did not run successfully, the catch block {} will be run with the variable inside of the parenthesis () set to the error message string.
+|-
 | &#35;ifdef || &#35;ifdef entity:setAlpha(number) || Checks if the given Function is usable on the Server.
 |-
 | &#35;else || &#35;else || '''Must be preceded by &#35;ifdef.''' If the given Function is NOT usable on the Server then run the Code after it.
@@ -150,6 +154,10 @@ E2 features three types of loop: while loops, for loops and foreach loops. These
 |-
 | while (A) {} || while (B) {B&#8209;&#8209;} || As long as the condition representing variable A is true, the code inside the brackets is executed. When it arrives to the end of the loop, the condition is checked again, and if it's still true, it will execute the loop again.<br/>You can use perf() in the condition to safely prevent the loop from exceeding the tick quota when it hits the end of the loop. Be mindful of any variables in the loop that are left incomplete, however.
 |-
+|-
+| do {} while(A)|| do { print("hi!") } while(perf()) ||This is the same as a ``while (A) {}`` loop, however it checks the condition at the end of the loop. This is useful in cases where you want to run the loop at least once before checking the state.
+|-
+
 | for <nowiki>(A=B,C[,D])</nowiki> {} || for (I=1,Count,2) {} || Adds a value D to the variable A over every iteration until it equals a value C, starting from B. If a step D is not specified it will be set to 1.<br/>You can use the iterator variable A inside the loop's code block, giving you a continuously changing number in sequence. It can also be used/defined outside the "for" loop, too!<br/>Note that A and B are evaluated only once - if they are calculated from variables that the loop sets to new values, this will not change the number of iterations.
 |-
 | foreach (A,B:type=C) {} || foreach (K, V:bone = Table) {} || Loops over each element B of the specified type in the table/array C, with its respective keyvalue A. Elements that are not of the specified types are skipped. Elements can be added, removed, or modified. However, elements that are added will not be processed in the current loop. '''Will only loop through string indexes when using tables.'''
