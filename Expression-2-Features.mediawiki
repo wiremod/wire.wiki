@@ -267,6 +267,12 @@ Note:
 * To disable autoupdate, simply don't write @autoupdate
 * If you for some reason need to get an old version of your E2 from a dupe, you will have to temporarily change the name of your E2 so that the autoupdate feature doesn't find the file. Then it'll silently fail and leave you with the old code.
 
+====@strict====
+'''Developed by:''' Vurv
+
+The strict directive tells the E2 whether to report undefined or incorrect behavior in E2. For example if you try to applyForce a NULL / Invalid Entity / Prop that does not exist, it will warn you rather than do nothing. This is useful for debugging and generally to keep your E2 efficient and safe. It is not enabled by default as to keep backwards compatibility with old E2s.
+@strict
+
 ===User-defined Function System===
 '''Developed by:''' Rusketh
 
