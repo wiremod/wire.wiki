@@ -10,7 +10,7 @@ Wiremod is an addon that was started by Erkle, and is now maintained by Wire Tea
 
 A guide to downloading/installing Wiremod can be found [here](Installation).
 
-Wiremod can be confusing to beginners, so if this is your first time using it, we suggest you take a look at some tutorials (link below).
+Wiremod can be confusing to beginners, so if this is your first time using it, **we suggest you take a look at [some tutorials](https://github.com/wiremod/wire/wiki/Tutorials)**
 
 ## How do I learn about a tool in Wiremod?
 To learn about a tool go to the tools list, and click on the tool you want to learn about. The tools in the tools list are generally named the same as in the Wiremod tool menu when you are playing the game. If you can't find what you are looking for, you can always ask for help at the [Wiremod discord](https://discord.gg/H8UKY3Y).
