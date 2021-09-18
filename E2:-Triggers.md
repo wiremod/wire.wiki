@@ -11,7 +11,7 @@
 # Intro
 E2 works on a trigger based system and once the E2 gets triggered by *anything*, the **whole code** will be executed, at once, "instantaneous".
 
-In short, this means you **cannot "delay" code or make the E2 "pause" or "sleep"** and attempting to "wait" for events with a `while` loop will cause the E2 to **crash**. Instead you will have to save whatever data you need using `@persist` and schedule a **timer** for later.
+In short, this means you **cannot "delay" code or make the E2 "pause" or "sleep"** and attempting to "wait" for events with a `while` loop will cause the E2 to **crash**. Instead you will have to save whatever data you need using `@persist` and schedule a **timer** to continue later.
 
 Another effect is that *all* code will get executed, so even code you might not want to.  
 For this reason it is a **good idea to have no code outside a `if(<trigger check>)`**.  
