@@ -6,6 +6,7 @@
       * [Dupe](#dupe)
       * [Tick](#tick)
       * [File](#file)
+      * [Key](#key)
       * [Others](#others)
 
 # Intro
@@ -164,12 +165,41 @@ Note that writing to file is done with just the single `fileWrite` function and 
 
 **FileList** and **Http** triggers have pretty much the same structure.
 
+## Key
+
+`runOnKeys` lets you listen for key (and mouse) events from a specific player. Note that this triggers on *press* **and** *release* of the key, so you want to check if `keyClk(TargetEntity)` is 1 (press) or -1 (release).
+
+You can use the following code as starting point to figure out the key/bind names you are interested in and then either use them in the `runOnKeys` filter array, and/or check `keyClkPressed()` if you want to distinguish between different keys.
+
+```golo
+if (first()) {
+    runOnKeys(owner(),1) #alternatively runOnKeys(owner(),1,array("W","A","S","D")) to filter
+} elseif (keyClk()) {
+    local Ply = keyClk() # player who pressed the key
+    local Pressed = keyClk(Ply) # 1 = key was pressed, -1 = key was released
+    local Key = keyClkPressed() # the key that was pressed
+
+    # Alternativelym you can also get the pressed bind.
+    # local PressedBind = keyClkPressedBind()
+
+    if (Pressed == 1) {
+        print("Player",Ply,"pressed key",Key)
+    } elseif (Pressed == -1) {
+        print("Player",Ply,"released key",Key)
+    }
+}
+```
+
+Note that not everyone may be using the same keyboard layout or control setup as you, so you may want to use binds instead of keys.  
+They also work in the filter.
+
+If you want to listen to all players, you can do `runOnKeys(players(), 1, OptionalFilterArray)` to enable it for all current players. If you want it to listen to players that join later, you want to use `runOnJoin` to enable it as soon as they join.
+
 ## Others
-Apart from `first()`, `duped()`, Inputs, Timers, Chat and Tick there exist many other triggers that you may or may not run into. You can search the E2 Helper for "runOnXYZ" or "XYZclk" to find most of them.
+Apart from `first()`, `duped()`, Inputs, Timers, Chat and Tick there exist many other triggers that you may or may not run into. You can search the E2 Helper for "runOn" or "clk" to find most of them.
 
 Here is a quick rundown of lesser used triggers:
 
-* Key: whenever somone presses or releases a key
 * Last: allows you to do one last run when deleting the E2 
 * FileList: Works similar to File, but gets a list of directory contents
 * Http: Works similar to File, but downloads data from a given URL
