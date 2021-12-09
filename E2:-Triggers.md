@@ -169,7 +169,7 @@ Note that writing to file is done with just the single `fileWrite` function and 
 
 `runOnKeys` lets you listen for key (and mouse) events from a specific player. Note that this triggers on *press* **and** *release* of the key, so you want to check if `keyClk(TargetEntity)` is 1 (press) or -1 (release).
 
-You can use the following code (by Divran) as starting point to figure out the key/bind names you are interested in and then either use them in the `runOnKeys` filter array, and/or check `keyClkPressed()` if you want to distinguish between different keys.
+You can use the following code (by Divran) as starting point to figure out the key/bind names you are interested in and then either use them in the `runOnKeys` filter array, and/or check the value of `keyClkPressed()` if you want to distinguish between different keys.
 
 ```golo
 if (first()) {
