@@ -179,7 +179,7 @@ if (first()) {
     local Pressed = keyClk(Ply) # 1 = key was pressed, -1 = key was released
     local Key = keyClkPressed() # the key that was pressed
 
-    # Alternativelym you can also get the pressed bind.
+    # Alternately you can also get the pressed bind.
     # local PressedBind = keyClkPressedBind()
 
     if (Pressed == 1) {
