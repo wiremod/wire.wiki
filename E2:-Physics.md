@@ -52,7 +52,7 @@ Since we run every tick, we just need to cancel out the acceleration due to grav
 * Finally we add both "forces" together and multiply by the mass of the prop (`F=m*a` for the physics people)
 
     Some examples for `Mul`:  
-    The Ratio was measured in-game, (if you know the formula, please tell me) and "99% Passed" is how long the prop will take to travel 99% of the way (calculated via `log(0.01)/log(Ratio)`). You can also choose higher Multipliers, but it decreases accuracy/increases jitter.
+    The Ratio was measured in-game, (if you know a formula, please add it here) and "99% Passed" is how long the prop will take to travel 99% of the way (calculated via `log(0.01)/log(Ratio)`). You can also choose higher Multipliers, but it decreases accuracy/increases jitter.
 
     |Mul|Ratio|99% passed|
     |-:|:-|:-|
