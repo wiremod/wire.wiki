@@ -21,8 +21,8 @@ I like using `if(<trigger1>){<code1>} elseif(<trigger2>){<code2>} ...` to make s
 Below is an example using 3 different trigger types:
 
 * `first()`, triggered when spawning the E2
-* Input, by default any change in a wire input will execute the E2
-* Timers, which are scheduled manually with `timer(Name, Delay)`
+* Input (`~InputName`), by default any change in a wire input will execute the E2
+* Timers (`clk("timer_name")`), which are scheduled manually with `timer(Name, Delay)`
 
 ```golo
 @name TriggerExample
