@@ -50,6 +50,30 @@ Can also be used to check if a variable has changed.
 | catch (Err) {} || catch(Err) {<br/>assert(Err == "Hello world!")<br/>} || '''Must be preceded by try {}''' If the try {} block did not run successfully, the catch block {} will be run with the variable inside of the parenthesis () set to the error message string.
 ||}
 
+=====Functions=====
+
+You can define your own functions in Expression 2 using the <code>function</code> keyword. Note that function names, unlike variables must start with a lowercase letter.
+
+* Example:
+
+<code>function helloWorld() { print("Hello, World!") }</code> 
+
+
+You may also return a value using the <code>return</code> keyword, but you have to declare its type when defining the function. 
+
+* Example:
+
+<code>function string getHelloWorld() { return "Hello, World!" }</code>
+
+
+Additionally, parameters/arguments can be passed to the function. If you don't specify the type, number is assumed.
+
+* Examples:
+
+<code>function number addNumbers(A, B) { return A + B }</code>
+
+<code>function sayHiTo(Name:string) { print("Hi, " + Name) }</code>
+
 =====Variables=====
 
 In Expression 2, all variables must start with a capital letter. For instance:
