@@ -143,20 +143,23 @@ You can call as many functions to retrieve results as you want, and even refine 
 
 Find entities in a box
 ```golo
-Size = 1000 # Corner distance from chip
+if (first()) {  # only run the following code on chip spawn, as it creates holos
+  local Size = 1000  # Corner distance from chip. This is half the length of the created cube
 
-Chip = entity()
-Corner1 = Chip:toWorld( vec(Size) )
-Corner2 = Chip:toWorld( vec(-Size) )
+  local Chip = entity()
+  local MinCorner = Chip:pos() - vec(Size)  # note that findInBox is always axis aligned and the second vector must be greater in all axis
+  local MaxCorner = Chip:pos() + vec(Size)
 
-holoCreate(1, Corner1, vec(1 + Size*0.0015) )
-holoCreate(2, Corner2, vec(1 + Size*0.0015) )
+  holoCreate(1, MinCorner, vec(1 + Size*0.0015))
+  holoCreate(2, MaxCorner, vec(1 + Size*0.0015))
 
-findExcludeEntity(Chip) # Blacklist the chip from being found
-findExcludeClass("gmod_wire_hologram") # Blacklist any entities with the class 'gmod_wire_hologram'
-findInBox( Corner1, Corner2 )
+  findExcludeEntity(Chip) # Blacklist the chip from being found
+  findExcludeClass("gmod_wire_hologram") # Blacklist any entities with the class 'gmod_wire_hologram'
 
-Res = findToArray()
+  local NumInBox = findInBox(MinCorner, MaxCorner)  # do the actual find operation, get number of results
+  findSortByDistance(Chip:pos())  # sort results by distance
+  local Results = findToArray()  # export the (now sorted) results to an array
 
-print( format("Found %u entities in the box!", Res:count()) )
+  print(format("Found %u entities in the box! Closest one is a %s", NumInBox, Results[1,entity]:type()))
+}
 ```
