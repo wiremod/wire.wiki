@@ -149,7 +149,7 @@ This behavior not only applies to loops but also **custom functions**, even when
 ## Better solutions
 * **Inputs:** In most cases you want to use the trigger operator (ie `~Button`), which checks if the E2 was triggered *because* the input changed. See [[E2: Triggers]] for more infos on E2s trigger system.
 * **Variable updates:** When you use `changed` to check if **you** modified a value in some other part of the code (ie. to update some display), you could be using custom function to do your update right then and there, or (if you expect multiple values could update and you want to avoid multiple updates) use an additional variable as shared flag (ie. set `ShouldUpdate = 1` and check that instead).
-* **Arrays/Tables**: Sorry, but there is no good way around doing what `changed` does yourself - Keep a copy of the last values and compare against that, element by element (ie `for(I=1,Length){if(Current[I,number]!=Last[I,number]){print(I+" changed"),Last[I,number]=Current[I,number]}}`).
+* **Arrays/Tables**: Sorry, but there is no good way around doing what `changed` does yourself (but you _can_ account for the index, `changed` can not) - Keep a copy of the last values and compare against that, element by element (ie `for(I=1,Length){if(Current[I,number]!=Last[I,number]){print(I+" changed"),Last[I,number]=Current[I,number]}}`).
 
 # Switch Case
 
