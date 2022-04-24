@@ -173,7 +173,7 @@ You can use the following code (by Divran) as starting point to figure out the k
 
 ```golo
 if (first()) {
-    runOnKeys(owner(),1) #alternatively runOnKeys(owner(),1,array("W","A","S","D")) to filter
+    runOnKeys(owner(),1) #alternatively runOnKeys(owner(),1,array("w","a","s","d")) to filter
 } elseif (keyClk()) {
     local Ply = keyClk() # player who pressed the key
     local Pressed = keyClk(Ply) # 1 = key was pressed, -1 = key was released
