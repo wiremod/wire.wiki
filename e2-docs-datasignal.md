@@ -2,6 +2,8 @@
 
 # Datasignal
 
+dsSend[Direct](SignalName:string, SignalGroup:string, [SignalScope:number], ...)
+
 ### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), Tracedata)
 
  (10 ops)
@@ -440,7 +442,7 @@ Returns an array of the groups the E2 is in (5 ops)
 
 ### dsSetScope(![Number](Type-Number.png "Number") Scope)
 
-Sets the scope of the E2. Setting the scope determines which signals the E2 can receive. Check the wiki for more info about scopes (5 ops)
+Sets the scope of the E2. Setting the scope determines which signals the E2 can receive. Range is 0 to 2. 0 sends only to the owner's E2, 1 sends to owner's and prop protection buddy's E2, 2 sends to everyone. (5 ops)
 
 ### ![Number](Type-Number.png "Number") = dsGetScope()
 
