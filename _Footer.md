@@ -23,11 +23,12 @@ Informational: [gametick](e2-docs-gametick), [serverinfo](e2-docs-serverinfo), [
 Disabled by default: [constraintcore](e2-docs-custom-constraintcore), [effects](e2-docs-custom-effects), [propcore](e2-docs-custom-prop), [remoteupload](e2-docs-custom-remoteupload), [wiring](e2-docs-custom-wiring)  
 Wire-Extras ([repo](https://github.com/wiremod/wire-extras)): [camera](e2-docs-custom-camera), [ftrace](e2-docs-custom-ftrace), [holoanim](e2-docs-custom-holoanim), [light](e2-docs-custom-light), [stcontrol](e2-docs-custom-stcontrol), [tracesystem](e2-docs-custom-tracesystem)
 
-### Tutorials by originally by @adosikas
+### Tutorial-Pages
 * (Start with this) [[Learning and getting help|E2:-Learning-and-getting-help]]
 * (Read this next) [[Triggers|E2:-Triggers]] 
-* Thematic sections: [[EGP|E2:-EGP]] | [[Chat Commands|E2:-Chat-Commands]] | [[Find Functions|E2:-Find-Functions]] | [[Physics|E2:-Physics]]
 * Generic info: [[Tips and Tricks|E2:-Tips-and-Tricks]]
+* Thematic sections: [[EGP|E2:-EGP]] | [[Chat Commands|E2:-Chat-Commands]] | [[Find Functions|E2:-Find-Functions]] | [[Physics|E2:-Physics]]
+(feel free to add your own pages)
 
 ### Developer resources
 * [[Creating an E2 Core|Creating-an-E2-Core]]
