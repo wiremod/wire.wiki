@@ -27,7 +27,7 @@ Wire-Extras ([repo](https://github.com/wiremod/wire-extras)): [camera](e2-docs-c
 * (Start with this) [[Learning and getting help|E2:-Learning-and-getting-help]]
 * (Read this next) [[Triggers|E2:-Triggers]] 
 * Generic info: [[Tips and Tricks|E2:-Tips-and-Tricks]]
-* Thematic sections: [[EGP|E2:-EGP]] | [[Chat Commands|E2:-Chat-Commands]] | [[Find Functions|E2:-Find-Functions]] | [[Physics|E2:-Physics]]
+* Thematic sections: [[EGP|E2:-EGP]] | [[Chat Commands|E2:-Chat-Commands]] | [[Find Functions|E2:-Find-Functions]] | [[Physics|E2:-Physics]]  
 (feel free to add your own pages)
 
 ### Developer resources
