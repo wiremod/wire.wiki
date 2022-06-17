@@ -5,6 +5,9 @@ Note all of the links below are using webarchive links from the old wiki, so at 
 
 You can find the already ported pages by searching for the ``Tool:`` prefix on the wiki. E.g. [Tool: Gates](https://github.com/wiremod/wire/wiki/Tool:-Gates)
 
+### List of ported pages:
+ZCPU, Gates, Cam Controller, Expression 2
+
 <img src="https://user-images.githubusercontent.com/56230599/174398337-0e149fdd-ccc8-4fe7-ad84-1a53d768a9ae.png" title="The wire tab in the toolgun."/>
 
 ## Advanced
@@ -27,9 +30,9 @@ You can find the already ported pages by searching for the ``Tool:`` prefix on t
 * [XYZ Beacon](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=XYZ_Beacon&action=edit&redlink=1)
 
 ## Control
-* [CPU](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/ZCPU)
-* [Expression 2](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Expression_2)
-* [Gates](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Gates)
+* [CPU](https://github.com/wiremod/wire/wiki/Tool:-ZCPU)
+* [Expression 2](https://github.com/wiremod/wire/wiki/Expression-2)
+* [Gates](https://github.com/wiremod/wire/wiki/Tool:-Gates)
 * [PID](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=PID&action=edit&redlink=1)
 
 ## Data
@@ -76,7 +79,7 @@ You can find the already ported pages by searching for the ``Tool:`` prefix on t
 * [Text Screen](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Text_Screen)
 
 ## Render
-* [Cam Controller](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Cam_Controller)
+* [Cam Controller](https://github.com/wiremod/wire/wiki/Tool:-Cam-Controller)
 * [Colorer](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Colorer)
 * [FX Emitter](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Wire_FX_Emitter)
 * [HighSpeed Holoemitter](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/HighSpeed_Holoemitter)
