@@ -28,7 +28,13 @@ Wiremod is constantly changing, and this wiki is drastically behind.
 To help out, simply log into the wiki with your github account, or register if you do not have an account, and then click the edit buttons. This is a community based wiki.
 
 ## Contents
-TBD
+* Tools List (tbd)
+* [Gates](https://github.com/wiremod/wire/wiki/Gates)
+* [Tutorials](https://github.com/wiremod/wire/wiki/Tutorials)
+* [Expression 2 Documentation](https://github.com/wiremod/wire/wiki/Expression-2)
+* [Expression 2 Tutorials](https://github.com/wiremod/wire/wiki/Expression-2#tutorials)
+* [Wire Extras / UWSVN](https://github.com/wiremod/wire-extras)
+* [Known Bugs](https://github.com/wiremod/wire/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3ABug)
 
 ***
 
