@@ -28,7 +28,7 @@ Wiremod is constantly changing, and this wiki is drastically behind.
 To help out, simply log into the wiki with your github account, or register if you do not have an account, and then click the edit buttons. This is a community based wiki.
 
 ## Contents
-* Tools List (tbd)
+* [Tools](https://github.com/wiremod/wire/wiki/Tools)
 * [Gates](https://github.com/wiremod/wire/wiki/Gates)
 * [Tutorials](https://github.com/wiremod/wire/wiki/Tutorials)
 * [Expression 2 Documentation](https://github.com/wiremod/wire/wiki/Expression-2)
