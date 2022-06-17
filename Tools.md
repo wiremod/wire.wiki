@@ -1,9 +1,11 @@
 ## Description
-Tools are what you use for everything with wiremod. You can find them in your toolgun's ``wire`` tab next to ``utilities``.
+Tools are what you use for everything with wiremod. You can find them in your toolgun's ``Wire`` tab next to ``Utilities``.
 
 Note all of the links below are using webarchive links from the old wiki, so at least 40% of them are dead links. The goal is to eventually port all of these pages to markdown here on github.
 
 You can find the already ported pages by searching for the ``Tool:`` prefix on the wiki. E.g. [Tool: Gates](https://github.com/wiremod/wire/wiki/Tool:-Gates)
+
+<img src="https://user-images.githubusercontent.com/56230599/174398337-0e149fdd-ccc8-4fe7-ad84-1a53d768a9ae.png" title="The wire tab in the toolgun."/>
 
 ## Advanced
 * [SPU](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=SPU&action=edit&redlink=1)  
