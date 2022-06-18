@@ -30,56 +30,6 @@ Did some performance tests in Garry's Mod to see what it could churn out:
 
 Although E2 can do a lot, it has quotas to prevent servers from lagging. If the amount of ops used in a tick exceeds the tickquota, then the expression shuts down. Every tick, the ops used minus the softquota is added to a counter, if that counter exceeds the hardquota, then the expression shuts down. If your expression is shutting down, then it is recommended you learn better coding practices, such as storing commonly used values in a variable.
 
-===Editor Shortcut Keys===
-{|style="background:#E6E6FA"
-!align="left" width="150"| Shortcut
-!align="left" width="250"| Description
-|-
-| Ctrl-Space || Validate (and move cursor to error)
-|-
-| Ctrl-S || Save
-|-
-| Ctrl-Q || Close
-|-
-| Ctrl-Z || Undo
-|-
-| Ctrl-Y || Redo
-|-
-| Ctrl-X || Cut
-|-
-| Ctrl-C || Copy
-|-
-| Ctrl-V || Paste
-|-
-| Ctrl-A || Select all
-|-
-| Ctrl-I / Tab || Indent
-|-
-| Ctrl-O / Shift-Tab || Outdent
-|-
-| Ctrl-K || Comment the selected block
-|-
-| Ctrl-Shift-K || Uncomment the selected block
-|-
-| Ctrl-F || Find
-|-
-| Ctrl-H || Replace
-|-
-| Ctrl-Up || Scroll up
-|-
-| Ctrl-Down || Scroll down
-|-
-| Ctrl-Left || Jump one word left
-|-
-| Ctrl-Right || Jump one word right
-|-
-| Ctrl-Home || Go to first line
-|-
-| Ctrl-End || Go to last line
-|-
-| Ctrl-D || Duplicate line
-|}
-
 ==Tutorials==
 
 If you make a guide related to E2, please feel free to add it to this list!
