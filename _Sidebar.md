@@ -168,4 +168,88 @@
 ### Wireless
 * 🟥 [Wireless Hub](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Wireless_Hub&action=edit&redlink=1)
 * 🟥 [Wireless Receiver](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Wireless_Receiver&action=edit&redlink=1)
-</details> 
+</details>
+
+## Gates
+<details>
+<summary><strong>Click To Expand</strong></summary>
+
+### Documentation
+* [Home](https://github.com/wiremod/wire/wiki/Tool:-Gates)
+
+<details>
+<summary><strong>Angle</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>Arithmetic</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>Array</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>Bitwise</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>Comparison</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>Entity</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>Highspeed</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>Logic</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>Memory</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>Ranger</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>Selection</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>String</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>Time</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>Trig</strong></summary>
+* TBD
+</details>
+
+<details>
+<summary><strong>Vector</strong></summary>
+* TBD
+</details>
+
+</details>
