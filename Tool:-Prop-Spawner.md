@@ -1,6 +1,6 @@
 # Tool: ``Prop Spawner``  
 
-<img src="https://user-images.githubusercontent.com/56230599/174449309-0d2761b0-943a-4b76-aab6-18efdf66e457.png" align="right" width=40%/>
+<img src="https://user-images.githubusercontent.com/56230599/174449309-0d2761b0-943a-4b76-aab6-18efdf66e457.png" align="right" width=30%/>
 
 | Function       | Description                                                   |
 | -------------- | ------------------------------------------------------------- |
