@@ -84,7 +84,7 @@ helloWorld()
 * Note parameters are by default numbers, unless you give a type like ``<NAME>:<TYPE>``
 
 ```ts
-function hello(Text: string, ) {
+function hello(Text: string) {
     print("Hello ", Text)
 }
 hello("World!")
