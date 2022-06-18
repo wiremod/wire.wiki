@@ -1,5 +1,8 @@
 # Tool: ``Turret``
 
+<img src="https://user-images.githubusercontent.com/56230599/174449672-87d8b8c1-e462-4a6e-9dab-b001dd2193b6.png" align="right" width=30% title="A turret entity firing wired to a button."/>
+
+
 | Function       | Description                                                   |
 | -------------- | ------------------------------------------------------------- |
 | Purpose        | Throws bullets at things                                      |
@@ -9,9 +12,16 @@
 
 ### Inputs
 
-| Input          | Description                                                                                           |
-| -------------- | ----------------------------------------------------------------------------------------------------- |
-| ![N][N] Fire   | Makes the turret fire if "Fire" is not 0                                                              |
+| Input              | Description                                                                                           |
+| ------------------ | ----------------------------------------------------------------------------------------------------- |
+| ![N][N] Fire       | Makes the turret fire if "Fire" is not 0                                                              |
+| ![N][N] Force      | Knockback force applied by bullets                                                                    |
+| ![N][N] Damage     | Damage to deal per bullet                                                                             |
+| ![N][N] NumBullets | Number of bullets to fire each volley                                                                 |
+| ![N][N] Spread     | Firing spread                                                                                         |
+| ![N][N] Delay      | Delay in between shots                                                                                |
+| ![S][S] Sound      | Sound to play while shooting                                                                          |
+| ![S][S] Tracer     | Material to use for tracer rounds                                                                     |
 
 ### Variables
 **Tracer dropdown**  
