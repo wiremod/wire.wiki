@@ -1,40 +1,5 @@
 This wiki has been created so that everyone with a github account can contribute to the documentation, so please do.  If what you are looking for isn't listed here, use [https://www.reddit.com/r/wiremod the subreddit] or the [https://discord.gg/H8UKY3Y Discord server].
 ==Features==
-=====@trigger directive=====
-
-The trigger directive can selectively enable or disable inputs from triggering executions.
-Possible values are all/none, but also a list of inputs.
-
-{|style="background:#E6E6FA"
-!align="left" width="200"| Syntax
-!align="left" width="1100"| Description
-|-
-| @trigger all || Default behavior, inputs always trigger executions
-|-
-| @trigger none  || Will never trigger from inputs, only timers, etc
-|-
-| @trigger Time Button || Will only trigger if the inputs Time or Button has changed
-|}
-
-=====@model directive=====
-
-The model directive can be used to set the model of your expression chip.
-@model *model path*
-
-=====@autoupdate directive=====
-
-Using the autoupdate directive will enable auto updating. What this means is that whenever you paste a duplication of an E2 with autoupdate enabled, the E2 will check your files for a new version of that E2 and upload it.
-Note:
-* Only works on saved E2s.
-* To disable autoupdate, simply don't write @autoupdate
-* If you for some reason need to get an old version of your E2 from a dupe, you will have to temporarily change the name of your E2 so that the autoupdate feature doesn't find the file. Then it'll silently fail and leave you with the old code.
-
-=====@strict directive=====
-'''Developed by:''' Vurv
-
-The strict directive tells the E2 whether to report undefined or incorrect behavior in E2. For example if you try to applyForce a NULL / Invalid Entity / Prop that does not exist, it will warn you rather than do nothing. This is useful for debugging and generally to keep your E2 efficient and safe. It is not enabled by default as to keep backwards compatibility with old E2s.
-@strict
-
 ===Loops===
 E2 features three types of loop: while loops, for loops and foreach loops. These allow instructions to be repeated many times in one execution, rather than relying on multiple executions to perform repeat tasks. Be aware that loops that perform too many instructions during an execution will exceed the E2's op quota and cause it to stop running (see "Performance" below).
 
@@ -276,12 +241,6 @@ lib/functions.txt:
     print("Hello includes!")
  }
 </code>
-
-==See Also==
-*[https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html Expression 2 Guide]
-*[https://web.archive.org/web/20160521002143/http://www.wiremod.com/forum/expression-2-discussion-help/11698-e2-highlighting-notepad.html Expression 2 syntax higlighting for Notepad++]
-*[https://web.archive.org/web/20130313203732/http://www.wiremod.com/forum/expression-1-2/19467-e2edit-write-e2-anywhere.html E2Edit, a stand alone expression 2 editor. By itsbth]
-*[https://github.com/Vurv78/E2Syntax Expression2 Syntax Highlighting for VSCode]
 
 ==Credits==
 I would like to extend thanks to all of the following people who have made contributions to Expression 2 in one way or another, making it into what it is today.
