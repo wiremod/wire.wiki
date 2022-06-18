@@ -1,4 +1,5 @@
 Here are some projects/guides made for Expression 2 by the community.
+Feel free to add your own projects here.
 
 ## Guides
 * [Expression 2 Guide](https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html)
