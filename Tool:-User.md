@@ -1,4 +1,5 @@
 # Tool: ``User``
+<img src="https://user-images.githubusercontent.com/56230599/174449521-8c94924d-5f6b-4c62-b945-ea42f138c965.png" align="right" width=30% title="A user entity." />
 
 | Function       | Description                                                   |
 | -------------- | ------------------------------------------------------------- |
