@@ -1,5 +1,8 @@
 # Tool: ``Freezer``  
 
+<img src="https://user-images.githubusercontent.com/56230599/174449546-b642f36e-c3e1-4c8c-8b83-9e1d494c142e.png" align="right" width=30% title="A freezer entity." />
+
+
 | Function       | Description                                                   |
 | -------------- | ------------------------------------------------------------- |
 | Purpose        | Spawns a freezer controller for use with the wire system.     |
