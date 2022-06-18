@@ -1,6 +1,7 @@
 ## Expression 2
 ### Documentation
 * [Home](https://github.com/wiremod/wire/wiki/Expression-2)
+* [Syntax](https://github.com/wiremod/wire/wiki/Expression-2-Syntax)
 ### Tutorials (In learning order)
 * [Learning & Getting Help](https://github.com/wiremod/wire/wiki/E2:-Learning-and-getting-help)
 * [Triggers](https://github.com/wiremod/wire/wiki/E2:-Triggers)
