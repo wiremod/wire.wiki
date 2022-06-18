@@ -1,5 +1,8 @@
 # Tool: ``Cam Controller``  
 
+<img src="https://user-images.githubusercontent.com/56230599/174450293-ad6e304c-2e65-4c5c-8a74-4aeb80daa876.png" align="right" width=30% title="A cam controller wired to a seat" />
+
+
 | Function       | Description                                                   |
 | -------------- | ------------------------------------------------------------- |
 | Purpose        | Used to set the view of the owner, or a player in a vehicle.  |
