@@ -26,6 +26,12 @@
 | ![E][E] LastSpawned| Returns the last spawned prop                                                                        |
 | ![R][R] Props      | Returns all props the spawner has created                                                            |
 
+### Variables
+**Spawn Delay**  
+Cooldown between consecutive prop spawns.
+**Automatic Undo Delay**  
+How much to wait until automatically undo-ing the prop. Leave as 0 to never undo.
+
 [Gate]: https://user-images.githubusercontent.com/56230599/174400386-824682a9-ec0f-4a6d-af83-707adf7353b7.png
 
 [N]: https://github.com/wiremod/wire/wiki/Type-Number.png
