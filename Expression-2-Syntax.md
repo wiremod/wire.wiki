@@ -5,11 +5,21 @@ Functions and methods which conceptually return "true" or "false" return 1 and 0
 
 ## Base Syntax
 
+### If statement
+An ``if`` statement allows you to only run a block of code if a condition is met (variable passed is not 0)
+```ts
+if (1) {
+    print("This will run")
+} elseif (2) {
+   print("This will not run since (1) already meets conditions")
+} else {
+   print("This will also not run.")
+}
+```
+
+### Operators
 |  Syntax                 | Example                               | Description                                                   |
 | ----------------------- | ------------------------------------- | ------------------------------------------------------------- |
-|  ``if (<CONDITION>) {<CODE>}``                  | ```if (1) { print("This will always run") }```     | If the condition inside the if() is true (aka 1), the code inside the {} will run. |
-|  ``elseif (<OTHERCONDITION>) {<CODE2>}``                  | ```elseif (0) { print("This will never run") }``` | **Must be preceded by if () {} or elseif () {}** <br/><br/> If the condition inside the previous if condition was not equal to 1 (not true), check if the <OTHERCONDITION> is true, then run the <STMT> |
-|  ``else {<CODE2>}``                  | ``` else { print("Nothing is true!!") }``` | **Must be preceded by if () {} or elseif () {}**<br/><br/> If none of the conditions evaluate to true (aka 1), run the code inside the 'else' block. |
 |  ``<CONDITION> ? <VALUE_A> : <VALUE_B>``                  | ```1 ? "Pick me!" : "I won't be picked"``` | Evaluates the <CONDITION> and either returns <VALUE_A> if it was true, or <VALUE_B> otherwise. |
 |  ``<VALUE_A> ?: <VALUE_B>``                  | ```"Pick Me!" ?: "I won't be picked"``` | This is essentially the same as the previous one, except <VALUE_A> is evaluated rather than a separate condition. |
 |  ``<VALUE_A> & <VALUE_B>``                  | ```1 & 0``` | This returns if the two values evaluate to be truthy (aka 1). This is logical AND, not binary AND, which E2 uses && for! |
@@ -17,38 +27,7 @@ Functions and methods which conceptually return "true" or "false" return 1 and 0
 |  ``!<VALUE>``                  | ```!0``` | This returns if the value DOES NOT evaluate to be truthy (aka 1). So 0 would evaluate to 1, and 1 to 0. Same as <VALUE> == 0 |
 |  ``~<VALUE>``                  | ```~Button``` | **Must precede an @input variable** <br/><br/> Returns 1 if the current execution was caused by a change in the input variable. [See the E2 Triggers tutorial](https://github.com/wiremod/wire/wiki/E2:-Triggers)<br/></br> **USE THIS INSTEAD OF changed()** |
 |  ``$<VALUE>``                  | ```$Button``` | **Must precede an @input or @output or @persist variable** <br/><br/> Returns the difference/delta of a variable between executions. [See the E2 Triggers tutorial](https://github.com/wiremod/wire/wiki/E2:-Triggers)<br/></br> **USE THIS INSTEAD OF changed()** |
-|  ``-><VALUE>``                  | ```->Digiscreen``` | **Must precede an @input or @output variable** <br/><br/> If used on an input, returns 1 if it's wired to something. If used on an output, returns the number of wires to the output. |
-
-
-## Preprocessor
-|  Syntax                 | Example                               | Description                                                   |
-| ----------------------- | ------------------------------------- | ------------------------------------------------------------- |
-|  ``#``                  | ``# This is a single line comment``     | Anything written after "#" on the same line will be treated as a comment (it will be ignored when the chip runs) |
-|  ``#[<XYZ>]#``                  | ```#[This is a multiline comment !!!]#```     | Anything written inside the #[]# will be treated as a comment (it will be ignored when the chip runs) |
-|  ``#ifdef <SIGNATURE>``                  | ```#ifdef entity:print(number) <CODE> #endif``` | **PREPROCESSOR**<br/><br/> Only compiles the code inside of this (until #endif) if the given function signature exists on the server. |
-|  ``#ifndef <SIGNATURE>``                  | ```#ifndef entity:print(number) <CODE> #endif``` | **PREPROCESSOR**<br/><br/> Only compiles the code inside of this (until #endif) if the given function signature DOES NOT exist on the server. |
-|  ``#else <SIGNATURE>``                  | ```#ifndef entity:print(number) <CODE> #endif``` | **PREPROCESSOR**<br/><br/> Only compiles the code inside of this (until #endif) if the above #ifdef or #ifndef did not evaluate to be true. |
-|  ``#endif``                  | ```#ifndef entity:print(number) <CODE> #endif``` | **PREPROCESSOR**<br/><br/> Marks the ending of the above #ifdef, #ifndef or #else blocks. |
-
-## Advanced Syntax
-|  Syntax                 | Example                               | Description                                                   |
-| ----------------------- | ------------------------------------- | ------------------------------------------------------------- |
-|  ``<TBL>[<INDEX>, <TYPE>]``                  | ``print(MyTable[1, string])`` or ``MyTable[1, string] = "Hello"``     | Get or Set the given index at a table-like object (array, table, gtable, etc). |
-|  ``<TBL>[<INDEX>]``                  | ``print(XWL[1])`` or ``XWL[1] = rgb2digi(vec(), 3)``     | Get or Set the given index at a table-like object (array, table, gtable, etc). This one doesn't include the type, however is restricted only to numbers. |
-|  ``switch (<CONDITION>) { ... }``                  | ``switch (1) { case 1, print("it's one") break default, print("Not one") }``     | This is essentially a large if () elseif () chain. You could use this to organize your code better. |
-|  ``try {<CODE>} catch (<ERR>) {<ERRORCODE>}``                  | ``try { error("Hello") } catch (E) { print(E, "World!") }``     | This allows you to catch runtime errors either thrown by the error(s) function, or errors generated by the ``@strict`` directive. |
-
-## Variables
-In Expression 2, all variables must start with a capital letter. For instance:
-
-```ts
-variable = 5
-```
-__This will *not* work, as the "variable" does not begin with a capital letter.__
-```ts
-Variable = 5
-```
-__This, however, will work, as "Variable" begins with a capital letter.__
+|  ``-><VALUE>``                  | ```->Digiscreen``` | **Must precede an @input or @output variable** <br/><br/> If used on an input, returns 1 if it's wired to something. If used on an output, returns the number of wires to the output.<br/> **USE THIS INSTEAD OF changed()** |
 
 ## Directives
 To declare wiremod ``inputs``, ``outputs`` and ``persist``ent variables, you use directives.  
@@ -67,6 +46,89 @@ You can also use them to say the name of the E2, change the ``model``, tell it w
 @persist Variable:number # Keep a variable across ticks
 @autoupdate # Automatically update the E2 chip to your local copy in saves when you paste a dupe of it.
 @strict # Raise more errors so you know why your E2 is acting strange.
+```
+
+## Variables
+In Expression 2, all variables must start with a capital letter. For instance:
+
+```ts
+variable = 5
+```
+__This will *not* work, as the "variable" does not begin with a capital letter.__
+```ts
+Variable = 5
+```
+__This, however, will work, as "Variable" begins with a capital letter.__
+
+
+## Loops
+Loops are what allow your code to do something for various values, without manually hard-coding the behavior.  
+There are many ways to loop something in Expression 2.
+
+### Traditional ``for`` range loop.
+This will call the code 5 times (1 - 5 inclusive) with an optional (step) parameter being the third number
+```golo
+for (I = 1, 5, 1) {
+    ...
+}
+```
+
+### Traditional ``while`` loop
+This will call the code in the block while the condition is met.
+```golo
+while (perf(80)) {
+    ...
+}
+```
+
+### Loop through an array with ``foreach``
+You can loop through all the values of an array/table with foreach.
+```golo
+foreach(K, V:entity = findToArray()) {
+    ...
+}
+```
+
+### Loop through table with string keys
+You often will / should annotate the type of the keys to iterate through a table.  
+By default foreach on a table will iterate string keys. So if you want to iterate numbers, annotate with ``:number``
+```golo
+foreach(K:string, V:number = MyTable) {
+    ...
+}
+```
+
+## Preprocessor
+Expression 2 has a [preprocessor](https://en.wikipedia.org/wiki/Preprocessor) that allows you to write comments, and tell if functions from E2 Extensions exist at compile time to avoid errors.
+
+### Comments
+You can write single line comments. (Everything after a # will not run code)
+```golo
+print("Hello World!") # Prints out "Hello world"!
+```
+
+And multiline comments (everything inside #[<HERE>]# will not be run)
+```golo
+#[
+    My hello world E2
+]#
+print("Hello World")
+```
+
+### Checking if E2 functions exist
+You can use ``#ifdef``, ``#ifndef``, and ``#else`` preprocessor commands to define what code to run in case a function exists, or does not exist.  
+```golo
+#ifdef propSpawn(svan)
+   print("You have propcore!")
+#else
+    error("This E2 requires propcore!")
+#endif
+```
+or
+```golo
+#ifndef print(...)
+    error("E2 is broken..")
+#endif
 ```
 
 ## Functions
@@ -107,3 +169,23 @@ function number multiply(X, Y:number) {
    return X * Y
 }
 ```
+
+## Exception Handling
+Expression 2 does not often throw errors, instead, by default, it will often silently fail and return a default value on function calls. If you turn on ``@strict``, these will be thrown as proper runtime errors. To handle these, you need to use try & catch.
+
+```golo
+try { # < -- If an error occurs in this block, it will exit the block and call the catch {} block, passing the error message string.
+    error("Unexpected error")
+} catch(E) { # < -- Can rename E to anything. It just stores the error message.
+    assert(E == "Unexpected error")
+}
+```
+
+This statement allows you to catch runtime errors and handle them. Note this does NOT cover internal lua errors caused by E2 Extensions erroring.
+
+## Advanced Syntax
+|  Syntax                 | Example                               | Description                                                   |
+| ----------------------- | ------------------------------------- | ------------------------------------------------------------- |
+|  ``<TBL>[<INDEX>, <TYPE>]``                  | ``print(MyTable[1, string])`` or ``MyTable[1, string] = "Hello"``     | Get or Set the given index at a table-like object (array, table, gtable, etc). |
+|  ``<TBL>[<INDEX>]``                  | ``print(XWL[1])`` or ``XWL[1] = rgb2digi(vec(), 3)``     | Get or Set the given index at a table-like object (array, table, gtable, etc). This one doesn't include the type, however is restricted only to numbers. |
+|  ``switch (<CONDITION>) { ... }``                  | ``switch (1) { case 1, print("it's one") break default, print("Not one") }``     | This is essentially a large if () elseif () chain. You could use this to organize your code better. |
