@@ -6,7 +6,7 @@ They are automatically generated from E2Helper descriptions, please submit a pul
 
 ## Table of Contents
 
-[Basic Syntax](Expression-2#Syntax)
+[Basic Syntax](Expression-2-Syntax#base-syntax)
 
 ### Default Extensions
 Basic Features: [core](e2-docs-core), [debug](e2-docs-debug), [number](e2-docs-number), [selfaware](e2-docs-selfaware), 
