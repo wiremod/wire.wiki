@@ -1,4 +1,4 @@
-The syntax in the Expression 2 will take some time to get used to, but will give you a lot of power over your expressions. Remember there is not just one way to code something, you can accomplish the same task in several ways.
+Expression 2's syntax will take some time to get used to. It has similar syntax to [Typescript](https://www.typescriptlang.org), but blends elements from other languages like C. Expression 2 is it's own custom language.
 
 In Expression 2 conditionals, numbers are considered false if they equal 0. Otherwise, they are considered true.
 Functions and methods which conceptually return "true" or "false" return 1 and 0 respectively.
@@ -159,6 +159,10 @@ The value from the <TYPE>: type is stored in a variable named "This".
 function entity:hello() {
     print("Hello", This:name())
 }
+```
+Call them like so:
+```ts
+entity():hello()
 ```
 
 ### Returns
