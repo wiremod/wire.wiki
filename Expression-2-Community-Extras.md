@@ -18,12 +18,12 @@ If you make a guide related to E2, please feel free to add it to this list!
 <!-- * [https://e2.exela.sh/tutorial/1-Introduction Beginners Tutorial] -->
 
 Don't see the tutorial you need here?
-Check out the [https://web.archive.org/web/20160324213016/http://www.wiremod.com/forum/expression-2-discussion-help/22593-e2-all-about-tutorials-links-them-tips-making-them.html tutorial list] at the forum archives.
+Check out the [tutorial list](https://web.archive.org/web/20160324213016/http://www.wiremod.com/forum/expression-2-discussion-help/22593-e2-all-about-tutorials-links-them-tips-making-them.html) at the forum archives.
 
 Still can't find the tutorial you need?
-Ask a question in [https://www.reddit.com/r/wiremod the subreddit] or the [https://discord.gg/cqJ45CT Discord server].
+Ask a question in [the subreddit](https://www.reddit.com/r/wiremod) or the [Discord server](https://discord.gg/cqJ45CT).
 
 ## Tooling
-* [Expression 2 syntax higlighting for Notepad++](https://web.archive.org/web/20160521002143/http://www.wiremod.com/forum/expression-2-discussion-help/11698-e2-highlighting-notepad.html)
+* [Expression 2 syntax highlighting for Notepad++](https://web.archive.org/web/20160521002143/http://www.wiremod.com/forum/expression-2-discussion-help/11698-e2-highlighting-notepad.html)
 * [E2Edit, a stand alone expression 2 editor. By itsbth](https://web.archive.org/web/20130313203732/http://www.wiremod.com/forum/expression-1-2/19467-e2edit-write-e2-anywhere.html)
 * [Expression2 Syntax Highlighting for VSCode](https://github.com/Vurv78/Expression-LS)
