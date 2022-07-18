@@ -56,8 +56,8 @@ Variable = 55
 Variable = "Fifty Five"
 
 # VALID
-Variable = array(1, 2, 3, 4)
-Variable = array(5, 6, 7, 8)
+MyList = array(1, 2, 3, 4)
+MyList = array(5, 6, 7, 8)
 ```
 ### ``local``
 You may define variables with the ``local`` keyword before it, like so:
