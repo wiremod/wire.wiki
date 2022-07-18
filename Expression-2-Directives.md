@@ -1,18 +1,26 @@
+To declare wiremod ``inputs``, ``outputs`` and ``persist``ent variables, you use directives.  
+You can also use them to say the name of the E2, change the ``model``, tell it when to ``trigger`` and ``autoupdate`` and finally tell it to be a little more ``strict``.
+
 ### ``@name``
+Define the name of the E2 chip to show when hovering over it.
 ```golo
 @name My E2 Chip
 ```
 ### ``@inputs``
+Define an input to use with the wire system alongside its type.
 ```golo
 @inputs X Y:string [Z W]:number
 ```
 
 ### ``@outputs``
+Define an output to use with the wire system alongside its type.
 ```golo
 @outputs X Y:string [Z W]:number
 ```
 
 ### ``@persist``
+Define a variable to persist across multiple executions.  
+Otherwise variables will reset to their default values.
 ```golo
 @persist X Y:string [Z W]:number
 ```
@@ -20,6 +28,7 @@
 ### ``@trigger``
 The trigger directive can selectively enable or disable inputs from triggering executions.
 Possible values are all/none, but also a list of inputs.
+You usually will not need to worry about this.
 
 ```golo
 @trigger all
@@ -28,6 +37,7 @@ Possible values are all/none, but also a list of inputs.
 ```
 
 ### ``@model``
+Sets the model of the E2 chip.
 ```golo
 @model path/to/prop/model
 ```
