@@ -1,33 +1,18 @@
 Expression 2's syntax will take some time to get used to. It has similar syntax to [Typescript](https://www.typescriptlang.org), but blends elements from other languages like C. Expression 2 is it's own custom language.
 
 In Expression 2 conditionals, numbers are considered false if they equal 0. Otherwise, they are considered true.
-Functions and methods which conceptually return "true" or "false" return 1 and 0 respectively.
+Functions and methods which conceptually return "true" or "false" return 1 and 0 respectively. 
 
-## Base Syntax
-
-### If statement
-An ``if`` statement allows you to only run a block of code if a condition is met (variable passed is not 0)
-```ts
-if (1) {
-    print("This will run")
-} elseif (2) {
-   print("This will not run since (1) already meets conditions")
-} else {
-   print("This will also not run.")
-}
-```
-
-### Operators
-|  Syntax                 | Example                               | Description                                                   |
-| ----------------------- | ------------------------------------- | ------------------------------------------------------------- |
-|  ``<CONDITION> ? <VALUE_A> : <VALUE_B>``                  | ```1 ? "Pick me!" : "I won't be picked"``` | Evaluates the <CONDITION> and either returns <VALUE_A> if it was true, or <VALUE_B> otherwise. |
-|  ``<VALUE_A> ?: <VALUE_B>``                  | ```"Pick Me!" ?: "I won't be picked"``` | This is essentially the same as the previous one, except <VALUE_A> is evaluated rather than a separate condition. |
-|  ``<VALUE_A> & <VALUE_B>``                  | ```1 & 0``` | This returns if the two values evaluate to be truthy (aka 1). This is logical AND, not binary AND, which E2 uses && for! |
-|  ``<VALUE_A> \| <VALUE_B>``                  | ```1 \| 0``` | This returns if either of the two values evaluate to be truthy (aka 1). This is logical OR, not binary OR, which E2 uses \|\| for! |
-|  ``!<VALUE>``                  | ```!0``` | This returns if the value DOES NOT evaluate to be truthy (aka 1). So 0 would evaluate to 1, and 1 to 0. Same as <VALUE> == 0 |
-|  ``~<VALUE>``                  | ```~Button``` | **Must precede an @input variable** <br/><br/> Returns 1 if the current execution was caused by a change in the input variable. [See the E2 Triggers tutorial](https://github.com/wiremod/wire/wiki/E2:-Triggers)<br/></br> **USE THIS INSTEAD OF changed()** |
-|  ``$<VALUE>``                  | ```$Button``` | **Must precede an @input or @output or @persist variable** <br/><br/> Returns the difference/delta of a variable between executions. [See the E2 Triggers tutorial](https://github.com/wiremod/wire/wiki/E2:-Triggers)<br/></br> **USE THIS INSTEAD OF changed()** |
-|  ``-><VALUE>``                  | ```->Digiscreen``` | **Must precede an @input or @output variable** <br/><br/> If used on an input, returns 1 if it's wired to something. If used on an output, returns the number of wires to the output.<br/> **USE THIS INSTEAD OF changed()** |
+## Table of Contents
+* [Directives](#Directives)
+* [Variables](#Variables)
+* [Scopes](#Scopes)
+* [Loops (new)](#Loops)
+* [Preprocessor](#Preprocessor)
+* [Functions (new)](#Functions)
+* [Exception Handling (new)](#Exception-Handling)
+* [Operators](#Operators)
+* [Advanced Syntax](#Advanced-Syntax)
 
 ## Directives
 To declare wiremod ``inputs``, ``outputs`` and ``persist``ent variables, you use directives.  
@@ -61,6 +46,36 @@ Variable = 5
 __This, however, will work, as "Variable" begins with a capital letter.__
 
 
+## Scopes
+Scopes are what limit variables to exist only in a block of code (often delimited by curly braces ``{ <CODE_HERE> }``)
+
+### If Statement
+An ``if`` statement allows you to only run a block of code if a condition is met (variable passed is not 0)
+```ts
+if (1) {
+    print("This will run")
+}
+```
+
+### ``elseif``
+You can use ``elseif`` to chain conditions.
+```ts
+if (0) {
+    ...
+} elseif (2) {
+    print("This will run since (0) does not meet conditions and (2) does.")
+}
+```
+### ``else``
+To handle no conditions being met, use ``else``.
+```ts
+if (0) {
+    print("This will not run since (0) is not truthy")
+} else {
+    print("This will always run")
+}
+```
+
 ## Loops
 Loops are what allow your code to do something for various values, without manually hard-coding the behavior.  
 There are many ways to loop something in Expression 2.
@@ -79,6 +94,14 @@ This will call the code in the block while the condition is met.
 while (perf(80)) {
     ...
 }
+```
+
+### ``do while`` loop ([new](https://github.com/wiremod/wire/pull/2193))
+This loop is the same as a while loop, except it will run once, before then checking if the condition is met at the end, to exit the loop.
+```golo
+do {
+    ...
+} while (perf(80))
 ```
 
 ### Loop through an array with ``foreach``
@@ -170,6 +193,18 @@ function hello(Text: string) {
 hello("World!")
 ```
 
+### Variadic Parameters ([new](https://github.com/wiremod/wire/pull/2344))
+You can use variadic parameters to be able to call functions as if wrapped by a table() or array() function.  
+```ts
+local MSG_PREFIX = array(vec(0, 172, 0), "[neat] ", vec(255))
+
+function void printMessage(...Args:array) {
+	printColor(MSG_PREFIX:add(Args))
+}
+
+printMessage("Cool! Here's a number: ", randint(1, 27), ".")
+```
+
 ### Meta-Functions
 Prints hello with the name of the entity
 The value from the <TYPE>: type is stored in a variable named "This".
@@ -192,7 +227,7 @@ function number multiply(X, Y:number) {
 }
 ```
 
-## Exception Handling
+## Exception Handling ([new](https://github.com/wiremod/wire/pull/2174))
 Expression 2 does not often throw errors, instead, by default, it will often silently fail and return a default value on function calls. If you turn on ``@strict``, these will be thrown as proper runtime errors. To handle these, you need to use try & catch.
 
 ```golo
@@ -204,6 +239,19 @@ try { # < -- If an error occurs in this block, it will exit the block and call t
 ```
 
 This statement allows you to catch runtime errors and handle them. Note this does NOT cover internal lua errors caused by E2 Extensions erroring.
+
+## Operators
+
+|  Syntax                 | Example                               | Description                                                   |
+| ----------------------- | ------------------------------------- | ------------------------------------------------------------- |
+|  ``<CONDITION> ? <VALUE_A> : <VALUE_B>``                  | ```1 ? "Pick me!" : "I won't be picked"``` | Evaluates the <CONDITION> and either returns <VALUE_A> if it was true, or <VALUE_B> otherwise. |
+|  ``<VALUE_A> ?: <VALUE_B>``                  | ```"Pick Me!" ?: "I won't be picked"``` | This is essentially the same as the previous one, except <VALUE_A> is evaluated rather than a separate condition. |
+|  ``<VALUE_A> & <VALUE_B>``                  | ```1 & 0``` | This returns if the two values evaluate to be truthy (aka 1). This is logical AND, not binary AND, which E2 uses && for! |
+|  ``<VALUE_A> \| <VALUE_B>``                  | ```1 \| 0``` | This returns if either of the two values evaluate to be truthy (aka 1). This is logical OR, not binary OR, which E2 uses \|\| for! |
+|  ``!<VALUE>``                  | ```!0``` | This returns if the value DOES NOT evaluate to be truthy (aka 1). So 0 would evaluate to 1, and 1 to 0. Same as <VALUE> == 0 |
+|  ``~<VALUE>``                  | ```~Button``` | **Must precede an @input variable** <br/><br/> Returns 1 if the current execution was caused by a change in the input variable. [See the E2 Triggers tutorial](https://github.com/wiremod/wire/wiki/E2:-Triggers)<br/></br> **USE THIS INSTEAD OF changed()** |
+|  ``$<VALUE>``                  | ```$Button``` | **Must precede an @input or @output or @persist variable** <br/><br/> Returns the difference/delta of a variable between executions. [See the E2 Triggers tutorial](https://github.com/wiremod/wire/wiki/E2:-Triggers)<br/></br> **USE THIS INSTEAD OF changed()** |
+|  ``-><VALUE>``                  | ```->Digiscreen``` | **Must precede an @input or @output variable** <br/><br/> If used on an input, returns 1 if it's wired to something. If used on an output, returns the number of wires to the output.<br/> **USE THIS INSTEAD OF changed()** |
 
 ## Advanced Syntax
 |  Syntax                 | Example                               | Description                                                   |
