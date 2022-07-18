@@ -4,7 +4,6 @@ In Expression 2 conditionals, numbers are considered false if they equal 0. Othe
 Functions and methods which conceptually return "true" or "false" return 1 and 0 respectively. 
 
 ## Table of Contents
-* [Directives](#Directives)
 * [Variables](#Variables)
 * [Scopes](#Scopes)
 * [Loops (new)](#Loops)
@@ -13,25 +12,6 @@ Functions and methods which conceptually return "true" or "false" return 1 and 0
 * [Exception Handling (new)](#exception-handling-new)
 * [Operators](#Operators)
 * [Advanced Syntax](#Advanced-Syntax)
-
-## Directives
-To declare wiremod ``inputs``, ``outputs`` and ``persist``ent variables, you use directives.  
-You can also use them to say the name of the E2, change the ``model``, tell it when to ``trigger`` and ``autoupdate`` and finally tell it to be a little more ``strict``.
-
-```golo
-@persist Variable:string
-# Or
-@persist [Variable SecondVariable]:string
-```
-
-```golo
-@name Test
-@inputs MyVar:array
-@outputs TheirVar:vector
-@persist Variable:number # Keep a variable across ticks
-@autoupdate # Automatically update the E2 chip to your local copy in saves when you paste a dupe of it.
-@strict # Raise more errors so you know why your E2 is acting strange.
-```
 
 ## Variables
 ### Casing
@@ -181,6 +161,18 @@ And multiline comments (everything inside #[<HERE>]# will not be run)
 ]#
 print("Hello World")
 ```
+
+### Directives
+Directives are what explain what should be changed about the E2 at compile time.  
+They are in this format:
+```golo
+@<NAME> <ARGS>
+
+# Where <ARGS> is usually a whitespace delimited list of variables and their types. Like so:
+@persist A:number B:string [C D E]:entity
+```
+
+[**Read what each one does here**](Expression-2-Directives)
 
 ### Checking if E2 functions exist
 You can use ``#ifdef``, ``#ifndef``, and ``#else`` preprocessor commands to define what code to run in case a function exists, or does not exist.  
