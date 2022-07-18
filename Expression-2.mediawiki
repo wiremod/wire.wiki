@@ -1,25 +1,5 @@
 This wiki has been created so that everyone with a github account can contribute to the documentation, so please do.  If what you are looking for isn't listed here, use [https://www.reddit.com/r/wiremod the subreddit] or the [https://discord.gg/H8UKY3Y Discord server].
 ==Features==
-===Loops===
-E2 features three types of loop: while loops, for loops and foreach loops. These allow instructions to be repeated many times in one execution, rather than relying on multiple executions to perform repeat tasks. Be aware that loops that perform too many instructions during an execution will exceed the E2's op quota and cause it to stop running (see "Performance" below).
-
-{|style="background:#E6E6FA"
-!align="left" width="200"| Syntax
-!align="left" width="450"| Example
-!align="left" width="1100"| Description
-|-
-| while () {} || while (A) {B++} || Any instructions between the braces will repeat, as long as the condition between the parentheses is true. If the condition is false, the instructions will be skipped and the E2 will continue from the end of the loop. Note that the condition is only checked at the very start of each loop.
-|-
-| for () {} || for (I = A, B[, C]) {} || Adds a value C to a Variable over every iteration until it equals a value B.  If a step C is not specified it will be set to one. Note that A and B are evaluated only once - if they are calculated from variables that the loop sets to new values, this will not change the number of iterations.
-|-
-| do {} while(A)|| do { print("hi!") } while(perf()) ||This is the same as a ``while (A) {}`` loop, however it checks the condition at the end of the loop. This is useful in cases where you want to run the loop at least once before checking the state.
-|-
-| foreach () {} || foreach(K,V:type=Table) {} || Loops over each element of the specified type in Table. Assigns the key to K and the value to V. Elements that are not of the specified types are skipped. Elements can be added, removed, or modified, however elements that are added will not be processed in the current loop. On tables, it loops over the string keys by default. Use `foreach(K:number, ...` to loop over the number keys instead.
-|-
-| continue || if (A) {continue} || '''Can only be used within a while/for/foreach loop'''. This will immediately return to the start of the loop, skipping any following instructions.
-|-
-| break || if (A) {break} || '''Can only be used within a while/for/foreach loop''' (or switch-case statement, see above). This will immediately go to the end of the loop and exit it, skipping any following instructions.
-|}
 
 ===Performance===
 Did some performance tests in Garry's Mod to see what it could churn out:
@@ -131,66 +111,6 @@ Informational: [[e2-docs-gametick|gametick]], [[e2-docs-serverinfo|serverinfo]],
 Disabled by default: [[e2-docs-custom-constraintcore|constraintcore]], [[e2-docs-custom-effects|effects]], [[e2-docs-custom-prop|propcore]], [[e2-docs-custom-remoteupload|remoteupload]], [[e2-docs-custom-wiring|wiring]]
 
 Wire-Extras ([https://github.com/wiremod/wire-extras]): [[e2-docs-custom-camera|camera]], [[e2-docs-custom-ftrace|ftrace]], [[e2-docs-custom-holoanim|holoanim]], [[e2-docs-custom-light|light]], [[e2-docs-custom-stcontrol|stcontrol]], [[e2-docs-custom-tracesystem|tracesystem]]
-
-
-===E2 Variable Scopes===
-'''Developed by:''' Rusketh
-
-Variables in E2 can now be assigned to scopes, unlike previous versions of E2 where all variables were global.
-
-A global variable is one that can be accessed from every point inside the E2 code, unlike local variables which can only be accessed from inside the block they are declared.
-
-When your E2 code starts to get complex, local variables are a useful way to insure that only one block of code has access to its own set of variables. This prevents scripting errors when one block of code inadvertently modifies variables used by another block of code.
-
-All variables defined as either an Input, an Output or a Peristant variable will always be in the global scope. Custom functions will run inside their own environment meaning they only have access to global variables and variables defined inside their own scopes.
-
-====Example====
- Variable = vec(20,30,40) &#35;This is a Global variable
-  
- if ( Variable ) {
-        local Variable = "Test" #This is a local variable
- }
-
-===Include directive===
-
-'''Developed by:''' Divran, Rusketh
-
-This extension allows you to split up an E2 into several files and then include the code in those files in your main E2, which can help keep things more organized when your expressions gets more complex.
-
-{|style="background:#E6E6FA"
-!align="left" width="200"| Syntax
-!align="left" width="300"| Example
-!align="left" width="1250"| Description
-|-
-| &#35;include "" || &#35;include "myincludes/file" || The include line will be the location where the referenced E2 will be executed. <br/> Note that .txt is omitted.
-|}
-
-Apart from global variables, everything in the included E2 is run in their own environment. Also, all of the directives, except for name and model, is merged with the main E2.
-
-Remember to ''always'' use include inside an "if (first())" (or similar) statement.
-
-When reading an E2 that uses the include directive, you get the option to download just the main E2 or everything. Keep in mind that if you want to update the E2, you have to save the expressions in the same location as where the E2 expects to find them. If you don't do this, you will get a file not found error.
-
-Due to the nature of the include directive, it can only take a constant string, and not a variable.
-
-====Example====
-main.txt:
-<code>
- @name Include e2 main
- 
- #include "lib/functions"
- 
- includedFunction();
-</code>
-
-lib/functions.txt:
-<code>
- @name Include e2 example
-
- function includedFunction(){
-    print("Hello includes!")
- }
-</code>
 
 ==Credits==
 I would like to extend thanks to all of the following people who have made contributions to Expression 2 in one way or another, making it into what it is today.
