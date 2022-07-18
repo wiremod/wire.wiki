@@ -9,6 +9,7 @@ Functions and methods which conceptually return "true" or "false" return 1 and 0
 * [Loops (new)](#Loops)
 * [Preprocessor](#Preprocessor)
 * [Functions (new)](#Functions)
+* [Include](#Include)
 * [Exception Handling (new)](#exception-handling-new)
 * [Operators](#Operators)
 * [Advanced Syntax](#Advanced-Syntax)
@@ -257,6 +258,32 @@ F("Hello world!") # Same as print("Hello world!")
 local X = "health"
 local OwnerHealth = X(owner())[number] # Same as owner():health()
 ```
+
+## Include
+
+The ``#include`` syntax is similar to ``#include`` in C and C++. 
+
+Given a file, it will run the E2 code in that file at the ``#include``.  
+Note, since E2 runs the whole chip every execution, this should also be placed inside of an ``if (first())`` statement.
+
+**Note, despite looking like a preprocessor command, this has nothing to do with the preprocessor. It is parsed like a normal statement.**
+
+### Example
+```golo
+# main.txt
+if (first()) {
+    #include "mylibs/hololib" # <- leave .txt omitted
+
+    # Now you can use functions and global variables from the "hololib" file.
+    doStuff()
+}
+
+# mylibs/hololib.txt
+function doStuff() {
+    print("Hello world!")
+}
+```
+
 
 ## Exception Handling ([new](https://github.com/wiremod/wire/pull/2174))
 Expression 2 does not often throw errors, instead, by default, it will often silently fail and return a default value on function calls. If you turn on ``@strict``, these will be thrown as proper runtime errors. To handle these, you need to use try & catch.
