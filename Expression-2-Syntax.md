@@ -34,16 +34,43 @@ You can also use them to say the name of the E2, change the ``model``, tell it w
 ```
 
 ## Variables
-In Expression 2, all variables must start with a capital letter. For instance:
+### Casing
+In Expression 2, all variables must start with a capital letter.
+```golo
+variable = 5 # COMPILE ERROR! Must begin with a capital letter
+Variable = "test" # VALID
+```
+### Types
+There are 4 "base" types in E2. These are:
+* ``number`` - The number type. This also represents truthiness, **a "truthy" number being anything but 0**.
+* ``string`` - A simple string delimited by "". They can be multiline.
+* ``table`` - A typed table that can have arbitrary string and number keys. Essentially a ``Dictionary`` in most other languages.
+* ``array`` - A sequential list of items. Cannot contain other arrays or tables. Essentially a ``Vector`` or ``List`` in most other languages.
 
-```ts
-variable = 5
+There are other types, but they are not essential for all uses (e.g. ``vector``)
+Unlike dynamic programming languages, E2 is typed, so you cannot set variables to different types.
+
+**INVALID**
+```golo
+# COMPILE ERROR!
+Variable = 55
+Variable = "Fifty Five"
+
+# VALID
+Variable = array(1, 2, 3, 4)
+Variable = array(5, 6, 7, 8)
 ```
-__This will *not* work, as the "variable" does not begin with a capital letter.__
-```ts
-Variable = 5
+### ``local``
+You may define variables with the ``local`` keyword before it, like so:
+```golo
+if (1) {
+    local MyVar = 55
+}
+print(MyVar) # COMPILE ERROR! MyVar is only available inside the 'if' scope
 ```
-__This, however, will work, as "Variable" begins with a capital letter.__
+
+``local`` keeps the variable inside of the scope it is located in.  
+For more about scopes, read the next section.
 
 
 ## Scopes
