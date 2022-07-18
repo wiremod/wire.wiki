@@ -227,6 +227,18 @@ function number multiply(X, Y:number) {
 }
 ```
 
+## String Calls
+You can call functions dynamically with string calls.  
+This is basically E2's version of delegates/lambdas until lambdas are implemented, and should be avoided at all costs as they are expensive and hacky.
+
+```golo
+local F = "print"
+F("Hello world!") # Same as print("Hello world!")
+
+local X = "health"
+local OwnerHealth = X(owner())[number] # Same as owner():health()
+```
+
 ## Exception Handling ([new](https://github.com/wiremod/wire/pull/2174))
 Expression 2 does not often throw errors, instead, by default, it will often silently fail and return a default value on function calls. If you turn on ``@strict``, these will be thrown as proper runtime errors. To handle these, you need to use try & catch.
 
