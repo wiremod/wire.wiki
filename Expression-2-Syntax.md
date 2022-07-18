@@ -10,7 +10,7 @@ Functions and methods which conceptually return "true" or "false" return 1 and 0
 * [Loops (new)](#Loops)
 * [Preprocessor](#Preprocessor)
 * [Functions (new)](#Functions)
-* [Exception Handling (new)](#Exception-Handling)
+* [Exception Handling (new)](#exception-handling-new)
 * [Operators](#Operators)
 * [Advanced Syntax](#Advanced-Syntax)
 
