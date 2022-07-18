@@ -54,6 +54,7 @@ For more about scopes, read the next section.
 
 ## Scopes
 Scopes are what limit variables to exist only in a block of code (often delimited by curly braces ``{ <CODE_HERE> }``)
+``@persist``, ``@inputs`` and ``@outputs`` variables are global and can be accessed anywhere.
 
 ### If Statement
 An ``if`` statement allows you to only run a block of code if a condition is met (variable passed is not 0)
