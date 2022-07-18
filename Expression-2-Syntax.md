@@ -50,7 +50,6 @@ There are 4 "base" types in E2. These are:
 There are other types, but they are not essential for all uses (e.g. ``vector``)
 Unlike dynamic programming languages, E2 is typed, so you cannot set variables to different types.
 
-**INVALID**
 ```golo
 # COMPILE ERROR!
 Variable = 55
