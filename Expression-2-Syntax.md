@@ -98,6 +98,24 @@ foreach(K:string, V:number = MyTable) {
 }
 ```
 
+### ``break`` the loop
+You can use the ``break`` keyword to exit a for loop prematurely.
+```golo
+foreach(K, Ply:entity = players()) {
+    if (Ply:distance(entity()) < 400) {
+        break
+    }
+    # Haven't found a player closer than 400 units yet
+}
+```
+### Skip an element
+You can use ``continue`` to skip 'loop' execution of a for loop.
+```golo
+for (I = 1, 5) {
+    if (I % 2 == 0) {continue} # Skip even numbers (You should use the for loop step parameter instead, though).
+}
+```
+
 ## Preprocessor
 Expression 2 has a [preprocessor](https://en.wikipedia.org/wiki/Preprocessor) that allows you to write comments, and tell if functions from E2 Extensions exist at compile time to avoid errors.
 
