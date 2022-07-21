@@ -14,7 +14,7 @@
 * [EGP](https://github.com/wiremod/wire/wiki/E2:-EGP)
 
 ### Extras
-* [Community Extras](https://github.com/wiremod/wire/wiki/Expression-2-Community-Extras)
+* [Guides & Tooling](https://github.com/wiremod/wire/wiki/Expression-2-Guides-&-Tooling)
 
 
 ## Tools
