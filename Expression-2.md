@@ -16,7 +16,7 @@ This wiki has been created so that everyone with a github account can contribute
 | wire_expression2_extension_disable <extension> | Disables the specified extension.                                                                                                                                  |
 | wire_expression2_unlimited 0/1                 | Enables/disables performance limiting.                                                                                                                             |
 
-Note: Most E2 addons do not register themselves as extensions and thus cannot be turned on or off with the above commands. A notable exception is the [[propcore]] extension in the UWSVN, which is disabled by default.
+Note: Most E2 addons do not register themselves as extensions and thus cannot be turned on or off with the above commands. A notable exception is the [[Prop-core]] extension, which is disabled by default.
 
 Also, you must run wire_expression2_reload in order for enabling/disabling extensions to take effect.
 
