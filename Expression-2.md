@@ -1,7 +1,7 @@
 This wiki has been created so that everyone with a github account can contribute to the documentation, so please do.  If what you are looking for isn't listed here, use [the subreddit](https://www.reddit.com/r/wiremod) or the [Discord server](https://discord.gg/H8UKY3Y).
 
-## Overview
-* [Syntax](Expression-2-Syntax)
+## Learn E2
+* [Syntax](Expression-2-Syntax) <-- Start here to learn E2's syntax, then read up on [the ``E2:`` tutorials](https://github.com/wiremod/wire/wiki/E2:-Learning-and-getting-help)
 * [Directives](Expression-2-Directives)
 * [Editor](Expression-2-Editor)
 
