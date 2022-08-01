@@ -83,9 +83,22 @@ if (0) {
     print("This will always run")
 }
 ```
+### ``switch``
+A switch case is essentially just an ``if`` chain.
+**Avoid using this. [There are compiler bugs that makes this slower than if-statements and weird.](https://github.com/wiremod/wire/issues/2049)**
+```ts
+switch (1) {
+    case 2,
+        print("1 is 2?")
+    break
+    default,
+        print("1 is not 2")
+    break
+}
+```
 
 ## Loops
-Loops are what allow your code to do something for various values, without manually hard-coding the behavior.  
+Loops are special scopes that repeat themselves. They run at a certain condition, through each element of a list, and can exit/skip iterations.  
 There are many ways to loop something in Expression 2.
 
 ### Traditional ``for`` range loop.
@@ -130,7 +143,7 @@ foreach(K:string, V:number = MyTable) {
 ```
 
 ### ``break`` the loop
-You can use the ``break`` keyword to exit a for loop prematurely.
+You can use the ``break`` keyword to exit a loop prematurely.
 ```golo
 foreach(K, Ply:entity = players()) {
     if (Ply:distance(entity()) < 400) {
@@ -140,7 +153,7 @@ foreach(K, Ply:entity = players()) {
 }
 ```
 ### Skip an element
-You can use ``continue`` to skip 'loop' execution of a for loop.
+You can use ``continue`` to skip an execution of a loop.
 ```golo
 for (I = 1, 5) {
     if (I % 2 == 0) {continue} # Skip even numbers (You should use the for loop step parameter instead, though).
@@ -300,20 +313,87 @@ This statement allows you to catch runtime errors and handle them. Note this doe
 
 ## Operators
 
-|  Syntax                 | Example                               | Description                                                   |
-| ----------------------- | ------------------------------------- | ------------------------------------------------------------- |
-|  ``<CONDITION> ? <VALUE_A> : <VALUE_B>``                  | ```1 ? "Pick me!" : "I won't be picked"``` | Evaluates the <CONDITION> and either returns <VALUE_A> if it was true, or <VALUE_B> otherwise. |
-|  ``<VALUE_A> ?: <VALUE_B>``                  | ```"Pick Me!" ?: "I won't be picked"``` | This is essentially the same as the previous one, except <VALUE_A> is evaluated rather than a separate condition. |
-|  ``<VALUE_A> & <VALUE_B>``                  | ```1 & 0``` | This returns if the two values evaluate to be truthy (aka 1). This is logical AND, not binary AND, which E2 uses && for! |
-|  ``<VALUE_A> \| <VALUE_B>``                  | ```1 \| 0``` | This returns if either of the two values evaluate to be truthy (aka 1). This is logical OR, not binary OR, which E2 uses \|\| for! |
-|  ``!<VALUE>``                  | ```!0``` | This returns if the value DOES NOT evaluate to be truthy (aka 1). So 0 would evaluate to 1, and 1 to 0. Same as <VALUE> == 0 |
-|  ``~<VALUE>``                  | ```~Button``` | **Must precede an @input variable** <br/><br/> Returns 1 if the current execution was caused by a change in the input variable. [See the E2 Triggers tutorial](https://github.com/wiremod/wire/wiki/E2:-Triggers)<br/></br> **USE THIS INSTEAD OF changed()** |
-|  ``$<VALUE>``                  | ```$Button``` | **Must precede an @input or @output or @persist variable** <br/><br/> Returns the difference/delta of a variable between executions. [See the E2 Triggers tutorial](https://github.com/wiremod/wire/wiki/E2:-Triggers)<br/></br> **USE THIS INSTEAD OF changed()** |
-|  ``-><VALUE>``                  | ```->Digiscreen``` | **Must precede an @input or @output variable** <br/><br/> If used on an input, returns 1 if it's wired to something. If used on an output, returns the number of wires to the output.<br/> **USE THIS INSTEAD OF changed()** |
+### Ternary
+You can think of ternary as an inline ``if``. You use it to assign or use different variables based on a condition
+```golo
+# Var is set to "Pick me", since 1 is truthy. Otherwise it'd be set to "Will never be picked :(".
+Var = 1 ? "Pick me" : "Will never be picked :("
+
+# You can also use :? if the second argument is used as a condition. In this case, "Pick me" is truthy, so it will be the value of Nullish.
+Nullish = "Pick me" :? "Will not be picked"
+```
+
+### Logical AND (``&``)
+This is not to be confused with binary AND, which E2 uses as ``&&``.
+```golo
+X = 1
+Y = 0
+if (X & Y) {
+    # This will not run, as both X and Y are not truthy (Y is 0).
+}
+```
+
+### Logical OR (``|``)
+This is not to be confused with binary OR, which E2 uses as ``||``.
+```golo
+X = 1
+Y = 0
+if (X | Y) {
+    # This will run, since X is truthy, and the OR needs either X or Y to be truthy.
+}
+```
+
+### Logical NOT (``!``)
+This will return a falsey value, if given a truthy value, and vice versa.
+```golo
+if (!0) {
+   # This will run, because the inverse of a falsy value is a truthy one.
+}
+```
+
+### Input Changed (``~``)
+**Must precede an @input variable**  
+Returns 1 if the current execution was caused by a change in the input variable. [See the E2 Triggers tutorial](https://github.com/wiremod/wire/wiki/E2:-Triggers)  
+**USE THIS INSTEAD OF changed()**
+```golo
+if (~Button) {
+    print("Button has changed to " + Button)
+}
+```
+
+### Delta Operator (``$``)
+**Must precede an @input or @output or @persist variable**  
+Returns the difference/delta of a variable between executions. [See the E2 Triggers tutorial](https://github.com/wiremod/wire/wiki/E2:-Triggers)  
+**USE THIS INSTEAD OF changed()**
+```golo
+local ScrollChange = $Scroll
+```
+
+### Input Wired / # of Outputs (``->``)
+**Must precede an @input or @output variable**  
+If used on an input, returns 1 if it's wired to something. If used on an output, returns the number of wires to the output.  
+**USE THIS INSTEAD OF changed()**
+```golo
+if (->Digiscreen & Digiscreen) {
+    print("Digital screen wired.")
+}
+```
 
 ## Advanced Syntax
-|  Syntax                 | Example                               | Description                                                   |
-| ----------------------- | ------------------------------------- | ------------------------------------------------------------- |
-|  ``<TBL>[<INDEX>, <TYPE>]``                  | ``print(MyTable[1, string])`` or ``MyTable[1, string] = "Hello"``     | Get or Set the given index at a table-like object (array, table, gtable, etc). |
-|  ``<TBL>[<INDEX>]``                  | ``print(XWL[1])`` or ``XWL[1] = rgb2digi(vec(), 3)``     | Get or Set the given index at a table-like object (array, table, gtable, etc). This one doesn't include the type, however is restricted only to numbers. |
-|  ``switch (<CONDITION>) { ... }``                  | ``switch (1) { case 1, print("it's one") break default, print("Not one") }``     | This is essentially a large if () elseif () chain. You could use this to organize your code better. |
+
+### Object Index
+Get or Set the given index at a table-like object (array, table, gtable, etc).
+In E2, you need to provide a type when indexing an object (table, array, gtable)
+```golo
+local Index = 55
+Tbl[Index, string] = "Foo"
+assert("Foo" == Tbl[Index, string])
+```
+
+### Special/Wirelink Index
+You do not have to provide the type when dealing with special types (currently only ``wirelink``s).  
+This is because you may only index with a number type, and value.
+```golo
+# Set the color mode of a digital screen.
+Digi[1048569] = 3
+```
