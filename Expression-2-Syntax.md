@@ -54,8 +54,8 @@ For more about scopes, read the next section.
 
 
 ## Scopes
-Scopes are what limit variables to exist only in a block of code (often delimited by curly braces ``{ <CODE_HERE> }``)
-``@persist``, ``@inputs`` and ``@outputs`` variables are global and can be accessed anywhere.
+Scopes are what limit variables to exist only in a block of code (often delimited by curly braces ``{ <CODE_HERE> }``).
+The "global" scope is the topmost scope outside of any sort of blocks. This is where ``@persist``, ``@inputs`` and ``@outputs`` variables are stored (so they can be accessed anywhere in the code).
 
 ### If Statement
 An ``if`` statement allows you to only run a block of code if a condition is met (variable passed is not 0)
@@ -65,7 +65,7 @@ if (1) {
 }
 ```
 
-### ``elseif``
+### Else if
 You can use ``elseif`` to chain conditions.
 ```ts
 if (0) {
@@ -74,7 +74,7 @@ if (0) {
     print("This will run since (0) does not meet conditions and (2) does.")
 }
 ```
-### ``else``
+### Else
 To handle no conditions being met, use ``else``.
 ```ts
 if (0) {
@@ -83,8 +83,8 @@ if (0) {
     print("This will always run")
 }
 ```
-### ``switch``
-A switch case is essentially just an ``if`` chain.
+### Switch Statement
+A ``switch`` statement is essentially just an ``if`` chain.
 **Avoid using this. [There are compiler bugs that makes this slower than if-statements and weird.](https://github.com/wiremod/wire/issues/2049)**
 ```ts
 switch (1) {
