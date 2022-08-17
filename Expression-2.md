@@ -2,8 +2,8 @@ This wiki has been created so that everyone with a github account can contribute
 
 ## Learn E2
 * [Syntax](Expression-2-Syntax) <-- Start here to learn E2's syntax, then read up on [the ``E2:`` tutorials](https://github.com/wiremod/wire/wiki/E2:-Learning-and-getting-help)
-* [Directives](Expression-2-Directives)
-* [Editor](Expression-2-Editor)
+* [Directives](Expression-2-Directives) <-- Learn what directives like ``@strict``, ``@autoupdate``, ``@trigger`` and ``@persist`` do
+* [Editor](Expression-2-Editor) <-- See editor shortcuts <!--& how to configure the editor-->
 
 ## Console Commands
 
