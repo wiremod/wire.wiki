@@ -153,8 +153,7 @@ You can find the already ported pages by searching for the ``Tool:`` prefix on t
 * 🟥 [Multi Wire](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Multi_Wire&action=edit&redlink=1)
 * 🟧 [Namer](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Namer)
 * 🟥 [Simulate Data](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Simulate_Data&action=edit&redlink=1)
-* 🟧 [Wire (Legacy)](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Wire)
-* 🟩 [Wire Advanced](https://github.com/wiremod/wire/wiki/Tool:-Wire-Advanced)
+* 🟩 [Wire](https://github.com/wiremod/wire/wiki/Tool:-Wire)
 
 ## RFID
 * 🟥 [Beam Reader](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Beam_Reader&action=edit&redlink=1)
