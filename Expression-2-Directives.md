@@ -3,17 +3,23 @@ You can also use them to say the name of the E2, change the ``model``, tell it w
 
 ### ``@name``
 Define the name of the E2 chip to show when hovering over it.
+
+**Example**
 ```golo
 @name My E2 Chip
 ```
 ### ``@inputs``
-Define an input to use with the wire system alongside its type.
+Define inputs to use with the wire system alongside their types.
+
+**Example**
 ```golo
 @inputs X Y:string [Z W]:number
 ```
 
 ### ``@outputs``
-Define an output to use with the wire system alongside its type.
+Define outputs to use with the wire system alongside their types.
+
+**Example**
 ```golo
 @outputs X Y:string [Z W]:number
 ```
@@ -21,6 +27,8 @@ Define an output to use with the wire system alongside its type.
 ### ``@persist``
 Define a variable to persist across multiple executions.  
 Otherwise variables will reset to their default values.
+
+**Example**
 ```golo
 @persist X Y:string [Z W]:number
 ```
@@ -30,6 +38,7 @@ The trigger directive can selectively enable or disable inputs from triggering e
 Possible values are all/none, but also a list of inputs.
 You usually will not need to worry about this.
 
+**Example**
 ```golo
 @trigger all
 # or
@@ -38,6 +47,7 @@ You usually will not need to worry about this.
 
 ### ``@model``
 Sets the model of the E2 chip.
+**Example**
 ```golo
 @model path/to/prop/model
 ```
@@ -48,13 +58,14 @@ Note:
 * Only works on saved E2s.
 * To disable autoupdate, simply don't write @autoupdate
 * If you for some reason need to get an old version of your E2 from a dupe, you will have to temporarily change the name of your E2 so that the autoupdate feature doesn't find the file. Then it'll silently fail and leave you with the old code.
-```golo
-@autoupdate
-```
 
 ### ``@strict``
-The strict directive tells the E2 whether to report undefined or incorrect behavior in E2. For example if you try to applyForce a NULL / Invalid Entity / Prop that does not exist, it will warn you rather than do nothing. This is useful for debugging and generally to keep your E2 efficient and safe. It is not enabled by default as to keep backwards compatibility with old E2s.
-
+This makes the E2 throw [runtime errors](https://github.com/wiremod/wire/wiki/Expression-2-Syntax#exception-handling-new) whenever an internal error occurs.  
+Usually E2 would silently fail, and return the default value in a function (nothing, 0, "", etc), for example if you did
 ```golo
-@strict
+noentity():applyForce(vec(1e2, 0, 0))
 ```
+This would not do anything without ``@strict``, but with ``@strict``, it would throw an error.
+
+This is useful for debugging and generally to keep your E2 efficient and safe.  
+It is not enabled by default as to keep backwards compatibility with old E2s, *but may be in the future.*
