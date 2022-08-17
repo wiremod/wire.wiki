@@ -1,7 +1,3 @@
-This is the new home for the wiremod wiki. Things are still being moved over.
-
-**Use the links on the right** to open specific wiki information.
-
 ## What is Wiremod?
 
 <img align="right" src="https://web.archive.org/web/20160325002344im_/http://wiki.wiremod.com/w/images/e/e5/180x144xWiremod_ingame.jpg.pagespeed.ic.m0fox-Ua6A.jpg" title="A vehicle contraption">
@@ -32,8 +28,8 @@ To help out, simply log into the wiki with your github account, or register if y
 * [Gates](https://github.com/wiremod/wire/wiki/Gates)
 * [Tutorials](https://github.com/wiremod/wire/wiki/Tutorials)
 * [Expression 2 Documentation](https://github.com/wiremod/wire/wiki/Expression-2)
-* [Expression 2 Tutorials](https://github.com/wiremod/wire/wiki/Expression-2#tutorials)
-* [Wire Extras / UWSVN](https://github.com/wiremod/wire-extras)
+* [Expression 2 Tutorials](https://github.com/wiremod/wire/wiki/Expression-2-Guides-&-Tooling)
+* [Wire Extras](https://github.com/wiremod/wire-extras)
 * [Known Bugs](https://github.com/wiremod/wire/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3ABug)
 
 ***
