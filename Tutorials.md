@@ -1,5 +1,5 @@
 ## Getting Started
-1. [Understanding the basics](Understanding_the_basics)
+1. [Understanding the basics](Tutorial_Basic)
 2. [The Button]()
 3. [Debugging]()
 4. [Expanding the circuit]()
