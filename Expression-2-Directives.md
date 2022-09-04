@@ -65,7 +65,7 @@ Usually E2 would silently fail, and return the default value in a function (noth
 ```golo
 noentity():applyForce(vec(1e2, 0, 0))
 ```
-This would not do anything without ``@strict``, but with ``@strict``, it would throw an error.
+This would not do anything without ``@strict``, but with ``@strict``, it would throw an error because you can't apply force onto an invalid entity (``noentity()``).
 
 This is useful for debugging and generally to keep your E2 efficient and safe.  
 It is not enabled by default as to keep backwards compatibility with old E2s, *but may be in the future.*
