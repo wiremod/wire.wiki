@@ -84,16 +84,20 @@ if (0) {
 }
 ```
 ### Switch Statement
-A ``switch`` statement is essentially just an ``if`` chain.
+A ``switch`` statement is essentially just an ``if`` chain. It does have other features, such as [fallthrough](https://www.learncpp.com/cpp-tutorial/switch-fallthrough-and-scoping). This is where if you don't add the "break" under each case, it will run every case under it (even if the condition isn't met) until it finds a break or the end of the switch.
+
 **Avoid using this. [There are compiler bugs that makes this slower than if-statements and weird.](https://github.com/wiremod/wire/issues/2049)**
 ```ts
 switch (1) {
-    case 2,
+    case 2, # if 1 == 2
         print("1 is 2?")
     break
-    default,
-        print("1 is not 2")
+
+    case 3, # elseif 1 == 3
     break
+
+    default, # else
+        print("1 is not 2")
 }
 ```
 
@@ -118,7 +122,7 @@ while (perf(80)) {
 ```
 
 ### ``do while`` loop ([new](https://github.com/wiremod/wire/pull/2193))
-This loop is the same as a while loop, except it will run once, before then checking if the condition is met at the end, to exit the loop.
+This loop is the same as a while loop, except it will run once, then check if the condition is met at the end, to see whether to exit the loop or repeat.
 ```golo
 do {
     ...
