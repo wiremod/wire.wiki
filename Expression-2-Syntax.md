@@ -86,7 +86,8 @@ if (0) {
 ### Switch Statement
 A ``switch`` statement is essentially just an ``if`` chain. It does have other features, such as [fallthrough](https://www.learncpp.com/cpp-tutorial/switch-fallthrough-and-scoping). This is where if you don't add the "break" under each case, it will run every case under it (even if the condition isn't met) until it finds a break or the end of the switch.
 
-**Avoid using this. [There are compiler bugs that makes this slower than if-statements and weird.](https://github.com/wiremod/wire/issues/2049)**
+Note: Avoid calling a function inside the `switch()` itself, as it would be called once for each condition until a match is found. Instead you should cache the result in a variable.
+
 ```ts
 switch (1) {
     case 2, # if 1 == 2
