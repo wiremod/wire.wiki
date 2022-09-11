@@ -89,16 +89,17 @@ A ``switch`` statement is essentially just an ``if`` chain. It does have other f
 Note: Avoid calling a function inside the `switch()` itself, as it would be called once for each condition until a match is found. Instead you should cache the result in a variable.
 
 ```ts
-switch (1) {
-    case 2, # if 1 == 2
-        print("1 is 2?")
+switch (Var) {
+    case 2, # if Var == 2
+        print("Var is 2")
     break
 
-    case 3, # elseif 1 == 3
+    case 3, # elseif Var == 3
+        print("Var is 3")
     break
 
     default, # else
-        print("1 is not 2")
+        print("Var is not 2 or 3")
 }
 ```
 
