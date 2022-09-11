@@ -5,7 +5,7 @@ Functions and methods which conceptually return "true" or "false" return 1 and 0
 
 ## Table of Contents
 * [Variables](#Variables)
-* [Scopes](#Scopes)
+* [Scopes (Conditionals)](#Scopes-Conditionals)
 * [Loops (new)](#Loops)
 * [Preprocessor](#Preprocessor)
 * [Functions (new)](#Functions)
@@ -53,7 +53,7 @@ print(MyVar) # COMPILE ERROR! MyVar is only available inside the 'if' scope
 For more about scopes, read the next section.
 
 
-## Scopes
+## Scopes (Conditionals)
 Scopes are what limit variables to exist only in a block of code (often delimited by curly braces ``{ <CODE_HERE> }``).
 The "global" scope is the topmost scope outside of any sort of blocks. This is where ``@persist``, ``@inputs`` and ``@outputs`` variables are stored (so they can be accessed anywhere in the code).
 
