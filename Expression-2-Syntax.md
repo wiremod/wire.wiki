@@ -6,7 +6,7 @@ Functions and methods which conceptually return "true" or "false" return 1 and 0
 ## Table of Contents
 * [Variables](#Variables)
 * [Scopes (Conditionals)](#Scopes-Conditionals)
-* [Loops (new)](#Loops)
+* [Loops](#Loops)
 * [Preprocessor](#Preprocessor)
 * [Functions (new)](#Functions)
 * [Include](#Include)
