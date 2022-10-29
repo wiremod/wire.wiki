@@ -7,7 +7,7 @@ Functions and methods which conceptually return "true" or "false" return 1 and 0
 * [Variables](#Variables)
 * [Scopes (Conditionals)](#Scopes-Conditionals)
 * [Loops](#Loops)
-* [Preprocessor](#Preprocessor)
+* [Preprocessor (new)](#Preprocessor)
 * [Functions (new)](#Functions)
 * [Include](#Include)
 * [Exception Handling (new)](#exception-handling-new)
@@ -211,7 +211,7 @@ or
 #endif
 ```
 
-### Misc
+### Misc ([new](https://github.com/wiremod/wire/pull/2443))
 Additionally, commands `#error` and `#warning` exist for you to give a compile time error or warning. This is intended for library creators, in conjunction with the `#if(n)def` commands. For example:
 ```golo
 #ifndef propSpawn(svan)
