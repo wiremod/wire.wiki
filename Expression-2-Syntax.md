@@ -211,6 +211,18 @@ or
 #endif
 ```
 
+### Misc
+Additionally, commands `#error` and `#warning` exist for you to give a compile time error or warning. This is intended for library creators, in conjunction with the `#if(n)def` commands. For example:
+```golo
+#ifndef propSpawn(svan)
+    #error This chip cannot run without propcore! Enable the `propcore` extension!
+#endif
+
+#ifndef superCoolFunction()
+    #warning This E2 won't be as cool without superCoolFunction()
+#endif
+```
+
 ## Functions
 Functions are ways to organize your code-flow.
 
