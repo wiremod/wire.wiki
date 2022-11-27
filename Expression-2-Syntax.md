@@ -11,6 +11,7 @@ Functions and methods which conceptually return "true" or "false" return 1 and 0
 * [Functions (new)](#Functions)
 * [Include](#Include)
 * [Exception Handling (new)](#exception-handling-new)
+* [Events (new)](#Events)
 * [Operators](#Operators)
 * [Advanced Syntax](#Advanced-Syntax)
 
@@ -328,6 +329,21 @@ try { # < -- If an error occurs in this block, it will exit the block and call t
 ```
 
 This statement allows you to catch runtime errors and handle them. Note this does NOT cover internal lua errors caused by E2 Extensions erroring.
+
+## Events ([new](https://github.com/wiremod/wire/pull/2452))
+Expression 2 inherited an awful "clk" system from E1, based on re-running the code and essentially checking a variable to see what caused it to run, in order to scope events. This has caused so much confusion and headaches, that I've created the `event` system in order to replace it.
+```golo
+event chat(Ply:entity, Said:string, Team:number) {
+    print(Ply, " just said ", Said)
+}
+
+Owner = owner()
+event keyPressed(Ply:entity, Key:string, Down:number, Bind:number) {
+    if (Ply == Owner & !Down) {
+        print("Owner released key " + Key)
+    }
+}
+```
 
 ## Operators
 
