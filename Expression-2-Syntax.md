@@ -11,7 +11,7 @@ Functions and methods which conceptually return "true" or "false" return 1 and 0
 * [Functions (new)](#Functions)
 * [Include](#Include)
 * [Exception Handling (new)](#exception-handling-new)
-* [Events (new)](#Events)
+* [Events (new)](#Events-new)
 * [Operators](#Operators)
 * [Advanced Syntax](#Advanced-Syntax)
 
