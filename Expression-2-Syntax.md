@@ -415,19 +415,32 @@ if (->Digiscreen & Digiscreen) {
 
 ## Advanced Syntax
 
-### Object Index
+### Index with type
 Get or Set the given index at a table-like object (array, table, gtable, etc).
-In E2, you need to provide a type when indexing an object (table, array, gtable)
+As E2 always needs to know the type of everything ahead of time, you need to provide a type when indexing an object that can contain different types (table, array, gtable):
+
 ```golo
 local Index = 55
-Tbl[Index, string] = "Foo"
-assert("Foo" == Tbl[Index, string])
+Table[Index, string] = "Foo"
+assert("Foo" == Table[Index, string])
 ```
 
-### Special/Wirelink Index
-You do not have to provide the type when dealing with special types (currently only ``wirelink``s).  
-This is because you may only index with a number type, and value.
+### Index without type
+Some types can be indexed without type, because they always contain the same type, like strings (characters as strings) and vectors (coordinates as numbers). 
+
 ```golo
-# Set the color mode of a digital screen.
-Digi[1048569] = 3
+# Get the third character of a string (equivalent to String:index(3))
+print(String[3])
+
+# Get the z part of a vector, equivalent to Vector:z(),
+# :z() is more efficient, but there are some niche applications for indexing in this way.
+print(Vector[3])
+```
+
+## Highspeed Memory
+When indexing `wirelink` without type, you access the highspeed memory of that device, when availiable.
+```
+@inputs Digiscreen:wirelink
+# Set the color mode of a digital screen. This is equvialent to `Digiscreen:writeCell(1048569, 3)`
+Digiscreen[1048569] = 3
 ```
