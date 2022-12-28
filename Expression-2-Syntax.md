@@ -368,6 +368,8 @@ E2 supports the following operators in the listed priority (**highest priority f
 * Ternary (`A ? B : C` and `X ?: Y`, which is equivalent to `X ? X : Y`)
 * Assignment (`A = B`) and some in-place arithmetic (`A += B`, `A -= B`, `A *= B`, `A /= B`)
 
+Note that many of the operators function for other types, ie vector arithmetic with `+-*/` (component-wise), concatenating strings with `+` (but you should prefer `format` or `concat` for most operations).
+
 Some of these operators are explained in more detail below:
 
 ### Ternary
