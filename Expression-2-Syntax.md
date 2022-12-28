@@ -361,10 +361,10 @@ E2 supports the following operators in the listed priority (**highest priority f
 * Comparisons (`A > B`, `A < B`, `A >= B`, `A <= B`)
 * Equal (`A == B`) / Not Equal (`A != B`)
 * Binary XOR (`A ^^ B`)
-* **Binary** AND (`A && B`). Note that this is reversed with to the "classical" `&` operator
-* **Binary** OR (`A || B`). Note that this is reversed with to the "classical" `|` operator
-* **Logical** AND (`A & B`). Note that this is reversed with to the "classical" `&&` operator
-* **Logical** OR (`A | B`). Note that this is reversed with to the "classical" `||` operator
+* **Binary** AND (`A && B`). Note that this is reversed with the "classical" `&` operator
+* **Binary** OR (`A || B`). Note that this is reversed with the "classical" `|` operator
+* **Logical** AND (`A & B`). Note that this is reversed with the "classical" `&&` operator
+* **Logical** OR (`A | B`). Note that this is reversed with the "classical" `||` operator
 * Ternary (`A ? B : C` and `X ?: Y`, which is equivalent to `X ? X : Y`)
 * Assignment (`A = B`) and some in-place arithmetic (`A += B`, `A -= B`, `A *= B`, `A /= B`)
 
