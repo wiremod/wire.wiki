@@ -347,6 +347,29 @@ event keyPressed(Ply:entity, Key:string, Down:number, Bind:number) {
 
 ## Operators
 
+E2 supports the following operators in the listed priority (**highest priority first**):  
+
+* Increment (`Var++`) / Decrement (`Var--`)
+* Literals (hardcoded numbers/strings) / Trigger (`~Input`) / Delta (`$Var`) / Connected wires (`->InOut`)
+* Parenthesis (`(...)`) / Function calls
+* Method calls (`Var:method(...)`) / Indexing (`Var[Index, type]`)
+* Unary positivation & negation (`(+Var)`, `(-Var)`, but **not** `Var+Var` ) / Logical NOT `!Var`
+* Exponentiation (`A ^ B`)
+* Multiplication (`A * B`) / Division (`A / B`) / Modulo (`A % B`, remainder of division)
+* Addition (`A + B`) / Subtraction (`A - B`)
+* Binary Left Shift (`A << B`, equivalent to `A * (2^B)`) / Binary Right Shift (`A << B`, equivalent to `floor(A / (2^B))`)
+* Comparisons (`A > B`, `A < B`, `A >= B`, `A <= B`)
+* Equal (`A == B`) / Not Equal (`A != B`)
+* Binary XOR (`A ^^ B`)
+* **Binary** AND (`A && B`). Note that this is reversed with to the "classical" `&` operator
+* **Binary** OR (`A || B`). Note that this is reversed with to the "classical" `|` operator
+* **Logical** AND (`A & B`). Note that this is reversed with to the "classical" `&&` operator
+* **Logical** OR (`A | B`). Note that this is reversed with to the "classical" `||` operator
+* Ternary (`A ? B : C` and `X ?: Y`, which is equivalent to `X ? X : Y`)
+* Assignment (`A = B`) and some in-place arithmetic (`A += B`, `A -= B`, `A *= B`, `A /= B`)
+
+Some of these operators are explained in more detail below:
+
 ### Ternary
 You can think of ternary as an inline ``if``. You use it to assign or use different variables based on a condition
 ```golo
