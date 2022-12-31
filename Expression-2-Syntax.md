@@ -349,9 +349,12 @@ Here are the currently supported events and their parameters. Note that autocomp
 
 * `event tick()` (replacing `runOnTick`)
 * `event chat(Player:entity, Message:string, Team:number)` (replacing `runOnChat`)
+* `event keyPressed(Player:entity, Key:string, Down:number, Bind:string)` (replacing `runOnKey`)
 * `event input(Input:string)` (replacing `~Input`)
 * `event chipUsed(Player:entity)` (replacing `runOnUse`)
 * `event removed(Resetting:number)` (replacing `runOnLast`)
+* `event playerSpawn(Player:entity)` (replacing `runOnSpawn`)
+* `event playerDeath(Victim:entity, Inflictor:entity, Attacker:entity)` (replacing `runOnDeath`)
 * `event playerConnected(Player:entity)` (replacing `runOnPlayerConnect`)
 * `event playerDisconnected(Player:entity)` (replacing `runOnPlayerDisconnect`)
 * `event httpErrored(Error:string, Url:string)` (replacing `runOnHttp`)
