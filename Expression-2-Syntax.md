@@ -338,7 +338,7 @@ event chat(Ply:entity, Said:string, Team:number) {
 }
 
 Owner = owner()
-event keyPressed(Ply:entity, Key:string, Down:number, Bind:number) {
+event keyPressed(Ply:entity, Key:string, Down:number, Bind:string) {
     if (Ply == Owner & !Down) {
         print("Owner released key " + Key)
     }
