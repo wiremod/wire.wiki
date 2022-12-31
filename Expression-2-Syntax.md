@@ -345,6 +345,20 @@ event keyPressed(Ply:entity, Key:string, Down:number, Bind:string) {
 }
 ```
 
+Here are the currently supported events and their parameters. Note that autocomplete should work when typing `event`.
+
+* `event tick()` (replacing `runOnTick`)
+* `event chat(Player:entity, Message:string, Team:number)` (replacing `runOnChat`)
+* `event input(Input:string)` (replacing `~Input`)
+* `event chipUsed(Player:entity)` (replacing `runOnUse`)
+* `event removed(Resetting:number)` (replacing `runOnLast`)
+* `event playerConnected(Player:entity)` (replacing `runOnPlayerConnect`)
+* `event playerDisconnected(Player:entity)` (replacing `runOnPlayerDisconnect`)
+* `event httpErrored(Error:string, Url:string)` (replacing `runOnHttp`)
+* `event httpLoaded(Body:string, Size:number, Url:string)` (replacing `runOnHttp`)
+* `event fileErrored(File: string, Error:number)` (replacing `runOnFile`)
+* `event fileLoaded(File: string, Data:string)` (replacing `runOnFile`)
+
 ## Operators
 
 E2 supports the following operators in the listed priority (**highest priority first**):  
