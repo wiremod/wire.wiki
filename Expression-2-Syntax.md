@@ -359,8 +359,8 @@ Here are the currently supported events and their parameters. Note that autocomp
 * `event playerDisconnected(Player:entity)` (replacing `runOnPlayerDisconnect`)
 * `event httpErrored(Error:string, Url:string)` (replacing `runOnHttp`)
 * `event httpLoaded(Body:string, Size:number, Url:string)` (replacing `runOnHttp`)
-* `event fileErrored(File: string, Error:number)` (replacing `runOnFile`)
-* `event fileLoaded(File: string, Data:string)` (replacing `runOnFile`)
+* `event fileErrored(File:string, Error:number)` (replacing `runOnFile`)
+* `event fileLoaded(File:string, Data:string)` (replacing `runOnFile`)
 
 ## Operators
 
