@@ -1,7 +1,7 @@
-Expression 2's syntax will take some time to get used to. It has similar syntax to [Typescript](https://www.typescriptlang.org), but blends elements from other languages like C. Expression 2 is it's own custom language.
+Expression 2's syntax will take some time to get used to. It has similar syntax to [Typescript](https://www.typescriptlang.org), but blends elements from other languages like [C](https://en.wikipedia.org/wiki/C_(programming_language)). Expression 2 is it's own custom language.
 
-In Expression 2 conditionals, numbers are considered false if they equal 0. Otherwise, they are considered true.
-Functions and methods which conceptually return "true" or "false" return 1 and 0 respectively. 
+In Expression 2 conditionals, numbers are considered false if they equal `0`. Otherwise, they are considered true.
+Functions and methods which conceptually return "true" or "false" return `1` and `0` respectively. 
 
 ## Table of Contents
 * [Variables](#Variables)
@@ -30,7 +30,7 @@ There are 4 "base" types in E2. These are:
 * ``array`` - A sequential list of items. Cannot contain other arrays or tables. Essentially a ``Vector`` or ``List`` in most other languages.
 
 There are other types, but they are not essential for all uses (e.g. ``vector``)
-Unlike dynamic programming languages, E2 is typed, so you cannot set variables to different types.
+Unlike [dynamic programming languages](https://en.wikipedia.org/wiki/Dynamic_programming_language), E2 is [typed](https://en.wikipedia.org/wiki/Type_system#Static_typing), so you cannot set variables to different types.
 
 ```golo
 # COMPILE ERROR!
