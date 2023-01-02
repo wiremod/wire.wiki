@@ -350,7 +350,7 @@ Here are the currently supported events and their parameters. Note that autocomp
 * `event tick()` (replacing `runOnTick`)
 * `event chat(Player:entity, Message:string, Team:number)` (replacing `runOnChat`)
 * `event keyPressed(Player:entity, Key:string, Down:number, Bind:string)` (replacing `runOnKey`)
-* `event input(Input:string)` (replacing `~Input`)
+* `event input(Input:string)` (replacing `inputClk`, `inputClkName`, `~Input`)
 * `event chipUsed(Player:entity)` (replacing `runOnUse`)
 * `event removed(Resetting:number)` (replacing `runOnLast`)
 * `event playerSpawn(Player:entity)` (replacing `runOnSpawn`)
