@@ -4,8 +4,10 @@
 * [Syntax](https://github.com/wiremod/wire/wiki/Expression-2-Syntax)
 * [Directives](https://github.com/wiremod/wire/wiki/Expression-2-Directives)
 * [Editor](https://github.com/wiremod/wire/wiki/Expression-2-Editor)
+
 ### Tutorials (In learning order)
 * [Learning & Getting Help](https://github.com/wiremod/wire/wiki/E2:-Learning-and-getting-help)
+* [E2 Features](https://github.com/wiremod/wire/wiki/Expression-2-Features)
 * [Triggers](https://github.com/wiremod/wire/wiki/E2:-Triggers)
 * [Tips & Tricks](https://github.com/wiremod/wire/wiki/E2:-Tips-and-Tricks)
 * [Chat Commands](https://github.com/wiremod/wire/wiki/E2:-Chat-Commands)
