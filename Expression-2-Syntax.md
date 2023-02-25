@@ -465,6 +465,9 @@ As E2 always needs to know the type of everything ahead of time, you need to pro
 local Index = 55
 Table[Index, string] = "Foo"
 assert("Foo" == Table[Index, string])
+# also works on wirelinks
+print(Wirelink["OutputName", number])
+Wirelink["InputName", number] = 123
 ```
 
 ### Index without type
