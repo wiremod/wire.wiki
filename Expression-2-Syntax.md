@@ -482,7 +482,7 @@ print(String[3])
 print(Vector[3])
 ```
 
-## Highspeed Memory
+### Highspeed Memory
 When indexing `wirelink` without type, you access the highspeed memory of that device, when available.
 ```golo
 @inputs Digiscreen:wirelink
