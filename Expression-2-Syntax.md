@@ -455,7 +455,7 @@ if (->Digiscreen & Digiscreen) {
 }
 ```
 
-## Advanced Syntax
+## Indexing
 
 ### Index with type
 Get or Set the given index at a table-like object (array, table, gtable, etc).
