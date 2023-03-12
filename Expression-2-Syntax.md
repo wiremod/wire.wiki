@@ -13,7 +13,7 @@ Functions and methods which conceptually return "true" or "false" return `1` and
 * [Exception Handling (new)](#exception-handling-new)
 * [Events (new)](#Events-new)
 * [Operators](#Operators)
-* [Advanced Syntax](#Advanced-Syntax)
+* [Indexing](#Indexing)
 
 ## Variables
 ### Casing
