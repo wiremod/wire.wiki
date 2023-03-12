@@ -483,8 +483,8 @@ print(Vector[3])
 ```
 
 ## Highspeed Memory
-When indexing `wirelink` without type, you access the highspeed memory of that device, when availiable.
-```
+When indexing `wirelink` without type, you access the highspeed memory of that device, when available.
+```golo
 @inputs Digiscreen:wirelink
 # Set the color mode of a digital screen. This is equvialent to `Digiscreen:writeCell(1048569, 3)`
 Digiscreen[1048569] = 3
