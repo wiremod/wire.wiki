@@ -51,7 +51,7 @@ Filters you can use in the whitelist and blacklist are:
 |PlayerProps | entity (player) | props owned by that player|
 
 > Note: Class and Model filters will use Luas `string.match` to check if the class/model matches a whitelist entry, which uses [patterns](https://www.lua.org/pil/20.2.html), which are similar to RegEx, but less powerful.  
-> This means that if you put just "prop", it will match containing "prop" anywhere in the class/model. See the examples below for some common usecases.
+> This means that if you put just "prop", it will match as long as "prop" *anywhere* in the class/model. See the examples below for some common usecases.
 
 Below those filters are replaced with `*`, so `findInclude*` refers to `findIncludeClass/findIncludeModel/...`
 
