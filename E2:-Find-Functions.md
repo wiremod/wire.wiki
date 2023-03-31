@@ -44,15 +44,16 @@ Filters you can use in the whitelist and blacklist are:
 
 |Filter | Input | Info |
 |-:|:-|:-|
-|Class | string | See below |
-|Model | string | See below |
+|Class | string | Uses lua patterns, see note below |
+|Model | string | Uses lua patterns, see note below |
 |Entity | entity | |
 |Entities | array (of entities) | same list as Entity |
 |PlayerProps | entity (player) | props owned by that player|
 
-Class and Model filters will use string.match to check if the class/model matches a whitelist entry, so partial strings or even lua patterns can be used.
+> Note: Class and Model filters will use Luas `string.match` to check if the class/model matches a whitelist entry, which uses [patterns](https://www.lua.org/pil/20.2.html), which are similar to RegEx, but less powerful.  
+> This means that if you put just "prop", it will match containing "prop" anywhere in the class/model. See the examples below for some common usecases.
 
-Below those filters are replaced with `*`, so `findInclude*` means `findIncludeClass/findIncludeModel/...`
+Below those filters are replaced with `*`, so `findInclude*` refers to `findIncludeClass/findIncludeModel/...`
 
 All these function have no return value.
 
@@ -71,8 +72,8 @@ The Whitelist will stays as you set it up until you change it again or reset the
 
 ```
 findIncludeClass("prop") # All entites whose class contains "prop", ie "prop_physics" or "prop_vehicle"
+findIncludeClass("^prop_physics$") # Matching exactly "prop_physics", ie not "physics_prop_entity" 
 findIncludeClass("^gmod_wire_[eh]") # Class begins with "gmod_wire_e" or "gmod_wire_h" (Using lua patterns)
-findIncludeClass("gmod_thruster")
 findIncludeEntity(entity():isWeldedTo()) # Entity the E2 is placed on
 findIncludePlayerProps(owner()) # All props owned by E2 owner
 ```
