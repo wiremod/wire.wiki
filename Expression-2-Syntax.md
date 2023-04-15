@@ -374,7 +374,7 @@ E2 supports the following operators in the listed priority (**highest priority f
 * Exponentiation (`A ^ B`)
 * Multiplication (`A * B`) / Division (`A / B`) / Modulo (`A % B`, remainder of division)
 * Addition (`A + B`) / Subtraction (`A - B`)
-* Binary Left Shift (`A << B`, equivalent to `A * (2^B)`) / Binary Right Shift (`A << B`, equivalent to `floor(A / (2^B))`)
+* Binary Left Shift (`A << B`, equivalent to `A * (2^B)`) / Binary Right Shift (`A >> B`, equivalent to `floor(A / (2^B))`)
 * Comparisons (`A > B`, `A < B`, `A >= B`, `A <= B`)
 * Equal (`A == B`) / Not Equal (`A != B`)
 * Binary XOR (`A ^^ B`)
