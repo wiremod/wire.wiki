@@ -1,4 +1,4 @@
-## Expression 2 💻
+## Expression 2 ⚛️
 * [Home](https://github.com/wiremod/wire/wiki/Expression-2) 🏠
 * [Syntax](https://github.com/wiremod/wire/wiki/Expression-2-Syntax) 🔣
 * [Directives](https://github.com/wiremod/wire/wiki/Expression-2-Directives) 🎛️
@@ -179,6 +179,8 @@
 ## [Gates](https://github.com/wiremod/wire/wiki/Tool:-Gates) 🚥
 <details>
 <summary><strong>Click To Expand</strong></summary>
+
+TBD
 
 <!--
 <details>
