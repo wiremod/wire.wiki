@@ -1,4 +1,4 @@
-Expression 2 now has `event`s that allow you to manage what parts of your code run when certain things happen, like a player typing in chat and when a player leaves the server.  
+Expression 2 has `event`s that allow you to manage what parts of your code run when certain things happen, like a player typing in chat and when a player leaves the server.  
 They're analogous to gmod's [`hook`](https://wiki.facepunch.com/gmod/hook) system if you are familiar Garry's Mod Lua.
 
 ## Why?
