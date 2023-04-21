@@ -216,7 +216,7 @@
 </details>
 
 <details>
-<summary><strong>Highspeed</strong></summary>
+<summary><strong>Hispeed</strong></summary>
 * TBD
 </details>
 
