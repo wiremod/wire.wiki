@@ -1,10 +1,10 @@
-## What is Wiremod?
+## ❔ What is Wiremod?
 
 <img align="right" src="https://web.archive.org/web/20160325002344im_/http://wiki.wiremod.com/w/images/e/e5/180x144xWiremod_ingame.jpg.pagespeed.ic.m0fox-Ua6A.jpg" title="A vehicle contraption">
 
 Wiremod is an addon that was created by Erkle, and is now maintained by [the Wire Team](https://github.com/wiremod). This addon allows the user to spawn gates, sensors, inputs and outputs and wire them together into working, computer-like contraptions in Garry's Mod. The gates are connected with wires, which are beams that act as a medium to carry the output from one wired entity to an input on another.
 
-## How do I learn about wiremod?
+## 📖 How do I learn about wiremod?
 Use the sidebar to learn about Tools provided by Wiremod, such as Gates and Expression 2. If you need any specific help, [you can ask on the discord](https://discord.gg/H8UKY3Y). [There are also some community-made tutorials here](https://github.com/wiremod/wire/wiki/Tutorials), granted they may be outdated.
 
 ## ⬇️ Installation
