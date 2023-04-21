@@ -1,4 +1,4 @@
-## Expression 2
+## Expression 2 💻
 ### Documentation
 * [Home](https://github.com/wiremod/wire/wiki/Expression-2) 🏠
 * [Syntax](https://github.com/wiremod/wire/wiki/Expression-2-Syntax) 🔣
@@ -18,7 +18,7 @@
 * [Guides & Tooling](https://github.com/wiremod/wire/wiki/Expression-2-Guides-&-Tooling)
 
 
-## Tools
+## Tools 🛠️
 
 <details>
 <summary><strong>Click To Expand</strong></summary>
@@ -177,7 +177,7 @@
 * 🟥 [Wireless Receiver](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Wireless_Receiver&action=edit&redlink=1)
 </details>
 
-## Gates
+## Gates 🚥
 <details>
 <summary><strong>Click To Expand</strong></summary>
 
