@@ -1,20 +1,19 @@
 ## Expression 2 💻
-### Documentation
 * [Home](https://github.com/wiremod/wire/wiki/Expression-2) 🏠
 * [Syntax](https://github.com/wiremod/wire/wiki/Expression-2-Syntax) 🔣
 * [Directives](https://github.com/wiremod/wire/wiki/Expression-2-Directives) 🎛️
 * [Editor](https://github.com/wiremod/wire/wiki/Expression-2-Editor) 🖥️
 * [Events](https://github.com/wiremod/wire/wiki/Expression-2-Events) 🌟 (new!)
 
-### Tutorials (In learning order)
+### Tutorials (In learning order) 🎓
 * [Learning & Getting Help](https://github.com/wiremod/wire/wiki/E2:-Learning-and-getting-help) 📚
 * [Triggers](https://github.com/wiremod/wire/wiki/E2:-Triggers) ⏲️
 * [Tips & Tricks](https://github.com/wiremod/wire/wiki/E2:-Tips-and-Tricks) 📘
 * [Find Functions](https://github.com/wiremod/wire/wiki/E2:-Find-Functions) 🔍
-* [Physics](https://github.com/wiremod/wire/wiki/E2:-Physics)
+* [Physics](https://github.com/wiremod/wire/wiki/E2:-Physics) 🚀
 * [EGP](https://github.com/wiremod/wire/wiki/E2:-EGP) 📈
 
-### Extras
+### Extras ❔
 * [Guides & Tooling](https://github.com/wiremod/wire/wiki/Expression-2-Guides-&-Tooling)
 
 
@@ -35,20 +34,20 @@
 * 🟥 [Flash EEPROM](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Flash_EEPROM&action=edit&redlink=1)  
 * 🟥 [ROM](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=ROM&action=edit&redlink=1)  
 
-### Beacon
+### Beacon 💡
 * 🟧 [Beacon Sensor](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Beacon_Sensor)
 * 🟧 [Locator](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Locator)
 * 🟧 [Target Finder](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Target_Finder)
 * 🟧 [Waypoint](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Waypoint)
 * 🟥 [XYZ Beacon](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=XYZ_Beacon&action=edit&redlink=1)
 
-### Control
+### Control 🎛️
 * 🟩 [CPU](https://github.com/wiremod/wire/wiki/Tool:-ZCPU)
 * 🟩 [Expression 2](https://github.com/wiremod/wire/wiki/Expression-2)
 * 🟩 [Gates](https://github.com/wiremod/wire/wiki/Tool:-Gates)
 * 🟥 [PID](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=PID&action=edit&redlink=1)
 
-### Data
+### Data 💿
 * 🟧 [CD Disk](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/CD_Disk)
 * 🟥 [CD Ray](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=CD_Ray&action=edit&redlink=1)
 * 🟧 [DHDD](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/DHDD)
@@ -59,7 +58,7 @@
 * 🟧 [Transferer](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Transferer)
 * 🟥 [Wired Wirer](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Wired_Wirer&action=edit&redlink=1)
 
-### Detection
+### Detection 👀
 * 🟧 [Adv Entity Marker](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Adv_Entity_Marker)
 * 🟧 [Damage Detector](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Damage_Detector)
 * 🟧 [Entity Marker](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Entity_Marker)
@@ -72,7 +71,7 @@
 * 🟧 [Speedometer](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Speedometer)
 * 🟧 [Water Sensor](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Water_Sensor)
 
-### Display
+### Display 💻
 * 🟧 [7 Segment Display](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/7_Segment_Display)
 * 🟥 [Adv. Hud Indicator](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Adv._Hud_Indicator&action=edit&redlink=1)
 * 🟧 [Console Screen](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Console_Screen)
@@ -102,7 +101,7 @@
 * 🟥 [Materializer](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Materializer&action=edit&redlink=1)
 * 🟥 [Painter](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Painter&action=edit&redlink=1)
 
-### I/O
+### I/O 🔌
 * 🟧 [Adv. Input](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Adv._Input)
 * 🟧 [Button](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Button)
 * 🟧 [Constant Value](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Constant_Value)
@@ -124,7 +123,7 @@
 * 🟧 [Two-way Radio](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Two-way_Radio)
 * 🟧 [Vehicle Controller](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Vehicle_Controller)
 
-### Physics
+### Physics 🚀
 * 🟥 [Door](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Door&action=edit&redlink=1)
 * 🟥 [Adv. Dupe. Teleporter](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Adv._Dupe._Teleporter&action=edit&redlink=1)
 * 🟥 [Buoyancy](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Buoyancy&action=edit&redlink=1)
@@ -157,7 +156,7 @@
 * 🟥 [Wire Magnet](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Wire_Magnet&action=edit&redlink=1)
 * 🟥 [Wired Npc Controller](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Wired_Npc_Controller&action=edit&redlink=1)
 
-### Utilities
+### Utilities 🛠️
 * 🟧 [Debugger](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Debugger)
 * 🟥 [GUI Wiring](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=GUI_Wiring&action=edit&redlink=1)
 * 🟥 [Multi Wire](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Multi_Wire&action=edit&redlink=1)
@@ -172,18 +171,16 @@
 * 🟥 [Target Filter](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Target_Filter&action=edit&redlink=1)
 * 🟥 [User Reader](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=User_Reader&action=edit&redlink=1)
 
-### Wireless
+### Wireless 🛜
 * 🟥 [Wireless Hub](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Wireless_Hub&action=edit&redlink=1)
 * 🟥 [Wireless Receiver](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Wireless_Receiver&action=edit&redlink=1)
 </details>
 
-## Gates 🚥
+## [Gates](https://github.com/wiremod/wire/wiki/Tool:-Gates) 🚥
 <details>
 <summary><strong>Click To Expand</strong></summary>
 
-### Documentation
-* [Home](https://github.com/wiremod/wire/wiki/Tool:-Gates)
-
+<!--
 <details>
 <summary><strong>Angle</strong></summary>
 * TBD
@@ -258,5 +255,6 @@
 <summary><strong>Vector</strong></summary>
 * TBD
 </details>
+-->
 
 </details>
