@@ -28,7 +28,7 @@ Additionally, if you just begin to type `event ` and the name of the event, the 
 
 ## Documentation
 
-Currently there's no documentation for these events. The current idea is that their names, and now the parameters they autocomplete with should be self-explanatory enough to be used without any documentation for now, until the E2Helper is entirely overhauled in the future.
+Currently there's no documentation for these events besides here [(you can view the list of events below)](#List-of-Events). The current idea is that their names, and now the parameters they autocomplete with should be self-explanatory enough to be used without any documentation for now, until the E2Helper is entirely overhauled in the future.
 
 ## Timers
 
