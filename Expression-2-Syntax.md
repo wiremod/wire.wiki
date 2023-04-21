@@ -345,22 +345,7 @@ event keyPressed(Ply:entity, Key:string, Down:number, Bind:string) {
 }
 ```
 
-Here are the currently supported events and their parameters. Note that autocomplete should work when typing `event`.
-
-* `event tick()` (replacing `runOnTick`)
-* `event chat(Player:entity, Message:string, Team:number)` (replacing `runOnChat`)
-* `event keyPressed(Player:entity, Key:string, Down:number, Bind:string)` (replacing `runOnKey`)
-* `event input(Input:string)` (replacing `inputClk`, `inputClkName`, `~Input`)
-* `event chipUsed(Player:entity)` (replacing `runOnUse`)
-* `event removed(Resetting:number)` (replacing `runOnLast`)
-* `event playerSpawn(Player:entity)` (replacing `runOnSpawn`)
-* `event playerDeath(Victim:entity, Inflictor:entity, Attacker:entity)` (replacing `runOnDeath`)
-* `event playerConnected(Player:entity)` (replacing `runOnPlayerConnect`)
-* `event playerDisconnected(Player:entity)` (replacing `runOnPlayerDisconnect`)
-* `event httpErrored(Error:string, Url:string)` (replacing `runOnHttp`)
-* `event httpLoaded(Body:string, Size:number, Url:string)` (replacing `runOnHttp`)
-* `event fileErrored(File:string, Error:number)` (replacing `runOnFile`)
-* `event fileLoaded(File:string, Data:string)` (replacing `runOnFile`)
+[You can find a list of currently supported events here.](https://github.com/wiremod/wire/wiki/Expression-2-Events)
 
 ## Operators
 
