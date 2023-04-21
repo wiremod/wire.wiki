@@ -26,6 +26,10 @@ event keyPressed(Ply:entity, Key:string, Down:number, Bind:string) {
 
 Additionally, if you just begin to type `event ` and the name of the event, the editor will autocomplete the whole declaration for you!
 
+## How do I use them?
+Declare an event handler with the syntax above, and use the variables given as parameters.  
+The code inside of the block will be run every single time the event fires. The rest of your E2 code will not run.
+
 ## Documentation
 
 Currently there's no documentation for these events besides here [(you can view the list of events below)](#List-of-Events). The current idea is that their names, and now the parameters they autocomplete with should be self-explanatory enough to be used without any documentation for now, until the E2Helper is entirely overhauled in the future.
