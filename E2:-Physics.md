@@ -12,7 +12,7 @@
 
 Physics, and especially the math behind it is hard. That is why this page contains useful snippets for some common problems.
 
-All examples need to run **once** (and *only* once) per tick to work reliably, so use `runOnTick` and `if(tickClk())` as shown [[here|E2:-Triggers#tick]].  
+All examples need to run **once** (and *only* once) per tick to work reliably, so use `event tick()` (or, less preferably, [[runOnTick()|E2:-Triggers#tick]]).  
 You can run them on lower intervals if you can tolerate some lag/jitter and want to save some performance.
 
 Unless specified otherwise, `E` is the **entity to move** and `Pos`, `Ang` will be the **target position/angle**.
