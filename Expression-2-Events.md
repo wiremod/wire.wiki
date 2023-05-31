@@ -38,7 +38,7 @@ Currently there's no documentation for these events besides here [(you can view 
 
 If you've come here looking for a replacement for `interval(n)`, and `timer(sn)`, unfortunately, there is no replacement as of yet.  
 The plan is to add functions similar to Javascript's `setTimeout` and `setInterval` functions that take functions as parameters and call them.  
-E2 currently does not have functions as objects, so this will be done at a later point, likely soon after #2555 is finished.
+E2 currently does not have functions as objects, so this will be done at a later point, likely soon after [#2555](/wiremod/wire/pull/2555) is finished.
 
 ## List of Events
 
