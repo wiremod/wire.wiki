@@ -4,12 +4,12 @@ They're analogous to gmod's [`hook`](https://wiki.facepunch.com/gmod/hook) syste
 ## Why?
 If you're here because of your code giving you warnings about certain `runOn*` functions being deprecated, this is for you.  
 
-The [clk (trigger)](https://github.com/wiremod/wire/wiki/E2:-Triggers) system is the old way of handling "events" with `runOn*` and `*clk()` functions. It's clunky, baggage from Expression 1 and trying to behave like an actual gate, causes a lot of user errors and unoptimized code, and makes writing extensions that add events much more inconvenient. The biggest issue was that most issues on the discord related to E2 code were due to users misunderstanding how their code was running, since the trigger system re-runs the entire chip.
+The [clk (trigger)](https://github.com/wiremod/wire/wiki/E2:-Triggers) system is the old way of handling "events" with `runOn*` and `*clk()` functions. It's being replaced due to being one of the most confusing and suboptimal things about the language.
 
-Events are simpler, more efficient, and easier to understand in terms of syntax, and since it isolates what code runs due to an event happening rather than the whole chip.
+Events are closer to what real world programming languages do, are more efficient, and simpler to understand.
 
 ## Syntax
-The syntax is pretty simple. They are similar to functions in how you declare them, but missing the return value type, and using `event` instead of `function`. *Note, however, that events are not functions. They are a compile time construct. You can't redeclare them or stop them, at least for now. Check a sentinel variable inside the event if you do not want to listen to it anymore.*
+The syntax is pretty simple. They are similar to functions in how you declare them, but missing the return value type, and using `event` instead of `function`. *Note, however, that events are not functions. They are a compile time construct. You can't redeclare them or stop them, at least for now. Check a variable inside the event if you do not want code inside of it to run anymore.*
 
 ```golo
 event chat(Ply:entity, Said:string, Team:number) {
@@ -26,19 +26,18 @@ event keyPressed(Ply:entity, Key:string, Down:number, Bind:string) {
 
 Additionally, if you just begin to type `event ` and the name of the event, the editor will autocomplete the whole declaration for you!
 
-## How do I use them?
-Declare an event handler with the syntax above, and use the variables given as parameters.  
-The code inside of the block will be run every single time the event fires. The rest of your E2 code will not run.
-
-## Documentation
-
-Currently there's no documentation for these events besides here [(you can view the list of events below)](#List-of-Events). The current idea is that their names, and now the parameters they autocomplete with should be self-explanatory enough to be used without any documentation for now, until the E2Helper is entirely overhauled in the future.
+## How do they work?
+All events you write in the code are registered at compile time *once*. So you should nest them inside any `if` statement.  
+Once they are registered, every time the event fires, **only the code inside of the event will run**. You can think of them as functions you give to lua.
 
 ## Timers
 
 If you've come here looking for a replacement for `interval(n)`, and `timer(sn)`, unfortunately, there is no replacement as of yet.  
 The plan is to add functions similar to Javascript's `setTimeout` and `setInterval` functions that take functions as parameters and call them.  
 E2 currently does not have functions as objects, so this will be done at a later point, likely soon after [#2555](/wiremod/wire/pull/2555) is finished.
+
+# Documentation
+They are not on the E2Helper, but you can read about the events here. The idea is that the autocomplete with parameters should be more than enough for in-game documentation.
 
 ## List of Events
 
@@ -61,3 +60,36 @@ E2 currently does not have functions as objects, so this will be done at a later
 | `event playerLeftVehicle(Player:entity, Vehicle:entity)`                | Nothing                                            |
 | `event playerEnteredVehicle(Player:entity, Vehicle:entity)`             | Nothing                                            |
 | `event playerUse(Player:entity, Entity:entity)`                         | Nothing                                            |
+
+## Examples
+
+### Using a prop
+
+```golo
+event playerUse(Player:entity, Entity:entity) {
+    print(Player, "just used the prop", Entity)
+}
+```
+
+### Chat Commands
+
+```golo
+@persist Owner:entity
+Owner = owner()
+
+event chat(Player:entity, Message:string, _:number) {
+    if (Player == Owner & Message:sub(1, 1) == "!") {
+        local Rest = Message:sub(2)
+        local Arguments = Rest:explode(" ")
+        
+        switch (Arguments[1, string]) {
+            case "ping",
+                print("pong!")
+                break
+            default,
+                print("Unknown command: " + Arguments[1, string])
+        }
+    }
+}
+```
+
