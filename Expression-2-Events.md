@@ -60,3 +60,4 @@ E2 currently does not have functions as objects, so this will be done at a later
 | `event fileLoaded(File:string, Data:string)`                            | `runOnFile`, `fileClk`                             |
 | `event playerLeftVehicle(Player:entity, Vehicle:entity)`                | Nothing                                            |
 | `event playerEnteredVehicle(Player:entity, Vehicle:entity)`             | Nothing                                            |
+| `event playerUse(Player:entity, Entity:entity)`                         | Nothing                                            |
