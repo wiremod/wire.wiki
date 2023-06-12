@@ -1,14 +1,14 @@
 Expression 2 has `event`s that allow you to manage what parts of your code run when certain things happen, like a player typing in chat and when a player leaves the server.  
 They're analogous to gmod's [`hook`](https://wiki.facepunch.com/gmod/hook) system if you are familiar Garry's Mod Lua.
 
-## Why?
+## ❔ Why?
 If you're here because of your code giving you warnings about certain `runOn*` functions being deprecated, this is for you.  
 
 The [clk (trigger)](https://github.com/wiremod/wire/wiki/E2:-Triggers) system is the old way of handling "events" with `runOn*` and `*clk()` functions. It's being replaced due to being one of the most confusing and suboptimal things about the language.
 
 Events are closer to what real world programming languages do, are more efficient, and simpler to understand.
 
-## Syntax
+## 🔣 Syntax
 The syntax is pretty simple. They are similar to functions in how you declare them, but missing the return value type, and using `event` instead of `function`. *Note, however, that events are not functions. They are a compile time construct. You can't redeclare them or stop them, at least for now. Check a variable inside the event if you do not want code inside of it to run anymore.*
 
 ```golo
@@ -26,20 +26,17 @@ event keyPressed(Ply:entity, Key:string, Down:number, Bind:string) {
 
 Additionally, if you just begin to type `event ` and the name of the event, the editor will autocomplete the whole declaration for you!
 
-## How do they work?
+## 📚 How do they work?
 All events you write in the code are registered at compile time *once*. So you should nest them inside any `if` statement.  
 Once they are registered, every time the event fires, **only the code inside of the event will run**. You can think of them as functions you give to lua.
 
-## Timers
+## ⏲️ Timers
 
 If you've come here looking for a replacement for `interval(n)`, and `timer(sn)`, unfortunately, there is no replacement as of yet.  
 The plan is to add functions similar to Javascript's `setTimeout` and `setInterval` functions that take functions as parameters and call them.  
 E2 currently does not have functions as objects, so this will be done at a later point, likely soon after [#2555](/wiremod/wire/pull/2555) is finished.
 
-# Documentation
-They are not on the E2Helper, but you can read about the events here. The idea is that the autocomplete with parameters should be more than enough for in-game documentation.
-
-## List of Events
+# 📖 List of Events
 
 | Declaration                                                             | Replacing                                          |
 | ----------------------------------------------------------------------- | -------------------------------------------------  |
@@ -61,9 +58,9 @@ They are not on the E2Helper, but you can read about the events here. The idea i
 | `event playerEnteredVehicle(Player:entity, Vehicle:entity)`             | Nothing                                            |
 | `event playerUse(Player:entity, Entity:entity)`                         | Nothing                                            |
 
-## Examples
+# Examples
 
-### Using a prop
+## 📦 Using a prop
 
 ```golo
 event playerUse(Player:entity, Entity:entity) {
@@ -71,7 +68,7 @@ event playerUse(Player:entity, Entity:entity) {
 }
 ```
 
-### Chat Commands
+## 💬 Chat Commands
 
 ```golo
 @persist Owner:entity
