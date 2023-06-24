@@ -57,6 +57,7 @@ E2 currently does not have functions as objects, so this will be done at a later
 | `event playerLeftVehicle(Player:entity, Vehicle:entity)`                | Nothing                                            |
 | `event playerEnteredVehicle(Player:entity, Vehicle:entity)`             | Nothing                                            |
 | `event playerUse(Player:entity, Entity:entity)`                         | Nothing                                            |
+| `event entityDamage(Victim:entity, Damage:damage)`                      | Nothing                                            |
 
 # Examples
 
@@ -69,6 +70,7 @@ event playerUse(Player:entity, Entity:entity) {
 ```
 
 ## 💬 Chat Commands
+This chip shows basic use of the chat event for chat commands.
 
 ```golo
 @persist Owner:entity
@@ -90,3 +92,21 @@ event chat(Player:entity, Message:string, _:number) {
 }
 ```
 
+## 💣 Detecting Explosions
+This chip detects any explosion damage to the chip and keeps track of it, and destroys itself if it takes too much damage.
+
+```golo
+@persist Health:number
+Health = 1000
+
+event entityDamage(Victim:entity, Damage:damage) {
+    if (Victim == entity()) { # Check if damaged prop was the chip
+        if (Damage:isType(_DMG_BLAST)) { # Only check for blast damage
+            Health -= Damage:getAmount() # Subtract health by damage amount
+            if (Health <= 0) {
+                selfDestruct() # Destroy chip, out of health
+            }
+        }
+    }
+}
+```
