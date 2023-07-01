@@ -57,6 +57,7 @@ E2 currently does not have functions as objects, so this will be done at a later
 | `event playerLeftVehicle(Player:entity, Vehicle:entity)`                | Nothing                                            |
 | `event playerEnteredVehicle(Player:entity, Vehicle:entity)`             | Nothing                                            |
 | `event playerUse(Player:entity, Entity:entity)`                         | Nothing                                            |
+| `event egpHudConnect(Screen:wirelink, Player:entity, Connected:number)` | Nothing                                            |
 | `event entityDamage(Victim:entity, Damage:damage)`                      | Nothing                                            |
 
 # Examples
