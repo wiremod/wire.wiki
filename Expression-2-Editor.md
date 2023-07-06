@@ -27,6 +27,6 @@
 
 ## Credits
 
-Editor by: Syranide and Shandolum
-Tabs (and more) added by Divran
-Fixed for GMod13 By Ninja101
+Editor by: Syranide and Shandolum  
+Tabs (and more) added by Divran  
+Fixed for GMod13 By Ninja101  
