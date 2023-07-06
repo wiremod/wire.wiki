@@ -1,4 +1,5 @@
-## Shortcut Keys
+## Shortcuts
+
 | Shortcut           | Description                               |
 | ------------------ | ----------------------------------------- |
 | Ctrl+Space         | Validate (and move cursor to error)       |
@@ -23,3 +24,9 @@
 | Ctrl+Home          | Go to first line                          |
 | Ctrl+End           | Go to last line                           |
 | Ctrl+D             | Duplicate line                            |
+
+## Credits
+
+Editor by: Syranide and Shandolum
+Tabs (and more) added by Divran
+Fixed for GMod13 By Ninja101
