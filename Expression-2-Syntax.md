@@ -1,38 +1,126 @@
-Expression 2's syntax will take some time to get used to. It has similar syntax to [Typescript](https://www.typescriptlang.org), but blends elements from other languages like [C](https://en.wikipedia.org/wiki/C_(programming_language)). Expression 2 is it's own custom language.
+>  Expression 2 is its own custom language, its syntax will take some time to get used to. While it does have some syntax inspiration from languages like [C](https://en.wikipedia.org/wiki/C_(programming_language)) or [TypeScript](https://www.typescriptlang.org/) you shouldn't expect the syntax to work the same as those languages.
 
-In Expression 2 conditionals, numbers are considered false if they equal `0`. Otherwise, they are considered true.
-Functions and methods which conceptually return "true" or "false" return `1` and `0` respectively. 
+> Also since Expression 2 is its own language, github highlighted should be taken with a grain of salt. We try to swap in other language's syntax highlighting to help visually convey the concepts but your best course of action is to copy any example code and paste it into the ingame editor.
 
-## Table of Contents
-* [Variables](#Variables)
-* [Scopes (Conditionals)](#Scopes-Conditionals)
-* [Loops](#Loops)
-* [Preprocessor (new)](#Preprocessor)
-* [Functions (new)](#Functions)
-* [Include](#Include)
-* [Exception Handling (new)](#exception-handling-new)
-* [Events (new)](#Events-new)
-* [Operators](#Operators)
-* [Indexing](#Indexing)
+---
+<br>
 
-## Variables
-### Casing
-In Expression 2, all variables must start with a capital letter.
+| Table of Contents | Talks about... |
+| --- | --- |
+| [Directives & Preprocessing](#directives--preprocessing) | All Directives, Comments, `#ifdef` & related | 
+| [Variables](#variables) | Variables, Datatypes, `local`, Operators | 
+| [Scopes & Conditionals](#scopes--conditionals) | `if`, `elseif`, `else`, switch statements | 
+| [Loops](#loops) | `for`, `while`, `dowhile`, `foreach`, `continue` | 
+| [User Created Functions](#user-created-functions) | Basic Functions, Function Parameters, Variadic Parameters, Meta Functions, String Calling Functions | 
+| [Specialized functions \(misc\)](#specialized-functions-misc) | `#include`, Exception Handling, Events | 
+
+<br>
+
+# [Directives & Preprocessing](#directives-preprocessing)
+### Directives
+Directives are what explain what should be changed about the E2 at compile time.
+They Follow this format:
 ```golo
-variable = 5 # COMPILE ERROR! Must begin with a capital letter
-Variable = "test" # VALID
+@<NAME> <ARGS>
+
+# Where <ARGS> is usually a whitespace delimited list of variables and their types. Like so:
+@persist A:number B:string [C D E]:entity
 ```
-### Types
-There are 4 "base" types in E2. These are:
-* ``number`` - The number type. This also represents truthiness, **a "truthy" number being anything but 0**.
-* ``string`` - A simple string delimited by "". They can be multiline.
-* ``table`` - A typed table that can have arbitrary string and number keys. Essentially a ``Dictionary`` in most other languages.
-* ``array`` - A sequential list of items. Cannot contain other arrays or tables. Essentially a ``Vector`` or ``List`` in most other languages.
+<br>
 
-There are other types, but they are not essential for all uses (e.g. ``vector``)
-Unlike [dynamic programming languages](https://en.wikipedia.org/wiki/Dynamic_programming_language), E2 is [typed](https://en.wikipedia.org/wiki/Type_system#Static_typing), so you cannot set variables to different types.
+Here is a table for all Expression2 Directives
+| Directive | Use-case |
+| :---: | --- |
+| `@name` | Set the name of the chip that shows when hovering over it. Note this does not have to be the same as the filename. |
+| `@input` | This is where you will define sources of information your chip will take in. |
+| `@output` | This is the information your chip sends out to be used in other wire components. |
+| `@persist` | Any Variable placed after this directive will stay defined between multiple chip operations |
+| `@trigger` | The trigger directive can selectively enable or disable inputs from triggering executions. |
+| `@model` | Adding the path to a prop model after this directive will cause your chip model to display as that prop. |
+| `@strict` | This makes the E2 throw runtime errors whenever an internal error occurs. Not including this directive will make the E2 fail silently 
+| `@autoupdate` | Using `@autoupdate` will enable auto updating. What this means is that whenever you paste a duplication of an E2 with autoupdate enabled, the E2 will check your files for a new version of that E2 and upload it. |
+>Note regarding `@autoupdate`:
+>- Only works on saved E2s.
+>- Auto Updating is disabled by default and will only work if `@autoupdate` is specified.
+>- If you for some reason need to get an old version of your E2 from a dupe, you will have to temporarily change the name of your E2 so that the autoupdate feature doesn't find the file. Then it'll silently fail and leave you with the old code.
 
-```golo
+<br>
+
+### Comments
+- adding a `#` will comment out the rest of that line
+- Multiline comments can be started with `#[` and ended with `]#`
+
+```ruby
+print("Hello World!") # Prints Hello World!
+
+#[
+    The print function requires a string
+]#
+
+```
+
+<br>
+
+### PreProcessing
+The preprocessor commands `#ifdef`, `#ifndef`, and `#else` can be used to determine which code to execute based on whether a function exists or not.
+```C++
+#ifdef propSpawn(svan)
+   print("You have propcore!")
+#else
+    error("This E2 requires propcore!")
+#endif
+
+```
+Library creators can use the `#error` and `#warning` commands in combination with `#if(n)def` commands to generate compile-time errors or warnings. For instance:
+```C++
+#ifndef propSpawn(svan)
+    #error This chip cannot run without propcore! Enable the `propcore` extension!
+#endif
+
+#ifndef superCoolFunction()
+    #warning This E2 won't be as cool without superCoolFunction()
+#endif
+
+```
+
+<br>
+
+## [Variables](#variables)
+In Expression 2, every variable must begin with a capital letter.
+```ruby
+# COMPILE ERROR!
+varibleName = 1 
+
+#VALID
+VaribleName = 1
+```
+
+### DataTypes
+There are four fundamental types in Expression2, namely:
+*  `number` - represents numerical data and also truthiness, where any non-zero value is considered "truthy".
+*  `string` - represents a simple string enclosed in quotation marks. It can be multiline.
+*  `array` - represents a sequence of items and can't contain other arrays or tables. Similar to a `List` in other programming languages.
+*  `table` - represents a typed table that can have arbitrary string and numerical keys. Similar to a `Dictionary` in other programming languages.
+
+These four basic types are utilized in virtually every Expression2 script. The table below presents all of the types supported by Expression2.
+| Shorthand | Datatype      |
+| --------- | ------------- |
+| N         | Number        |
+| S         | String        |
+| R         | Array         |
+| T         | Table         |
+| V         | Vector        |
+| E         | Entity        |
+| A         | Angle         |
+| RD        | RangerData    |
+| B         | Bone          |
+| M2        | Matrix2       |
+| XWL       | Wirelink      |
+| C         | ComplexNumber |
+| Q         | Quaternion    |
+
+Unlike dynamic programming languages, Expression2 is a statically-typed language, meaning that variables cannot be assigned to different types.
+```ruby
 # COMPILE ERROR!
 Variable = 55
 Variable = "Fifty Five"
@@ -41,117 +129,192 @@ Variable = "Fifty Five"
 MyList = array(1, 2, 3, 4)
 MyList = array(5, 6, 7, 8)
 ```
-### ``local``
-You may define variables with the ``local`` keyword before it, like so:
-```golo
+
+### Locality
+Using the `local` keyword when declaring a variable confines it to the scope in which it is defined. For example:
+```ruby
 if (1) {
     local MyVar = 55
 }
-print(MyVar) # COMPILE ERROR! MyVar is only available inside the 'if' scope
+# COMPILE ERROR!
+print(MyVar)  # MyVar is only available inside the if scope
 ```
+<br>
+<br>
 
-``local`` keeps the variable inside of the scope it is located in.  
-For more about scopes, read the next section.
+## Operators
+Expression2 supports the following operators in the order of precedence (from highest to lowest priority):
+| Priority | Operator | Syntax | Description |
+| --- | --- | --- | --- |
+| 1 | Increment | `Var++` | Causes the Var to increase by 1 |
+| 1 | Decrement | `Var--` | Causes the Var to decrease by 1 |
+| 2 | Literals |  | Hardcoded numbers/strings |
+| 2 | Trigger | `~Input` | ... |
+| 2 | Delta | `$Var` | ... |
+| 2 | Connected Wires | `->InOut` | is `InOut` connect to the wire I/O? |
+| 3 | Parenthesis | `()` | can act as a function call or be used in math equations to control order of operations |
+| 3 | Function Calls | `function(Var)` | Calls said function with given `Var` |
+| 4 | Method Calls | `Var:method(...)` | calls the `method()` function on the given `Var` |
+| 4 | Indexing | `Var[Value,type]` | Will attempt to locate the provided `Value` with the provided `type` within the provided `Var` |
+| 5 | Unary positivation | `+Var` | Will make the attached `Var` positive |
+| 5 | Unary negation | `-Var` | will make the attached `Var` negative |
+| 5 | Logical NOT | `!Var` | if something returns true, attaching this operator will make it return false |
+| 6 | Exponentiation | `A ^ B` | Raised `A` to the power of `B` |
+| 7 | Multiplication | `A * B` | Multiplies `A` by `B` |
+| 7 | Division | `A / B` | Divides `A` by `B` |
+| 7 | Modulo | `A % B` | Returns the remainder of division |
+| 8 | Addition | `A + B` | Adds `A` and `B` |
+| 8 | Subtraction | `A - B` | Subtracts `A` and `B` |
+| 9 | Binary Left Shift | `A << B` | Equivalent to `A * (2^B)` |
+| 9 | Binary Right Shift | `A >> B` | Equivalent to `floor(A/(2^B))` |
+| 10 | Greater Than | `A > B` | if `A`'s value is more than `B` |
+| 10 | Less Than | `A < B` | if `A`'s value is less than `B` |
+| 10 | Greater Than or Equal to | `A >= B` | if `A`'s value is more than or equal to `B` |
+| 10 | Less Than or Equal to | `A <= B` | if `A`'s value is less than or equal to `B` |
+| 11 | Equals | `A == B` | if `A`'s value equals `B`'s value |
+| 11 | NOT Equals | `A != B` | if `A` doesn't equal the value of `B` |
+| 12 | Binary XOR | `A ^^ B` | ... |
+| 13 | Binary AND | `A && B` | Note that this is reversed with the "classical" `&` operator |
+| 14 | Binary OR | `A \|\| B` | Note that this is reversed with the "classical" `\|` operator |
+| 15 | Logical AND | `A & B` | Note that this is reversed with the "classical" `&&` operator |
+| 16 | Logical OR | `A \| B` | Note that this is reversed with the "classical" `\|\|` operator |
+| 17 | Ternary | `A ? B : C` and `A ?: B` | which is equivalent to `X ? X : Y` |
+| 18 | Assignment | `A = B` | The value of `A` now equals the value of `B` |
 
+It's important to note that some operators work with other types, such as vector arithmetic with `+`, `-`, `*`, and `/` (per-component), and string concatenation with `+` (although `format` or `concat` should be used for most concatenation operations).
 
-## Scopes (Conditionals)
-Scopes are what limit variables to exist only in a block of code (often delimited by curly braces ``{ <CODE_HERE> }``).
-The "global" scope is the topmost scope outside of any sort of blocks. This is where ``@persist``, ``@inputs`` and ``@outputs`` variables are stored (so they can be accessed anywhere in the code).
+<br>
+<br>
 
-### If Statement
-An ``if`` statement allows you to only run a block of code if a condition is met (variable passed is not 0)
-```ts
+## [Scopes & Conditionals](#scopes)
+Scopes restrict variables to a particular code block (usually enclosed by curly braces `{ <CODE HERE> }`). The highest level of scope outside of any blocks is called the "global" scope, where `@persist`, `@inputs`, and `@outputs` variables are stored, allowing them to be accessed from anywhere in the code.
+
+<br>
+
+### `if`
+An `if` statement executes a block of code only if a condition is met (i.e., the passed variable is non-zero).
+```ruby
 if (1) {
     print("This will run")
 }
 ```
 
-### Else if
-You can use ``elseif`` to chain conditions.
-```ts
+<br>
+
+### `elseif`
+By using `elseif`, you can chain conditions together.
+```ruby
 if (0) {
-    ...
+    print("never runs since 0 does not meet condition")
 } elseif (2) {
-    print("This will run since (0) does not meet conditions and (2) does.")
+    print("This will run since the first if statement failed AND this if statement passes ")
 }
 ```
-### Else
-To handle no conditions being met, use ``else``.
-```ts
+
+<br>
+
+### `else`
+`else` is used to handle cases where none of the conditions are met.
+```ruby
 if (0) {
     print("This will not run since (0) is not truthy")
 } else {
     print("This will always run")
 }
 ```
-### Switch Statement
-A ``switch`` statement is essentially just an ``if`` chain. It does have other features, such as [fallthrough](https://www.learncpp.com/cpp-tutorial/switch-fallthrough-and-scoping). This is where if you don't add the "break" under each case, it will run every case under it (even if the condition isn't met) until it finds a break or the end of the switch.
 
-Note: Avoid calling a function inside the `switch()` itself, as it would be called once for each condition until a match is found. Instead you should cache the result in a variable.
+<br>
 
-```ts
+### `Switch` Statements
+A switch statement is similar to an if chain and allows for "fallthrough" behavior. If you omit the break statement after each case, it will execute every case underneath it (even if the condition isn't met) until it finds a `break` or reaches the end of the switch block.
+
+>Note: It's important to avoid calling a function within the switch statement itself, as it will be called for each condition until a match is found. Instead, the result of the function should be cached in a variable beforehand.
+
+```C
 switch (Var) {
-    case 2, # if Var == 2
+    case 2,
         print("Var is 2")
     break
 
-    case 3, # elseif Var == 3
+    case 3,
         print("Var is 3")
     break
 
-    default, # else
+    default,
         print("Var is not 2 or 3")
 }
 ```
+<details>
+    <summary>Same example written with if statements</summary>
 
-## Loops
-Loops are special scopes that repeat themselves. They run at a certain condition, through each element of a list, and can exit/skip iterations.  
-There are many ways to loop something in Expression 2.
+```ruby
+if(Var == 2) {
+    print("Var is 2")
+} elseif(Var == 3) {
+    print("Var is 3")
+} else {
+    print("Var is not 2 or 3")
+}
+```
 
-### Traditional ``for`` range loop.
-This will call the code 5 times (1 - 5 inclusive) with an optional (step) parameter being the third number
-```golo
+</details>
+
+<br>
+<br>
+
+## [Loops](#loops)
+### `for`
+The `for` loop consists of three numbers: the first represents the current iteration count, the second represents the iteration count at which the loop should end, and the optional third number represents the increment value at each iteration.
+> Note: If you don't need to keep track of the iteration count in a for loop, you can omit the variable assignment and directly provide the starting value.
+```ruby
+#This will call the code 5 times (1 - 5 inclusive) with an optional (step) parameter being the third number
 for (I = 1, 5, 1) {
     ...
 }
 ```
 
-### Traditional ``while`` loop
-This will call the code in the block while the condition is met.
-```golo
-while (perf(80)) {
+<br>
+
+### `while`
+A while loop will execute the code within its block as long as the specified condition is true. It's important to note that while loops can be unstable without `perf()` included in the conditional statement.
+```ruby
+while (perf(80)){
     ...
 }
 ```
 
-### ``do while`` loop ([new](https://github.com/wiremod/wire/pull/2193))
-This loop is the same as a while loop, except it will run once, then check if the condition is met at the end, to see whether to exit the loop or repeat.
-```golo
+<br>
+
+### `dowhile`
+A `dowhile` loop is similar to a `while` loop, but it will always execute its block of code at least once. It checks the condition at the end of each iteration to determine whether to continue or exit the loop.
+```ruby
 do {
     ...
 } while (perf(80))
 ```
 
-### Loop through an array with ``foreach``
-You can loop through all the values of an array/table with foreach.
-```golo
+<br>
+
+### `foreach`
+The `foreach` loop allows you to iterate through all the values of an array or table.
+```ruby
 foreach(K, V:entity = findToArray()) {
     ...
 }
 ```
-
-### Loop through table with string keys
-You often will / should annotate the type of the keys to iterate through a table.  
-By default foreach on a table will iterate string keys. So if you want to iterate numbers, annotate with ``:number``
-```golo
+It's recommended to annotate the type of keys when iterating through a table using `foreach`. By default, `foreach` on a table will iterate through string keys. To iterate through number keys, annotate with `:number`.
+```ruby
 foreach(K:string, V:number = MyTable) {
-    ...
+    # K is the iteration count
+    # V is the current value the loop has found
 }
 ```
 
-### ``break`` the loop
-You can use the ``break`` keyword to exit a loop prematurely.
-```golo
+<br>
+
+### `break`
+The `break` keyword allows you to exit a loop prematurely.
+```ruby
 foreach(K, Ply:entity = players()) {
     if (Ply:distance(entity()) < 400) {
         break
@@ -159,95 +322,51 @@ foreach(K, Ply:entity = players()) {
     # Haven't found a player closer than 400 units yet
 }
 ```
-### Skip an element
-You can use ``continue`` to skip an execution of a loop.
-```golo
+
+<br>
+
+### `continue`
+The `continue` keyword allows you to skip a single iteration of a loop.
+```ruby
 for (I = 1, 5) {
-    if (I % 2 == 0) {continue} # Skip even numbers (You should use the for loop step parameter instead, though).
+    if (I % 2 == 0) {
+        continue  # Skip even numbers (You should use the for loop step parameter instead, though).
+    } 
 }
 ```
 
-## Preprocessor
-Expression 2 has a [preprocessor](https://en.wikipedia.org/wiki/Preprocessor) that allows you to write comments, and tell if functions from E2 Extensions exist at compile time to avoid errors.
+<br>
+<br>
 
-### Comments
-You can write single line comments. (Everything after a # will not run code)
-```golo
-print("Hello World!") # Prints out "Hello world"!
-```
+## [User Created Functions](#user)
+Functions help to improve code organization and readability by allowing you to break down code into reusable and modular components.
 
-And multiline comments (everything inside #[<HERE>]# will not be run)
-```golo
-#[
-    My hello world E2
-]#
-print("Hello World")
-```
-
-### Directives
-Directives are what explain what should be changed about the E2 at compile time.  
-They are in this format:
-```golo
-@<NAME> <ARGS>
-
-# Where <ARGS> is usually a whitespace delimited list of variables and their types. Like so:
-@persist A:number B:string [C D E]:entity
-```
-
-[**Read what each one does here**](Expression-2-Directives)
-
-### Checking if E2 functions exist
-You can use ``#ifdef``, ``#ifndef``, and ``#else`` preprocessor commands to define what code to run in case a function exists, or does not exist.  
-```golo
-#ifdef propSpawn(svan)
-   print("You have propcore!")
-#else
-    error("This E2 requires propcore!")
-#endif
-```
-or
-```golo
-#ifndef print(...)
-    error("E2 is broken..")
-#endif
-```
-
-### Misc ([new](https://github.com/wiremod/wire/pull/2443))
-Additionally, commands `#error` and `#warning` exist for you to give a compile time error or warning. This is intended for library creators, in conjunction with the `#if(n)def` commands. For example:
-```golo
-#ifndef propSpawn(svan)
-    #error This chip cannot run without propcore! Enable the `propcore` extension!
-#endif
-
-#ifndef superCoolFunction()
-    #warning This E2 won't be as cool without superCoolFunction()
-#endif
-```
-
-## Functions
-Functions are ways to organize your code-flow.
-
-### Basic function (No parameters, return value or meta-type)
-```ts
+### Basic function (No parameters, no returns, no meta-type)
+```js
 function helloWorld() {
     print("Hello world!")
 }
+
 helloWorld()
 ```
 
-### Parameters
-* Note parameters are by default numbers, unless you give a type like ``<NAME>:<TYPE>``
+<br>
 
-```ts
-function hello(Text: string) {
+### Basic function with parameters (No returns, no meta type)
+> Note that function parameters are assumed to be numbers by default, unless you specify a different data type using the format `<NAME>:<TYPE>`.
+```js
+function hello(Text:string) {
     print("Hello ", Text)
 }
+
 hello("World!")
 ```
 
-### Variadic Parameters ([new](https://github.com/wiremod/wire/pull/2344))
-You can use variadic parameters to be able to call functions as if wrapped by a table() or array() function.  
-```ts
+<br>
+
+#### Variadic Parameters
+Variadic parameters allow you to call a function with a varying amount of parameters. these are common names for functions where tables or arrays are passed as parameters.
+```js
 local MSG_PREFIX = array(vec(0, 172, 0), "[neat] ", vec(255))
 
 function void printMessage(...Args:array) {
@@ -257,33 +376,36 @@ function void printMessage(...Args:array) {
 printMessage("Cool! Here's a number: ", randint(1, 27), ".")
 ```
 
-### Meta-Functions
-Prints hello with the name of the entity
-The value from the <TYPE>: type is stored in a variable named "This".
-```ts
+<br>
+
+### Meta Functions (No Parameters, No Returns)
+A meta function takes a function as input, allowing the user to build upon the output of the input function.
+Establishing a Meta Function:
+```js
 function entity:hello() {
     print("Hello", This:name())
 }
-```
-Call them like so:
-```ts
+``` 
+Calling the Meta Function:
+```js
 entity():hello()
 ```
 
-### Returns
-You can return a value from your functions using the ``return`` keyword.  
-Note you need to explicitly say the type the function will return (Note the "number" between "function" and the function name (multiply))
-```ts
+<br>
+
+### function returns
+To return a value from a function, use the return keyword. Additionally, you must specify the return type of the function explicitly, such as `number` in the case of a function named "multiply".
+```js
 function number multiply(X, Y:number) {
    return X * Y
 }
 ```
 
-## String Calls
-You can call functions dynamically with string calls.  
-This is basically E2's version of delegates/lambdas until lambdas are implemented, and should be avoided at all costs as they are expensive and hacky.
+<br>
 
-```golo
+### Calling functions with strings
+Using string calls to dynamically call functions should be avoided due to their performance cost and hacky nature. However, this can serve as a substitute for "delegates" or "lambdas" from other languages until they are available.
+```ruby
 local F = "print"
 F("Hello world!") # Same as print("Hello world!")
 
@@ -291,48 +413,46 @@ local X = "health"
 local OwnerHealth = X(owner())[number] # Same as owner():health()
 ```
 
-## Include
+<br>
+<br>
 
-The ``#include`` syntax is similar to ``#include`` in C and C++. 
+## [Specialized functions \(misc\)](#special)
+### `#include`
+The `#include` syntax in E2 is similar to that of C and C++. When an `#include` statement is encountered, E2 will execute the code in the specified file. It's recommended to put the `#include` statement inside an `if(first())` statement, and note that despite its appearance, it is parsed like a normal statement and is not related to the preprocessor.
 
-Given a file, it will run the E2 code in that file at the ``#include``.  
-Note, since E2 runs the whole chip every execution, this should also be placed inside of an ``if (first())`` statement.
-
-**Note, despite looking like a preprocessor command, this has nothing to do with the preprocessor. It is parsed like a normal statement.**
-
-### Example
-```golo
-# main.txt
-if (first()) {
-    #include "mylibs/hololib" # <- leave .txt omitted
-
-    # Now you can use functions and global variables from the "hololib" file.
-    doStuff()
-}
-
-# mylibs/hololib.txt
+```ruby
+# example_lib.txt
 function doStuff() {
     print("Hello world!")
 }
 ```
 
+```ruby
+if (first()) {
+    #include "example_lib"
+    #^^ make sure not to include .txt ^^
 
-## Exception Handling ([new](https://github.com/wiremod/wire/pull/2174))
-Expression 2 does not often throw errors, instead, by default, it will often silently fail and return a default value on function calls. If you turn on ``@strict``, these will be thrown as proper runtime errors. To handle these, you need to use try & catch.
+    # Now you can use functions and global variables from the "example_lib" file.
+    doStuff()
+}
+```
 
-```golo
+### Exception Handling
+By default, Expression 2 does not often throw errors; instead, it will silently fail and return a default value on function calls. However, if you enable the `@strict` directive, these errors will be thrown as proper runtime errors. To handle them, you should use `try` and `catch` blocks.
+```ruby
 try { # < -- If an error occurs in this block, it will exit the block and call the catch {} block, passing the error message string.
     error("Unexpected error")
 } catch(E) { # < -- Can rename E to anything. It just stores the error message.
     assert(E == "Unexpected error")
 }
 ```
+However, it's important to note that this only covers errors that occur within Expression 2 and not internal Lua errors caused by E2 extensions.
 
-This statement allows you to catch runtime errors and handle them. Note this does NOT cover internal lua errors caused by E2 Extensions erroring.
 
-## Events ([new](https://github.com/wiremod/wire/pull/2452))
-Expression 2 inherited an awful "clk" system from E1, based on re-running the code and essentially checking a variable to see what caused it to run, in order to scope events. This has caused so much confusion and headaches, that I've created the `event` system in order to replace it.
-```golo
+### Events
+Expression 2 inherited a problematic "clk" system from E1, which involved re-running the code and checking a variable to determine what caused it to run, leading to confusion and headaches. To address this issue, the event system was created as a replacement.
+
+```ruby
 event chat(Ply:entity, Said:string, Team:number) {
     print(Ply, " just said ", Said)
 }
@@ -344,133 +464,9 @@ event keyPressed(Ply:entity, Key:string, Down:number, Bind:string) {
     }
 }
 ```
+> see all events on the [###Expression2 Events###]() page
 
-[You can find a list of currently supported events here.](https://github.com/wiremod/wire/wiki/Expression-2-Events)
+---
 
-## Operators
-
-E2 supports the following operators in the listed priority (**highest priority first**):  
-
-* Increment (`Var++`) / Decrement (`Var--`)
-* Literals (hardcoded numbers/strings) / Trigger (`~Input`) / Delta (`$Var`) / Connected wires (`->InOut`)
-* Parenthesis (`(...)`) / Function calls
-* Method calls (`Var:method(...)`) / Indexing (`Var[Index, type]`)
-* Unary positivation & negation (`(+Var)`, `(-Var)`, but **not** `Var+Var` ) / Logical NOT `!Var`
-* Exponentiation (`A ^ B`)
-* Multiplication (`A * B`) / Division (`A / B`) / Modulo (`A % B`, remainder of division)
-* Addition (`A + B`) / Subtraction (`A - B`)
-* Binary Left Shift (`A << B`, equivalent to `A * (2^B)`) / Binary Right Shift (`A >> B`, equivalent to `floor(A / (2^B))`)
-* Comparisons (`A > B`, `A < B`, `A >= B`, `A <= B`)
-* Equal (`A == B`) / Not Equal (`A != B`)
-* Binary XOR (`A ^^ B`)
-* **Binary** AND (`A && B`). Note that this is reversed with the "classical" `&` operator
-* **Binary** OR (`A || B`). Note that this is reversed with the "classical" `|` operator
-* **Logical** AND (`A & B`). Note that this is reversed with the "classical" `&&` operator
-* **Logical** OR (`A | B`). Note that this is reversed with the "classical" `||` operator
-* Ternary (`A ? B : C` and `X ?: Y`, which is equivalent to `X ? X : Y`)
-* Assignment (`A = B`) and some in-place arithmetic (`A += B`, `A -= B`, `A *= B`, `A /= B`)
-
-Note that many of the operators function for other types, ie vector arithmetic with `+-*/` (component-wise), concatenating strings with `+` (but you should prefer `format` or `concat` for most operations).
-
-Some of these operators are explained in more detail below:
-
-### Ternary
-You can think of ternary as an inline ``if``. You use it to assign or use different variables based on a condition
-```golo
-# Var is set to "Pick me", since 1 is truthy. Otherwise it'd be set to "Will never be picked :(".
-Var = 1 ? "Pick me" : "Will never be picked :("
-
-# You can also use :? if the second argument is used as a condition. In this case, "Pick me" is truthy, so it will be the value of Nullish.
-Nullish = "Pick me" :? "Will not be picked"
-```
-
-### Logical AND (``&``)
-This is not to be confused with binary AND, which E2 uses as ``&&``.
-```golo
-X = 1
-Y = 0
-if (X & Y) {
-    # This will not run, as both X and Y are not truthy (Y is 0).
-}
-```
-
-### Logical OR (``|``)
-This is not to be confused with binary OR, which E2 uses as ``||``.
-```golo
-X = 1
-Y = 0
-if (X | Y) {
-    # This will run, since X is truthy, and the OR needs either X or Y to be truthy.
-}
-```
-
-### Logical NOT (``!``)
-This will return a falsey value, if given a truthy value, and vice versa.
-```golo
-if (!0) {
-   # This will run, because the inverse of a falsy value is a truthy one.
-}
-```
-
-### Input Changed (``~``)
-**Must precede an @input variable**  
-Returns 1 if the current execution was caused by a change in the input variable. [See the E2 Triggers tutorial](https://github.com/wiremod/wire/wiki/E2:-Triggers)  
-**USE THIS INSTEAD OF changed()**
-```golo
-if (~Button) {
-    print("Button has changed to " + Button)
-}
-```
-
-### Delta Operator (``$``)
-**Must precede an @input or @output or @persist variable**  
-Returns the difference/delta of a variable between executions. [See the E2 Triggers tutorial](https://github.com/wiremod/wire/wiki/E2:-Triggers)  
-**USE THIS INSTEAD OF changed()**
-```golo
-local ScrollChange = $Scroll
-```
-
-### Input Wired / # of Outputs (``->``)
-**Must precede an @input or @output variable**  
-If used on an input, returns 1 if it's wired to something. If used on an output, returns the number of wires to the output.  
-**USE THIS INSTEAD OF changed()**
-```golo
-if (->Digiscreen & Digiscreen) {
-    print("Digital screen wired.")
-}
-```
-
-## Indexing
-
-### Index with type
-Get or Set the given index at a table-like object (array, table, gtable, etc).
-As E2 always needs to know the type of everything ahead of time, you need to provide a type when indexing an object that can contain different types (table, array, gtable):
-
-```golo
-local Index = 55
-Table[Index, string] = "Foo"
-assert("Foo" == Table[Index, string])
-# also works on wirelinks
-print(Wirelink["OutputName", number])
-Wirelink["InputName", number] = 123
-```
-
-### Index without type
-Some types can be indexed without type, because they always contain the same type, like strings (characters as strings) and vectors (coordinates as numbers). 
-
-```golo
-# Get the third character of a string (equivalent to String:index(3))
-print(String[3])
-
-# Get the z part of a vector, equivalent to Vector:z(),
-# :z() is more efficient, but there are some niche applications for indexing in this way.
-print(Vector[3])
-```
-
-### Highspeed Memory
-When indexing `wirelink` without type, you access the highspeed memory of that device, when available.
-```golo
-@inputs Digiscreen:wirelink
-# Set the color mode of a digital screen. This is equvialent to `Digiscreen:writeCell(1048569, 3)`
-Digiscreen[1048569] = 3
-```
+## See Also
+- [###Highspeed Indexing###]()
