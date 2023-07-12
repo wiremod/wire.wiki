@@ -59,6 +59,7 @@ E2 currently does not have functions as objects, so this will be done at a later
 | `event playerUse(Player:entity, Entity:entity)`                         | Nothing                                            |
 | `event egpHudConnect(Screen:wirelink, Player:entity, Connected:number)` | Nothing                                            |
 | `event entityDamage(Victim:entity, Damage:damage)`                      | Nothing                                            |
+| `event playerChangedTeam(Player:entity, OldTeam:number NewTeam:number)` | Nothing                                            |
 
 # Examples
 
