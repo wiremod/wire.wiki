@@ -464,7 +464,7 @@ event keyPressed(Ply:entity, Key:string, Down:number, Bind:string) {
     }
 }
 ```
-> see all events on the [###Expression2 Events###]() page
+> see all events on the [###Expression2 Events###](/wiremod/wire/wiki/Expression-2-Events) page
 
 ---
 
