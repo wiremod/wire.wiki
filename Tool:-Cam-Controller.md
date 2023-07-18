@@ -15,7 +15,7 @@
 | ----------------- | ----------------------------------------------------------------------------------------------------- |
 | ![N][N] Activated | Turns the Cam Controller on/off.                                                                      |
 | ![V][V] Direction | The direction of the camera. Either this or the Angle input can be used.                              |
-| ![A][A] Angle     | Integer value of number of instructions to execute per tick. Default 2000, Max 1,400,000.             |
+| ![A][A] Angle     | The direction of the camera. Either this or the Direction input can be used.                          |
 | ![V][V] Position  | The position of the camera.                                                                           |
 | ![N][N] Distance  | The radius of the orbit around Position when client side movement is enabled. If client side zooming is also enabled, this will be the minimum distance you can zoom in. |
 | ![E][E] Parent    | Parents the camera to the specified entity. This should almost always be used when you want to make the camera follow your contraption. |
