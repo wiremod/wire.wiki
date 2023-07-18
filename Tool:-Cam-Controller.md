@@ -76,7 +76,8 @@ With this option enabled, the client is able to zoom in and out using the scroll
 This does nothing if client side movement is not enabled.
 When this is enabled, the distance input will instead be the minimum distance the user can zoom in. They can still zoom out up to 16000 units.
 When this is enabled, the CamPos output will be inaccurate, because the server does not know how much the client has zoomed. The ranger output will also be inaccurate for the same reason.
-Auto un-clip
+
+### Auto un-clip
 When this option is enabled, the camera will automatically try to avoid clipping into walls.
 
 ### Draw player
