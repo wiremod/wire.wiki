@@ -34,12 +34,14 @@
 | ![XRD][XRD] Trace | Outputs all of the data from the ranger (the same one that outputs HitPos).                          |
 
 ## Unwanted Side Effects
-The camera is lagging behind and not keeping up with the position I want it to be at
+*The camera is lagging behind and not keeping up with the position I want it to be at*
+
 Are you trying to make the camera follow a contraption? If yes, stop spamming the position input. Instead, use the "Parent" input on the cam controller, and only set the position once if you can (if you must change the position, you still can, but try not to).
 
 So why does this happen? The reason is simple. When the cam controller was rewritten and made clientside, it was discovered that spamming the position input would cause the camera to spaz and jitter a lot, making it virtually impossible to see anything. To solve this, a smoothing effect was added. When not using the parent input, the smoothing is global, meaning every position change will cause the cam controller to glide to the new position. If you use the parent input, the smoothing effect will instead be local to the entity, meaning the camera will only glide when the position relative to the parent entity is changed.
 
-Trying to make a first person gunner in my contraption, but the aim is off
+*Trying to make a first person gunner in my contraption, but the aim is off*
+
 Anyone who has ever made a gunner on their tank or helicopter, etc, will have noticed that the gunner's eye angles will not align with what that person sees. To fix this:
 
 Check the hide player checkbox
