@@ -92,11 +92,11 @@ All these function return the **number of entities found**, see [below](#4-resul
 
 | Function | Parameters | Explaination | Lua backend|
 |-:|:-|:-|-:|
-|findByName|string Name | finds all entites with the given name | [ents.FindByName](http://wiki.garrysmod.com/page/ents/FindByName)
-|findByModel|string Model | finds all entites with the given model, supports `*` wildcards | [ents.FindByModel](http://wiki.garrysmod.com/page/ents/FindByModel)
-|findByClass|string Class | finds all entites with the given class, supports `*` wildcards | [ents.FindByClass](http://wiki.garrysmod.com/page/ents/FindByClass)
-|findInSphere|vector Center, number Radius| finds all entities with the radius around the center | [ents.findInSphere](http://wiki.garrysmod.com/page/ents/FindInSphere)
-|findInBox|vector min, vector max| finds all entities inside the world-axis aligned box (`min <= pos <= max` for X, Y and Z) | [ents.findInBox](http://wiki.garrysmod.com/page/ents/FindInBox)
+|findByName|string Name | finds all entites with the given name | [ents.FindByName](https://wiki.facepunch.com/gmod/ents.FindByName)
+|findByModel|string Model | finds all entites with the given model, supports `*` wildcards | [ents.FindByModel](https://wiki.facepunch.com/gmod/ents.FindByModel)
+|findByClass|string Class | finds all entites with the given class, supports `*` wildcards | [ents.FindByClass](https://wiki.facepunch.com/gmod/ents.FindByClass)
+|findInSphere|vector Center, number Radius| finds all entities with the radius around the center | [ents.findInSphere](https://wiki.facepunch.com/gmod/ents.FindInSphere)
+|findInBox|vector min, vector max| finds all entities inside the world-axis aligned box (`min <= pos <= max` for X, Y and Z) | [ents.findInBox](https://wiki.facepunch.com/gmod/ents.FindInBox)
 |findInCone|vector tip, vector direction, number length, number degree | See below | custom implementation
 
 `findInCone` is a complicated one, it finds all entities which are within a certain angle from the direction and within the length.  
