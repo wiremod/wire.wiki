@@ -1,8 +1,18 @@
-Here are some projects/guides made for Expression 2 by the community. Note that most of these are outdated and no longer reflect good E2 coding practices.
+Here are some projects/guides made for Expression 2 by the community.
 Feel free to add your own projects here.
 
 ## Guides
 If you make a guide related to E2, please feel free to add it to this list!
+
+### Wiki Guides
+- **[EGP](wiremod/wire/wiki/E2:-EGP)** - Examples on using EGPs
+- **[Find Functions](/wiremod/wire/wiki/E2:-Find-Functions)** - How to use the *find* extension
+- **[Ops](wiremod/wire/wiki/E2-Guide:-Ops)** - Understand the ops system
+- **[Physics](/wiremod/wire/wiki/E2:-Physics)** - Moving entities using vanilla E2
+
+### External Guides
+
+Note that most of these are outdated and no longer reflect good E2 coding practices.
 
 * [Expression 2 Guide](https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html)
 * [Expression 2 Examples](https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index3edb.html)
