@@ -5,9 +5,9 @@ Feel free to add your own projects here.
 If you make a guide related to E2, please feel free to add it to this list!
 
 ### Wiki Guides
-- **[EGP](wiremod/wire/wiki/E2:-EGP)** - Examples on using EGPs
+- **[EGP](/wiremod/wire/wiki/E2:-EGP)** - Examples on using EGPs
 - **[Find Functions](/wiremod/wire/wiki/E2:-Find-Functions)** - How to use the *find* extension
-- **[Ops](wiremod/wire/wiki/E2-Guide:-Ops)** - Understand the ops system
+- **[Ops](/wiremod/wire/wiki/E2-Guide:-Ops)** - Understand the ops system
 - **[Physics](/wiremod/wire/wiki/E2:-Physics)** - Moving entities using vanilla E2
 
 ### External Guides
