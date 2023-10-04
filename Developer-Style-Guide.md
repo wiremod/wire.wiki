@@ -5,7 +5,7 @@ In general, just fix any lints that appear from glualint in your PR.
 ## 🔤 Casing
 
 * Constants should be in `SCREAMING_SNAKE_CASE`
-* Locals should be in `camelCase`
+* Locals should be in `camelCase` or *preferably* `snake_case`
 * Globals should be in `PascalCase`
 * Files should be in `snake_case.lua`
 
