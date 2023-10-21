@@ -49,13 +49,13 @@ if(first()){
 }
 ...
   # Example checking of whitelist
-  if(Whitelist[Target:steamID(), number]){
+  if(Whitelist:exists(Target:steamID())){
     print("Target on Whitelist")
   }
 ...
   # Example of adding players by name (removing works similar, just set it to 0 if its on the list)
   local Target = findPlayerByName( Input )
-  if(Whitelist[Target:steamID(), number]){
+  if(Whitelist:exists(Target:steamID())){
     print("Already on whitelist")
   }
   else{
