@@ -1,7 +1,7 @@
 ## What are ops?
 *Ops* are E2's main method of limiting its performance cost. Every single action in E2 is assigned an op cost, ranging from fractions to hundreds. Ops provide a simple way to track performance in a way that is the same for every user: as long as you stay under the quota, your E2 chip will run on every server you visit. When you reach the *op quota*, the maximum limit of ops you can have at any moment, your chip will halt and error. *Generally speaking*, a chip with a lower op cost is more efficient than a chip with a higher op cost.
 
-<!-- > [!NOTE] -->
+> [!NOTE]
 > Op costs are subject to change. Some op costs do not reflect the performance of functions accurately.
 
 <!-- This paragraph needs work. -->
