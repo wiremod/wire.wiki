@@ -5,7 +5,7 @@
 Wiremod is an addon that was created by Erkle, and is now maintained by [the Wire Team](https://github.com/wiremod). This addon allows the user to spawn gates, sensors, inputs and outputs and wire them together into working, computer-like contraptions in Garry's Mod. The gates are connected with wires, which are beams that act as a medium to carry the output from one wired entity to an input on another.
 
 ## 📖 How do I learn about wiremod?
-Use the sidebar to learn about Tools provided by Wiremod, such as Gates and Expression 2. If you need any specific help, [you can ask on the discord](https://discord.gg/H8UKY3Y). [There are also some community-made tutorials here](https://github.com/wiremod/wire/wiki/Tutorials), granted they may be outdated.
+Use the sidebar to learn about Tools provided by Wiremod, such as Gates and Expression 2. If you need any specific help, [you can ask on the discord](https://discord.gg/H8UKY3Y). [There are also some community-made tutorials here](/wiremod/wire/wiki/Expression-2-Guides-&-Tooling), granted they may be outdated.
 
 ## ⬇️ Installation
 You can either get wiremod and advdupe from the workshop, or from GitHub if you're interested in getting the latest features faster.
