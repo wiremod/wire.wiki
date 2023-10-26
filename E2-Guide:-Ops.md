@@ -4,8 +4,8 @@
 > [!NOTE]
 > Op costs are subject to change. Some op costs do not reflect the performance of functions accurately.
 
-<!-- This paragraph needs work. -->
-There are three op quotas used by E2; soft quota, hard quota, and tick quota. <!--Soft quota is measured as a smoothed maximum amount of ops over an indefinite period of time. Hard quota is the absolute maximum number of ops you can use at an execution. Tick quota is the maximum number of ops you can use over a single tick.--> For the most part, the differences of these quotas isn't very significant to know as you'll mostly only be working around the soft quota.
+<!-- This paragraph needs work.  If this information is inaccurate, please fix it and let me know! -->
+There are three op quotas used by E2; soft quota, hard quota, and tick quota. Soft quota is measured as a smoothed amount of ops over an indefinite period of time. Hard quota is similar to soft quota, but over a greater period of time. Tick quota is the maximum number of ops you can use over a single tick. For the most part, the differences of these quotas aren't very significant to know as you'll mostly only be working around the soft quota and tick quota. By default, quotas are `10,000`, `100,000`, and `25,000` for soft, hard, and tick quota respectively.
 
 ### Why ops?
 Ops have been decided as the simplest and most efficient solution to ensure players don't crash servers with expensive E2 chips. The main benefits of ops are that they are consistent, so two servers with similar quotas can run the same chips, and that they are lightweight, being only a number that's incremented as opposed to CPU time benchmarking which varies greatly depending on outside factors. Additionally, ops provide a built-in method to openly discourage using certain functions, such as deprecated or inefficient functions.
