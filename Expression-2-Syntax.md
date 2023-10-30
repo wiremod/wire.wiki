@@ -39,7 +39,8 @@ Here is a table for all Expression2 Directives
 | `@model` | Adding the path to a prop model after this directive will cause your chip model to display as that prop. |
 | `@strict` | This makes the E2 throw runtime errors whenever an internal error occurs. Not including this directive will make the E2 fail silently 
 | `@autoupdate` | Using `@autoupdate` will enable auto updating. What this means is that whenever you paste a duplication of an E2 with autoupdate enabled, the E2 will check your files for a new version of that E2 and upload it. |
->Note regarding `@autoupdate`:
+> [!IMPORTANT]
+> Regarding `@autoupdate`:
 >- Only works on saved E2s.
 >- Auto Updating is disabled by default and will only work if `@autoupdate` is specified.
 >- If you for some reason need to get an old version of your E2 from a dupe, you will have to temporarily change the name of your E2 so that the autoupdate feature doesn't find the file. Then it'll silently fail and leave you with the old code.
@@ -97,7 +98,7 @@ VaribleName = 1
 
 ### DataTypes
 There are four fundamental types in Expression2, namely:
-*  `number` - represents numerical data and also truthiness, where any non-zero value is considered "truthy".
+*  `number` - represents numerical data and also truthiness, where any non-zero value is considered "truthy" *(see [Scopes & Conditionals](#scopes--conditionals))*.
 *  `string` - represents a simple string enclosed in quotation marks. It can be multiline.
 *  `array` - represents a sequence of items and can't contain other arrays or tables. Similar to a `List` in other programming languages.
 *  `table` - represents a typed table that can have arbitrary string and numerical keys. Similar to a `Dictionary` in other programming languages.
@@ -149,8 +150,8 @@ Expression2 supports the following operators in the order of precedence (from hi
 | 1 | Increment | `Var++` | Causes the Var to increase by 1 |
 | 1 | Decrement | `Var--` | Causes the Var to decrease by 1 |
 | 2 | Literals |  | Hardcoded numbers/strings |
-| 2 | Trigger | `~Input` | ... |
-| 2 | Delta | `$Var` | ... |
+| 2 | Trigger | `~Input` | Outputs `1` if the following input caused the current execution |
+| 2 | Delta | `$Var` | Outputs the change in `Var` since the last call of `$Var` |
 | 2 | Connected Wires | `->InOut` | is `InOut` connect to the wire I/O? |
 | 3 | Parenthesis | `()` | can act as a function call or be used in math equations to control order of operations |
 | 3 | Function Calls | `function(Var)` | Calls said function with given `Var` |
@@ -178,16 +179,38 @@ Expression2 supports the following operators in the order of precedence (from hi
 | 14 | Binary OR | `A \|\| B` | Note that this is reversed with the "classical" `\|` operator |
 | 15 | Logical AND | `A & B` | Note that this is reversed with the "classical" `&&` operator |
 | 16 | Logical OR | `A \| B` | Note that this is reversed with the "classical" `\|\|` operator |
-| 17 | Ternary | `A ? B : C` and `A ?: B` | which is equivalent to `X ? X : Y` |
+| 17 | Ternary Conditional | `A ? B : C` | Evaluates to `B` if `A` is truthy, otherwise `C` |
+| 17 | Binary Conditional | `A ?: B` | Equivalent to `A : A ? B` |
 | 18 | Assignment | `A = B` | The value of `A` now equals the value of `B` |
+
+Number literals can be created in binary or hexadecimal by prefixing the number with `0b` for binary or `0x` for hexadecimal.
+```ruby
+print(0b10) # prints "2"
+print(0x16) # prints "24"
+```
+
+<!-- uncomment when ready
+Hexadecimal and unicode can be used in string literals using `\xXX` and `\u{XXXXXX}` where `\u` requires between 1 and 6 hexadecimal characters less than `10fff`.
+```ruby
+print("\x48\x65\x6c\x6c\x6f\x2c\x20\x57\x6f\x72\x6c\x64\x21") # prints "Hello, World!"
+print("\u{2615}") # prints "☕"
+```
+-->
 
 It's important to note that some operators work with other types, such as vector arithmetic with `+`, `-`, `*`, and `/` (per-component), and string concatenation with `+` (although `format` or `concat` should be used for most concatenation operations).
 
 <br>
 <br>
 
-## [Scopes & Conditionals](#scopes)
+## Scopes & Conditionals
 Scopes restrict variables to a particular code block (usually enclosed by curly braces `{ <CODE HERE> }`). The highest level of scope outside of any blocks is called the "global" scope, where `@persist`, `@inputs`, and `@outputs` variables are stored, allowing them to be accessed from anywhere in the code.
+
+> [!Important]
+> E2 does not use typical booleans, and instead uses *truthiness* (or [*truth value*](https://en.wikipedia.org/wiki/Truth_value#Computing)). In place of booleans, most E2 expressions use `0` to represent *falsiness* and `1` or non-zero to represent *truthiness*.
+>
+> However, you're not limited to using numbers. Every built-in type in E2 has a truth value test to it, which determines an object's truthiness. For example, the string `""` is falsy while `"0"` is truthy. Empty arrays and tables are falsy while filled ones are truthy.
+>
+> Generally, you can expect that for any type, it's falsy value is its default, uninitialized value, also called a *zero* value.
 
 <br>
 
