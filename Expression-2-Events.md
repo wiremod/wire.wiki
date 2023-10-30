@@ -76,14 +76,14 @@ event playerUse(Player:entity, Entity:entity) {
 ## 💬 Chat Commands
 This chip shows basic use of the chat event for chat commands.
 
-```golo
+```jsx
 @persist Owner:entity
 Owner = owner()
 
 event chat(Player:entity, Message:string, _:number) {
-    if (Player == Owner & Message:sub(1, 1) == "!") {
-        local Rest = Message:sub(2)
-        local Arguments = Rest:explode(" ")
+    if (Player == Owner & Message[1] == "!") {
+        const Rest = Message:sub(2)
+        const Arguments = Rest:explode(" ")
         
         switch (Arguments[1, string]) {
             case "ping",
