@@ -186,7 +186,7 @@ Expression2 supports the following operators in the order of precedence (from hi
 Number literals can be created in binary or hexadecimal by prefixing the number with `0b` for binary or `0x` for hexadecimal.
 ```ruby
 print(0b10) # prints "2"
-print(0x16) # prints "24"
+print(0x16) # prints "22"
 ```
 
 <!-- uncomment when ready
