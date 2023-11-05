@@ -86,7 +86,9 @@ event fileLoaded(Path:string, Data:string) {
 > [!WARNING]
 > The examples here *will* write files to your `e2files` directory. Make sure you're not overwriting anything important before trying these!
 
-You can queue multiple file operations at once and they will be processed sequentially. By default, you can queue 5 operations of loading, writing, and listing each. Exceeding the limit will throw a runtime error. To demonstrate the queue, let's try creating a lot of files, listing them, and then opening them all. We'll start by programmatically all the files in a directory for this example. We'll name the files as `manyfiles/<number>.txt` and contain a simple generic message. We'll also use `fileCanWrite` to see if we can still write files, and break early if we can't. Lastly, we'll also call to list all the files in that directory. Note the persist that will be utilized later.
+You can queue multiple file operations at once and they will be processed sequentially. By default, you can queue 5 operations of loading, writing, and listing each. Exceeding the limit will throw a runtime error. To demonstrate the queue, let's try creating a lot of files, listing them, and then opening them all.
+
+We'll start by programmatically creating all the files in a directory for this example. We'll name the files as `manyfiles/<number>.txt` and contain a simple generic message. We'll also use `fileCanWrite` to see if we can still write files, and break early if we can't.
 
 ```ruby
 @name File Queues
