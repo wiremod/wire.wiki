@@ -22,9 +22,6 @@ Files can fail to load, create, or otherwise fail if these rules are not followe
 3. Files must be under the size limit (default 300KiB)
 
 ## Basic File Operations
-> [!IMPORTANT]
-> These examples contain E2 functions that are only available on the Github release currently
-
 > [!WARNING]
 > The examples here *will* write files to your `e2files` directory. Make sure you're not overwriting anything important before trying these!
 
