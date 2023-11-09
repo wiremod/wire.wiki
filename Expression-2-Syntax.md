@@ -189,13 +189,15 @@ print(0b10) # prints "2"
 print(0x16) # prints "22"
 ```
 
-<!-- uncomment when ready
 Hexadecimal and unicode can be used in string literals using `\xXX` and `\u{XXXXXX}` where `\u` requires between 1 and 6 hexadecimal characters less than `10fff`.
 ```ruby
 print("\x48\x65\x6c\x6c\x6f\x2c\x20\x57\x6f\x72\x6c\x64\x21") # prints "Hello, World!"
 print("\u{2615}") # prints "☕"
 ```
--->
+
+
+> [!IMPORTANT]
+> Unicode and hexadecimal escapes are only available on the Canary release currently.
 
 It's important to note that some operators work with other types, such as vector arithmetic with `+`, `-`, `*`, and `/` (per-component), and string concatenation with `+` (although `format` or `concat` should be used for most concatenation operations).
 
