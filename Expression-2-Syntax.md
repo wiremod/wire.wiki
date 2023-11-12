@@ -467,7 +467,7 @@ By default, Expression 2 does not often throw errors; instead, it will silently 
 ```ruby
 try { # < -- If an error occurs in this block, it will exit the block and call the catch {} block, passing the error message string.
     error("Unexpected error")
-} catch(E) { # < -- Can rename E to anything. It just stores the error message.
+} catch(E:string) { # < -- Can rename E to anything. It just stores the error message.
     assert(E == "Unexpected error")
 }
 ```
