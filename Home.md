@@ -8,11 +8,13 @@ Wiremod is an addon that was created by Erkle, and is now maintained by [the Wir
 Use the sidebar to learn about Tools provided by Wiremod, such as Gates and Expression 2. If you need any specific help, [you can ask on the discord](https://discord.gg/H8UKY3Y). [There are also some community-made tutorials here](/wiremod/wire/wiki/Expression-2-Guides-&-Tooling), granted they may be outdated.
 
 ## ⬇️ Installation
-You can either get wiremod and advdupe from the workshop, or from GitHub if you're interested in getting the latest features faster.
+Subscribe on the steam workshop or clone the repository from github.  
+**Canary** version is synced to GitHub and will get the latest updates immediately.
 
-| Addon | Workshop | Github |
+| Addon | Workshop | GitHub |
 |  ---  |   ---    |   ---  |
-|**Wiremod**| [![Wiremod](https://img.shields.io/steam/subscriptions/160250458?logo=steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=160250458) | https://github.com/wiremod/wire |
+|**Wiremod** (Stable) | [![Wiremod](https://img.shields.io/steam/subscriptions/160250458?logo=steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=160250458) | https://github.com/wiremod/wire |
+|**Wiremod** (Canary) | [![Wiremod Canary](https://img.shields.io/steam/subscriptions/3066780663?logo=steam&color=orange)](https://steamcommunity.com/sharedfiles/filedetails/?id=3066780663) | https://github.com/wiremod/wire |
 |**AdvDupe2**| [![AdvDupe2](https://img.shields.io/steam/subscriptions/773402917?logo=steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=773402917)| https://github.com/wiremod/advdupe2 |
 |**Wire Extras**| None yet | https://github.com/wiremod/wire-extras |
 
