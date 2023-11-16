@@ -8,7 +8,7 @@
 | Table of Contents | Talks about... |
 | --- | --- |
 | [Directives & Preprocessing](#directives--preprocessing) | All Directives, Comments, `#ifdef` & related | 
-| [Variables](#variables) | Variables, Datatypes, `local`, Operators | 
+| [Variables](#variables) | Variables, Datatypes, `let/local/const`, Operators | 
 | [Scopes & Conditionals](#scopes--conditionals) | `if`, `elseif`, `else`, switch statements | 
 | [Loops](#loops) | `for`, `while`, `dowhile`, `foreach`, `continue` | 
 | [User Created Functions](#user-created-functions) | Basic Functions, Function Parameters, Variadic Parameters, Meta Functions, String Calling Functions | 
@@ -131,15 +131,34 @@ MyList = array(1, 2, 3, 4)
 MyList = array(5, 6, 7, 8)
 ```
 
-### Locality
-Using the `local` keyword when declaring a variable confines it to the scope in which it is defined. For example:
-```ruby
+### Scoping Variables
+So far we've talked about global variables, but if you want to create a variable only accessible inside the current scope, use the `let` keyword.
+
+> [!NOTE]
+> `let` is a new keyword replacing `local`  
+> There's no difference between the two at this moment, but `let` reserves the right to make potentially necessary breaking changes.  
+> So if you see `local` in code, it just means `let`.
+
+```golo
 if (1) {
-    local MyVar = 55
+    let MyVar = 55
 }
-# COMPILE ERROR!
-print(MyVar)  # MyVar is only available inside the if scope
+print(MyVar)
 ```
+
+> [!CAUTION]
+> **ERROR**: Undefined variable (MyVar)
+
+#### Constant Variables
+If you don't plan on modifying the variable, you can define it as `const`.
+```ts
+const X = "Hi!"
+X = "Hello!"
+```
+
+> [!CAUTION]
+> **ERROR**: Cannot redeclare constant variable
+
 <br>
 <br>
 
@@ -255,15 +274,15 @@ A switch statement is similar to an if chain and allows for "fallthrough" behavi
 
 >Note: It's important to avoid calling a function within the switch statement itself, as it will be called for each condition until a match is found. Instead, the result of the function should be cached in a variable beforehand.
 
-```C
+```haxe
 switch (Var) {
     case 2,
         print("Var is 2")
-    break
+        break
 
     case 3,
         print("Var is 3")
-    break
+        break
 
     default,
         print("Var is not 2 or 3")
@@ -322,17 +341,16 @@ do {
 
 ### `foreach`
 The `foreach` loop allows you to iterate through all the values of an array or table.
-```ruby
-foreach(K, V:entity = findToArray()) {
+```csharp
+foreach(Key:number, Value:entity = findToArray()) {
     ...
 }
 ```
+
 It's recommended to annotate the type of keys when iterating through a table using `foreach`. By default, `foreach` on a table will iterate through string keys. To iterate through number keys, annotate with `:number`.
-```ruby
-foreach(K:string, V:number = MyTable) {
-    # K is the iteration count
-    # V is the current value the loop has found
-}
+
+```csharp
+foreach(Key:string, Value:number = MyTable) {}
 ```
 
 <br>
@@ -390,12 +408,13 @@ hello("World!")
 <br>
 
 #### Variadic Parameters
-Variadic parameters allow you to call a function with a varying amount of parameters. these are common names for functions where tables or arrays are passed as parameters.
-```js
-local MSG_PREFIX = array(vec(0, 172, 0), "[neat] ", vec(255))
+Variadic parameters allow you to call a function with a varying amount of parameters.  
+This is essentially just a function that takes an array, but it allows you to pass the arguments to the function directly rather than needing to wrap the arguments in an `array()`
 
-function void printMessage(...Args:array) {
-	printColor(MSG_PREFIX:add(Args))
+```ruby
+# This function calls printColor with a prefix `[neat] `.
+function printMessage(...Args:array) {
+	printColor(  array(vec(0, 172, 0), "[neat] ", vec(255)):add(Args) )
 }
 
 printMessage("Cool! Here's a number: ", randint(1, 27), ".")
@@ -430,13 +449,17 @@ function number multiply(X, Y:number) {
 
 ### Calling functions with strings
 Using string calls to dynamically call functions should be avoided due to their performance cost and hacky nature. However, this can serve as a substitute for "delegates" or "lambdas" from other languages until they are available.
-```ruby
-local F = "print"
+```golo
+let F = "print"
 F("Hello world!") # Same as print("Hello world!")
 
-local X = "health"
-local OwnerHealth = X(owner())[number] # Same as owner():health()
+let X = "health"
+let OwnerHealth = X(owner())[number] # Same as owner():health()
 ```
+
+> [!WARNING]
+> These are deprecated and have been superceded by lambdas.
+> Using them will error on `@strict` in the future.
 
 <br>
 <br>
@@ -464,7 +487,7 @@ if (first()) {
 
 ### Exception Handling
 By default, Expression 2 does not often throw errors; instead, it will silently fail and return a default value on function calls. However, if you enable the `@strict` directive, these errors will be thrown as proper runtime errors. To handle them, you should use `try` and `catch` blocks.
-```ruby
+```golo
 try { # < -- If an error occurs in this block, it will exit the block and call the catch {} block, passing the error message string.
     error("Unexpected error")
 } catch(E:string) { # < -- Can rename E to anything. It just stores the error message.
@@ -477,7 +500,7 @@ However, it's important to note that this only covers errors that occur within E
 ### Events
 Expression 2 inherited a problematic "clk" system from E1, which involved re-running the code and checking a variable to determine what caused it to run, leading to confusion and headaches. To address this issue, the event system was created as a replacement.
 
-```ruby
+```golo
 event chat(Ply:entity, Said:string, Team:number) {
     print(Ply, " just said ", Said)
 }
