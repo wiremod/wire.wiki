@@ -468,7 +468,7 @@ let OwnerHealth = X(owner())[number] # Same as owner():health()
 ### `#include`
 The `#include` syntax in E2 is similar to that of C and C++. When an `#include` statement is encountered, E2 will execute the code in the specified file. It's recommended to put the `#include` statement inside an `if(first())` statement, and note that despite its appearance, it is parsed like a normal statement and is not related to the preprocessor.
 
-```ruby
+```golo
 # example_lib.txt
 function doStuff() {
     print("Hello world!")
