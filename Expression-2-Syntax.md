@@ -498,7 +498,7 @@ let Wrapped = Wrapper(function() { # Create and pass a function literal
 
 Wrapped() # Prints "Wrapped!" and "Hello, World!"
 ```
-
+*See also: [E2 Guide: Lambdas](/wiremod/wire/wiki/E2-Guide:-Lambdas)*
 ### Calling functions with strings
 > [!WARNING]
 > String calling is deprecated and will not be supported in the future. Look above to [Lambda Functions](#lambda-functions) to use the replacement.
