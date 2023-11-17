@@ -38,6 +38,8 @@ In our example we quickly see `count`, which is used as `Size = Array:count()`.
 Note: When searching for multiple inputs, try different orders and `:` placement.
 
 # Wiremod Wiki
+*Main article: [Guides & Tooling: Wiki Guides](/wiremod/wire/wiki/Expression-2-Guides-&-Tooling#guides)*
+
 In addition to the dump of availiable functions (see the footer), this wiki contains quite a few Example, Tutorials and Info pages. Maybe someday there will be a nice Overview page...
 
 
