@@ -24,6 +24,7 @@
 | Ctrl+Home          | Go to first line                          |
 | Ctrl+End           | Go to last line                           |
 | Ctrl+D             | Duplicate line                            |
+| Ctrl+Backspace     | Remove previous word                      |
 
 ## Credits
 
