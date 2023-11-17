@@ -133,6 +133,18 @@ MyList = array(1, 2, 3, 4)
 MyList = array(5, 6, 7, 8)
 ```
 
+Number literals can be created in binary or hexadecimal by prefixing the number with `0b` for binary or `0x` for hexadecimal.
+```ruby
+print(0b10) # prints "2"
+print(0x16) # prints "22"
+```
+
+Hexadecimal and unicode can be used in string literals using `\xXX` and `\u{XXXXXX}` where `\u` requires between 1 and 6 hexadecimal characters less than `10ffff`.
+```ruby
+print("\x48\x65\x6c\x6c\x6f\x2c\x20\x57\x6f\x72\x6c\x64\x21") # prints "Hello, World!"
+print("\u{2615}") # prints "☕"
+```
+
 ### Scoping Variables
 So far we've talked about global variables, but if you want to create a variable only accessible inside the current scope, use the `let` keyword.
 
@@ -203,18 +215,6 @@ Expression2 supports the following operators in the order of precedence (from hi
 | 17 | Ternary Conditional | `A ? B : C` | Evaluates to `B` if `A` is truthy, otherwise `C` |
 | 17 | Binary Conditional | `A ?: B` | Equivalent to `A : A ? B` |
 | 18 | Assignment | `A = B` | The value of `A` now equals the value of `B` |
-
-Number literals can be created in binary or hexadecimal by prefixing the number with `0b` for binary or `0x` for hexadecimal.
-```ruby
-print(0b10) # prints "2"
-print(0x16) # prints "22"
-```
-
-Hexadecimal and unicode can be used in string literals using `\xXX` and `\u{XXXXXX}` where `\u` requires between 1 and 6 hexadecimal characters less than `10ffff`.
-```ruby
-print("\x48\x65\x6c\x6c\x6f\x2c\x20\x57\x6f\x72\x6c\x64\x21") # prints "Hello, World!"
-print("\u{2615}") # prints "☕"
-```
 
 It's important to note that some operators work with other types, such as vector arithmetic with `+`, `-`, `*`, and `/` (per-component), and string concatenation with `+` (although `format` or `concat` should be used for most concatenation operations).
 
