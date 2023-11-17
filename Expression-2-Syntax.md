@@ -427,7 +427,7 @@ function printMessage(...Args:array) {
 
 printMessage("Cool! Here's a number: ", randint(1, 27), ".")
 ```
-You can also define the variadic parameter as a table, which allows you to use arrays and tables in the function call
+You can also define the variadic parameter as a table, which allows you to use arrays and tables in the function call.
 ```ruby
 # Sums all arrays together
 function number arraySum(...Args:table) {
@@ -453,7 +453,10 @@ function entity:hello() {
 owner():hello() # Prints "Hello " followed by your username
 ``` 
 
-### Lambda functions
+### Lambda Functions
+> [!IMPORTANT]
+> This section contains features that are currently only available on the Github and Canary branch.
+
 Lambdas are functions that can be stored in variables, also known as [first-class functions](https://en.wikipedia.org/wiki/First-class_function). For simplicity, you should use [normal functions](#basic-functions) when you don't need the flexibility of lambdas.
 
 Lambdas are quite simple to use. Its syntax is similar to creating a function, and you call a lambda similarly to a normal function.
@@ -481,7 +484,7 @@ print(GetRun()) # ERROR! GetRun is assumed to return void here
 
 Lambdas work just like any other type, so you can pass them to functions and return them. You can also define a lambda without storing them and pass them directly (known as a *function literal*).
 
-```ts
+```golo
 let Wrapper = function(Func:function) {
     return function() { # Create and return function literal
         print("Wrapped!")
