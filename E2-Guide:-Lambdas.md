@@ -1,4 +1,4 @@
-This articles covers advanced usage of *lambdas*, E2's function objects. If you haven't already seen [basic usage in the syntax guide](/wiremod/wire/wiki/Expression-2-Syntax#lambda-functions), you should do so before trying.
+This articles covers advanced usage of *lambdas*, E2's function objects. If you haven't already seen [basic usage in the syntax guide](/wiremod/wire/wiki/Expression-2-Syntax#lambda-functions), you should do so before reading ahead.
 
 - 🔰 [Chat Command Look-Up Table](#chat-command-look-up-table)
 - 🟨 [Closures](#closures)
