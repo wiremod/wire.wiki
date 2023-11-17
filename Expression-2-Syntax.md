@@ -11,7 +11,7 @@
 | [Variables](#variables) | Variables, Datatypes, `let/local/const`, Operators | 
 | [Scopes & Conditionals](#scopes--conditionals) | `if`, `elseif`, `else`, switch statements | 
 | [Loops](#loops) | `for`, `while`, `dowhile`, `foreach`, `continue` | 
-| [User Created Functions](#user-created-functions) | Basic Functions, Function Parameters, Variadic Parameters, Meta Functions, String Calling Functions | 
+| [User Defined Functions](#user-defined-functions) | Basic Functions, Lambda Functions | 
 | [Specialized functions \(misc\)](#specialized-functions-misc) | `#include`, Exception Handling, Events | 
 
 <br>
@@ -102,6 +102,7 @@ There are four fundamental types in Expression2, namely:
 *  `string` - represents a simple string enclosed in quotation marks. It can be multiline.
 *  `array` - represents a sequence of items and can't contain other arrays or tables. Similar to a `List` in other programming languages.
 *  `table` - represents a typed table that can have arbitrary string and numerical keys. Similar to a `Dictionary` in other programming languages.
+* `function` - represents a user-defined function that you can call
 
 These four basic types are utilized in virtually every Expression2 script. The table below presents all of the types supported by Expression2.
 | Shorthand | Datatype      |
@@ -110,6 +111,7 @@ These four basic types are utilized in virtually every Expression2 script. The t
 | S         | String        |
 | R         | Array         |
 | T         | Table         |
+| F         | Function      |
 | V         | Vector        |
 | E         | Entity        |
 | A         | Angle         |
@@ -375,12 +377,12 @@ for (I = 1, 5) {
 ```
 
 <br>
-<br>
 
-## [User Created Functions](#user)
+## User Defined Functions
 Functions help to improve code organization and readability by allowing you to break down code into reusable and modular components.
 
-### Basic function (No parameters, no returns, no meta-type)
+### Basic Functions
+A function can be defined using the following syntax:
 ```js
 function helloWorld() {
     print("Hello world!")
@@ -388,11 +390,11 @@ function helloWorld() {
 
 helloWorld()
 ```
+This function will have a return type of `void`, which means that it does not output a value.
 
-<br>
-
-### Basic function with parameters (No returns, no meta type)
-> Note that function parameters are assumed to be numbers by default, unless you specify a different data type using the format `<NAME>:<TYPE>`.
+#### Function Parameters
+> [!NOTE]
+> Function parameters are assumed to be numbers by default, unless you specify a different data type using the format `<NAME>:<TYPE>`.
 ```js
 function hello(Text:string) {
     print("Hello ", Text)
@@ -401,7 +403,17 @@ function hello(Text:string) {
 hello("World!")
 ```
 
-<br>
+#### Function Returns
+You can specify the return type of a function to let you pass values from it to another piece of code.
+```ts
+function string compliment(Name:string) {
+    return "You look nice, " + Name + "!"
+}
+
+print(compliment(owner():name()))
+```
+> [!IMPORTANT]
+> You are required to make sure your function returns at the end of all code paths. The editor will error if you do not. If you're not sure where to place the return, put it at the very end of your function.
 
 #### Variadic Parameters
 Variadic parameters allow you to call a function with a varying amount of parameters.  
@@ -415,36 +427,80 @@ function printMessage(...Args:array) {
 
 printMessage("Cool! Here's a number: ", randint(1, 27), ".")
 ```
+You can also define the variadic parameter as a table, which allows you to use arrays and tables in the function call
+```ruby
+# Sums all arrays together
+function number arraySum(...Args:table) {
+    local Sum = 0
+    foreach(_:number, R:array = Args) {
+        Sum += R:sum()
+    }
+    return Sum
+}
 
-<br>
+print(arraySum(array(6, 1), array(11))) # Prints "18"
+```
 
-### Meta Functions (No Parameters, No Returns)
-A meta function takes a function as input, allowing the user to build upon the output of the input function.
-Establishing a Meta Function:
-```js
+#### User-Defined Methods
+(Formerly called meta-functions)
+
+A method is prefixed by a type followed by a colon. This is functionally identical to a normal function, but looks nicer.
+```golo
 function entity:hello() {
-    print("Hello", This:name())
+    print("Hello " + This:name())
 }
+
+owner():hello() # Prints "Hello " followed by your username
 ``` 
-Calling the Meta Function:
-```js
-entity():hello()
-```
 
-<br>
+### Lambda functions
+Lambdas are functions that can be stored in variables, also known as [first-class functions](https://en.wikipedia.org/wiki/First-class_function). For simplicity, you should use [normal functions](#basic-functions) when you don't need the flexibility of lambdas.
 
-### function returns
-To return a value from a function, use the return keyword. Additionally, you must specify the return type of the function explicitly, such as `number` in the case of a function named "multiply".
-```js
-function number multiply(X, Y:number) {
-   return X * Y
+Lambdas are quite simple to use. Its syntax is similar to creating a function, and you call a lambda similarly to a normal function.
+```golo
+let MyLambda = function(S:string) {
+    print(S)
 }
+
+MyLambda("Hello, World!") # Prints "Hello, World!"
 ```
 
-<br>
+Lambdas automatically determine their return type when you define them. To retrieve the value of a lambda return, you'll need to specify the return type in `[`brackets`]` after the lambda call.
+
+```golo
+let Runs = 0
+let GetRun = function() {
+    Runs++
+    return Runs
+}
+
+print(GetRun()[number])
+
+print(GetRun()) # ERROR! GetRun is assumed to return void here
+```
+
+Lambdas work just like any other type, so you can pass them to functions and return them. You can also define a lambda without storing them and pass them directly (known as a *function literal*).
+
+```ts
+let Wrapper = function(Func:function) {
+    return function() { # Create and return function literal
+        print("Wrapped!")
+        Func()
+    }
+}
+
+let Wrapped = Wrapper(function() { # Create and pass a function literal
+    print("Hello, World!")
+})[function]
+
+Wrapped() # Prints "Wrapped!" and "Hello, World!"
+```
 
 ### Calling functions with strings
-Using string calls to dynamically call functions should be avoided due to their performance cost and hacky nature. However, this can serve as a substitute for "delegates" or "lambdas" from other languages until they are available.
+> [!WARNING]
+> String calling is deprecated and will not be supported in the future. Look above to [Lambda Functions](#lambda-functions) to use the replacement.
+
+Using string calls to dynamically call functions should be avoided due to their performance cost and hacky nature. ~~However, this can serve as a substitute for "delegates" or "lambdas" from other languages until they are available.~~
 ```golo
 let F = "print"
 F("Hello world!") # Same as print("Hello world!")
@@ -460,7 +516,7 @@ let OwnerHealth = X(owner())[number] # Same as owner():health()
 <br>
 <br>
 
-## [Specialized functions \(misc\)](#special)
+## Specialized functions \(misc\)
 ### `#include`
 The `#include` syntax in E2 is similar to that of C and C++. When an `#include` statement is encountered, E2 will execute the code in the specified file. It's recommended to put the `#include` statement inside an `if(first())` statement, and note that despite its appearance, it is parsed like a normal statement and is not related to the preprocessor.
 
@@ -494,6 +550,8 @@ However, it's important to note that this only covers errors that occur within E
 
 
 ### Events
+*Main article: [Expression 2 Events](/wiremod/wire/wiki/Expression-2-Events)*
+
 Expression 2 inherited a problematic "clk" system from E1, which involved re-running the code and checking a variable to determine what caused it to run, leading to confusion and headaches. To address this issue, the event system was created as a replacement.
 
 ```golo
@@ -508,9 +566,6 @@ event keyPressed(Ply:entity, Key:string, Down:number, Bind:string) {
     }
 }
 ```
-> see all events on the [###Expression2 Events###](/wiremod/wire/wiki/Expression-2-Events) page
+See all events on the [Expression2 Events](/wiremod/wire/wiki/Expression-2-Events) page.
 
 ---
-
-## See Also
-- [###Highspeed Indexing###]()
