@@ -29,7 +29,7 @@ Objects added to HUD will draw directly on the HUD of everyone who is connected 
 
 By default EGP has 300 objects slots (numbered 1 through 300), or *indices*. Objects are drawn in the order they are *added* to the screen, unless you reorder them. The index does not affect order.
 
-The objects are created and modified using functions such as `wirelink:egpBox(index, vector2 pos, vector2 size)` and `egpobject:egpColor(vector color)`. EGP Objects are given their own special type returned by their "constructors", such as `egpBox` in the previous sentence. You should store these and use them whenever you can for speed and convenience. For every object, there is also a version for advanced users that takes a `table` as an input, such as `wirelink:egpBox(index, table args)`. This allows for directly setting up an object in one operation versus the old way of having to do things line-by-line. You can also use string indexing on EGP Objects to get and set their fields.
+The objects are created and modified using functions such as `wirelink:egpBox(index, vector2 pos, vector2 size)` and `egpobject:setColor(vector color)`. EGP Objects are given their own special type returned by their "constructors", such as `egpBox` in the previous sentence. You should store these and use them whenever you can for speed and convenience. For every object, there is also a version for advanced users that takes a `table` as an input, such as `wirelink:egpBox(index, table args)`. This allows for directly setting up an object in one operation versus the old way of having to do things line-by-line. You can also use string indexing on EGP Objects to get and set their fields.
 
 ## Basic Usage
 > 🟢 Easy
