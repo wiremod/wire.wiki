@@ -1,3 +1,6 @@
+> [!WARNING]
+> This article is in need of cleanup to remove outdated information. See [Expression 2 Events: Chat Commands](/wiremod/wire/wiki/Expression-2-Events#-chat-commands) for a simple guide and [E2 Guide: Lambdas: Chat Command Look-Up Table](/wiremod/wire/wiki/E2-Guide:-Lambdas#chat-command-look-up-table) for a step-by-step guide using lambdas.
+
 Table of Contents
 =================
 
