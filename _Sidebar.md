@@ -11,7 +11,7 @@
 * [Tips & Tricks](https://github.com/wiremod/wire/wiki/E2:-Tips-and-Tricks) 📘
 * [Find Functions](https://github.com/wiremod/wire/wiki/E2:-Find-Functions) 🔍
 * [Physics](https://github.com/wiremod/wire/wiki/E2:-Physics) 🚀
-* [EGP](https://github.com/wiremod/wire/wiki/E2:-EGP) 📈
+* [EGP Basics](/wiremod/wire/wiki/E2-Guide:-EGP-Basics) 📈
 
 ### Extras ❔
 * [Guides & Tooling](https://github.com/wiremod/wire/wiki/Expression-2-Guides-&-Tooling)
