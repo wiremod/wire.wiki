@@ -1,9 +1,11 @@
 This articles covers advanced usage of *lambdas*, E2's function objects. If you haven't already seen [basic usage in the syntax guide](/wiremod/wire/wiki/Expression-2-Syntax#lambda-functions), you should do so before reading ahead.
 
-- 🔰 [Chat Command Look-Up Table](#chat-command-look-up-table)
+- 🟢 [Chat Command Look-Up Table](#chat-command-look-up-table)
 - 🟨 [Closures](#closures)
 
 ## Chat Command Look-up Table
+> 🟢 Easy
+
 If you're familiar with [using look-up tables in E2](/wiremod/wire/wiki/E2:-Tips-and-Tricks#lookup-tables), you can use function lambdas to create a chat command processor that you can easily extend and modify.
 
 First, let's start with making our table to store functions, the command "keyword", and register the `chat` event. Inside the event, I'll put some code that checks if the *Message* starts with the keyword. Since it's only one character, I can cheat here by simply using array indexing to get the first character.
@@ -100,6 +102,8 @@ event chat(Player:entity, Message:string, _:number) {
 </details>
 
 ## Closures
+> 🟨 Intermediate
+
 [Closures](https://en.wikipedia.org/wiki/Closure_(computer_programming)) are a feature in programming that allow functions to pass local values to new functions. Consider the following scenario, where we have a function that inputs a number, and returns a function that uses that input, without being passed the input directly.
 ```ruby
 let MakeIncrementer = function(X:number) {
