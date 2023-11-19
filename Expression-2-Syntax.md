@@ -454,8 +454,6 @@ owner():hello() # Prints "Hello " followed by your username
 ``` 
 
 ### Lambda Functions
-> [!IMPORTANT]
-> This section contains features that are currently only available on the Github and Canary branch.
 
 Lambdas are functions that can be stored in variables, also known as [first-class functions](https://en.wikipedia.org/wiki/First-class_function). For simplicity, you should use [normal functions](#basic-functions) when you don't need the flexibility of lambdas.
 
