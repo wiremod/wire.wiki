@@ -1,9 +1,144 @@
-This articles covers advanced usage of *lambdas*, E2's function objects. If you haven't already seen [basic usage in the syntax guide](/wiremod/wire/wiki/Expression-2-Syntax#lambda-functions), you should do so before reading ahead.
+This articles covers in-depth usage of *lambdas*, E2's function objects. If you haven't already seen [basic usage in the syntax guide](/wiremod/wire/wiki/Expression-2-Syntax#lambda-functions), you should do so before reading ahead.
 
-- 🟢 [Chat Command Look-Up Table](#chat-command-look-up-table)
-- 🟨 [Closures](#closures)
+- 🔰 [Closures](#closures)
+<!--- 🔰 [Timers](#timers)-->
+- 🟢 [Example: Chat Command Look-Up Table](#code-chat-command-look-up-table)
 
-## Chat Command Look-up Table
+
+## Closures
+> 🔰 Beginner
+
+[Closures](https://en.wikipedia.org/wiki/Closure_(computer_programming)) are a feature in programming that allow functions to pass local values to new functions. Consider the following scenario, where we have a function that inputs a number, and returns a function that uses that input, without being passed the input directly.
+```ruby
+let MakeIncrementer = function(X:number) {
+    return function() {
+        X += 1
+        return X
+    }
+}
+
+let IncrementFromOne = MakeIncrementer(1)
+
+print(IncrementFromOne()[number]) # prints 2
+print(IncrementFromOne()[number]) # prints 3
+```
+So, what just happened here? We called `MakeIncrementer` which returns a function that uses the *X* parameter of `MakeIncrementer`. Because the scope of the returned anonymous function contained *X*, it was able to access it, much like accessing a global variable in a normal function.
+
+You can depend on this behavior being isolated across two different calls of `MakeIncrementer`. Consider if we wanted two "incremeneters" starting from different numbers. Conventional logic may think that one will overwrite the other, but you'll be pleasantly surprised to find that's not the case.
+```ruby
+let IncrementFromZero = MakeIncrementer(0)[function]
+
+print(IncrementFromZero()[number]) # Prints 1
+
+let IncrementFromTen = MakeIncrementer(10)[function]
+
+print(IncrementFromTen()[number]) # Prints 11
+print(IncrementFromZero()[number]) # Prints 2
+print(IncrementFromTen()[number]) # Prints 12
+```
+So, what we see here is that if we define a function, all the local variables (called *upvalues*) inside that function can be used as though they were its own, even if they aren't defined globally or in the function itself.
+
+### Closure Warnings
+Be careful when using objects, tables, and arrays within a closure. They won't act like you expect them to do. Consider the following example, where we pass a table and then modify it.
+```ruby
+let Closure = function(T:table) {
+    return function() {
+        print(T[1, number])
+    }
+}
+
+let Table = table(12345, 67890)
+
+let Func1 = Closure(Table)[function]
+
+Func1() # Prints 12345
+
+Table[1] = 100
+
+let Func2 = Closure(Table)[function]
+
+Func1() # Prints 100
+Func2() # Prints 100
+```
+As you see, both `Func1` and `Func2` are outputting the modified *Table*, despite `Func1` being created before it was modified. This is because tables are passed *by reference*, which means that when you call a function with a table, you're getting the same table, not a copy of it. Any modifications to the table inside the function are applied to the same table, and any closure that uses that table is using that same table, too. What can be done to fix this? Well, we can simply clone the table or create a new table.
+```ruby
+let Table = table(12345, 67890)
+
+let Func1 = Closure(Table)[function]
+
+Func1() # Prints 12345
+
+Table = table(100) # Creates a new table and replaces *Table*'s reference to it
+
+let Func2 = Closure(Table)[function]
+
+Func1() # Prints 12345
+Func2() # Prints 100
+```
+
+<!--
+## Timers
+> 🔰 Beginner
+
+You'll often want to do something after a delay or repeatedly at an interval in E2. This is where timers come in. Timers have a few forms, so let's look over them briefly.
+```rb
+let MyAction = function() {
+    print("Hi!")
+}
+
+timer(1, MyAction) # number delay, function callback
+timer("my timer", 2, MyAction) # string name, number delay, function callback
+timer("my other timer", 3, 1, MyAction) # string name, number delay, number repetitions, function callback
+```
+The first form creates a one-use, "anonymous" timer, which doesn't have an identifier. This is good for one-offs where you aren't concerned too much about controlling the timer. The first argument is the delay *in seconds*, which the second is the function to run after the timer is up.
+
+The second form creates a one-use timer with a name. This lets you stop the timer prematurely or overwrite it. Consider if we did,
+```rb
+timer("my timer", 1, function() {
+    print("Hello!")
+})
+
+timer("my timer", 3, function () {
+    print("Hello again!")
+})
+```
+Only the second timer (`"Hello Again!"`) would execute, since you're using the same identifier, which gets overwritten.
+> [!NOTE]
+> You do not have to have completely unique names for every timer in all your E2s; timer names are limited to the E2 itself.
+
+Lastly, the third form has a name, delay in seconds, and the amount of repetitions. By default, timers only execute once. This lets you specify them to execute 5, 100, or more times. You can create an infinite timer by putting the number of repetitions as 0.
+```rb
+@outputs Lights
+Lights = 1
+timer("strobe", 0.5, 0, function() { # half-second timer that runs an infinite amount of repetitions
+    Lights = !Lights # Invert the value of Lights
+})
+```
+Timers are restricted to a minimum of `0.01` delay. Anything lower will be clamped to that value.
+> [!IMPORTANT]
+> Timers are executed every server tick. For most servers (66-tick), that means ever timer is executed every 0.0152 seconds, the tick interval. If you need a timer to execute before another one, make sure that your delay is long enough. If your delay is below the tick interval, your timer will execute the next tick. The following code demonstrates two timers that actually execute at the same time.
+> ```ruby
+> @strict
+> let TimeA = 0
+> let TimeB = 0
+>
+> timer(0.011, function() {
+>     TimeA = curtime()
+>     if(TimeB) {
+>         print(TimeA == TimeB ? "Same time!" : "Different time!", TimeA)
+>     }
+> }
+>
+> timer(0.01, function() {
+>     TimeB = curtime()
+>     if(TimeA) {
+>         print(TimeB == TimeA ? "Same time!" : "Different time!", TimeB)
+>     }
+> }
+> ```
+-->
+
+## Example: Chat Command Look-up Table
 > 🟢 Easy
 
 If you're familiar with [using look-up tables in E2](/wiremod/wire/wiki/E2:-Tips-and-Tricks#lookup-tables), you can use function lambdas to create a chat command processor that you can easily extend and modify.
@@ -100,79 +235,4 @@ event chat(Player:entity, Message:string, _:number) {
 
 ```
 </details>
-
-## Closures
-> 🟨 Intermediate
-
-[Closures](https://en.wikipedia.org/wiki/Closure_(computer_programming)) are a feature in programming that allow functions to pass local values to new functions. Consider the following scenario, where we have a function that inputs a number, and returns a function that uses that input, without being passed the input directly.
-```ruby
-let MakeIncrementer = function(X:number) {
-    return function() {
-        X += 1
-        return X
-    }
-}
-
-let IncrementFromOne = MakeIncrementer(1)
-
-print(IncrementFromOne()[number]) # prints 2
-print(IncrementFromOne()[number]) # prints 3
-```
-So, what just happened here? We called `MakeIncrementer` which returns a function that uses the *X* parameter of `MakeIncrementer`. Because the scope of the returned anonymous function contained *X*, it was able to access it, much like accessing a global variable in a normal function.
-
-You can depend on this behavior being isolated across two different calls of `MakeIncrementer`. Consider if we wanted two "incremeneters" starting from different numbers. Conventional logic may think that one will overwrite the other, but you'll be pleasantly surprised to find that's not the case.
-```ruby
-let IncrementFromZero = MakeIncrementer(0)[function]
-
-print(IncrementFromZero()[number]) # Prints 1
-
-let IncrementFromTen = MakeIncrementer(10)[function]
-
-print(IncrementFromTen()[number]) # Prints 11
-print(IncrementFromZero()[number]) # Prints 2
-print(IncrementFromTen()[number]) # Prints 12
-```
-So, what we see here is that if we define a function, all the local variables (called *upvalues*) inside that function can be used as though they were its own, even if they aren't defined globally or in the function itself.
-
-<!--
--- Put a section here describing cool things you can do with closures.
--->
-
-### Closure Warnings
-Be careful when using objects, tables, and arrays within a closure. They won't act like you expect them to do. Consider the following example, where we pass a table and then modify it.
-```ruby
-let Closure = function(T:table) {
-    return function() {
-        print(T[1, number])
-    }
-}
-
-let Table = table(12345, 67890)
-
-let Func1 = Closure(Table)[function]
-
-Func1() # Prints 12345
-
-Table[1] = 100
-
-let Func2 = Closure(Table)[function]
-
-Func1() # Prints 100
-Func2() # Prints 100
-```
-As you see, both `Func1` and `Func2` are outputting the modified *Table*, despite `Func1` being created before it was modified. This is because tables are passed *by reference*, which means that when you call a function with a table, you're getting the same table, not a copy of it. Any modifications to the table inside the function are applied to the same table, and any closure that uses that table is using that same table, too. What can be done to fix this? Well, we can simply clone the table or create a new table.
-```ruby
-let Table = table(12345, 67890)
-
-let Func1 = Closure(Table)[function]
-
-Func1() # Prints 12345
-
-Table = table(100) # Creates a new table and replaces *Table*'s reference to it
-
-let Func2 = Closure(Table)[function]
-
-Func1() # Prints 12345
-Func2() # Prints 100
-```
 
