@@ -2,7 +2,7 @@ This articles covers in-depth usage of *lambdas*, E2's function objects. If you 
 
 - 🔰 [Closures](#closures)
 <!--- 🔰 [Timers](#timers)-->
-- 🟢 [Example: Chat Command Look-Up Table](#code-chat-command-look-up-table)
+- 🟢 [Example: Chat Command Look-Up Table](#example-chat-command-look-up-table)
 
 
 ## Closures
