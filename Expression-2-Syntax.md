@@ -329,7 +329,7 @@ while (perf(80)){
 
 ### `dowhile`
 A `dowhile` loop is similar to a `while` loop, but it will always execute its block of code at least once. It checks the condition at the end of each iteration to determine whether to continue or exit the loop.
-```ruby
+```ts
 do {
     ...
 } while (perf(80))
@@ -368,7 +368,7 @@ foreach(K, Ply:entity = players()) {
 
 ### `continue`
 The `continue` keyword allows you to skip a single iteration of a loop.
-```ruby
+```ts
 for (I = 1, 5) {
     if (I % 2 == 0) {
         continue  # Skip even numbers (You should use the for loop step parameter instead, though).
@@ -394,7 +394,8 @@ This function will have a return type of `void`, which means that it does not ou
 
 #### Function Parameters
 > [!NOTE]
-> Function parameters are assumed to be numbers by default, unless you specify a different data type using the format `<NAME>:<TYPE>`.
+> Function parameters are assumed to be numbers by default, unless you specify a different data type using the format `<NAME>:<TYPE>`.  
+> This behavior shouldn't be relied on and is deprecated, though.
 ```js
 function hello(Text:string) {
     print("Hello ", Text)
