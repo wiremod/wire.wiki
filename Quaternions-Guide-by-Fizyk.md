@@ -117,3 +117,6 @@ Here is a short list of topics to research, that can help you in understanding q
 * Groups - some basics of group theory (what are groups, examples of groups) can help you understand how quaternions work
 * https://www.youtube.com/watch?v=d4EgbgTm0Bg
 * https://www.youtube.com/watch?v=zjMuIxRvygQ
+
+
+Credit for this guide goes to @fizyk20
