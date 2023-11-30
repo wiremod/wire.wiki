@@ -119,4 +119,4 @@ Here is a short list of topics to research, that can help you in understanding q
 * https://www.youtube.com/watch?v=zjMuIxRvygQ
 
 
-Credit for this guide goes to @fizyk20
+Credit for this guide goes to [@fizyk20](https://github.com/fizyk20)
