@@ -115,3 +115,5 @@ Here is a short list of topics to research, that can help you in understanding q
 * Complex numbers - quaternions are a generalization of complex numbers, so it's good to start with them
 * Vector spaces, linear transformations - that's what rotations are all about
 * Groups - some basics of group theory (what are groups, examples of groups) can help you understand how quaternions work
+* https://www.youtube.com/watch?v=d4EgbgTm0Bg
+* https://www.youtube.com/watch?v=zjMuIxRvygQ
