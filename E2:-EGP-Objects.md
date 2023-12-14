@@ -3,7 +3,7 @@ This page contains a complete list of EGP objects and their fields that can be m
 <!-- Todo: relevant functions -->
 <!-- Todo: private fields, e.g. CanTopLeft, ID -->
 ## 3D Tracker
-Maps a world position to a position on the EGP relative to the player. Currently broken with EGP Screens.
+Maps a world position to a position on the EGP relative to the player. Currently not entirely accurate on EGP Screens.
 > ![WireLink](Type-WireLink.png "WireLink"):egp3DTracker(![Number](Type-Number.png "Number") index, ![Vector](Type-Vector.png "Vector") pos[, ![Number](Type-Number.png "Number") directionality])
 
 | Public Fields                                      | Description                                                                                                                    | Default value |
