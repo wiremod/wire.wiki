@@ -10,7 +10,7 @@
 | [Directives & Preprocessing](#directives--preprocessing) | All Directives, Comments, `#ifdef` & related | 
 | [Variables](#variables) | Variables, Datatypes, `let/local/const`, Operators | 
 | [Scopes & Conditionals](#scopes--conditionals) | `if`, `elseif`, `else`, switch statements | 
-| [Loops](#loops) | `for`, `while`, `dowhile`, `foreach`, `continue` | 
+| [Loops](#loops) | `for`, `while`, `do while`, `foreach`, `continue` | 
 | [User Defined Functions](#user-defined-functions) | Basic Functions, Lambda Functions | 
 | [Specialized functions \(misc\)](#specialized-functions-misc) | `#include`, Exception Handling, Events | 
 
@@ -270,9 +270,10 @@ if (0) {
 ### `Switch` Statements
 A switch statement is similar to an if chain and allows for "fallthrough" behavior. If you omit the break statement after each case, it will execute every case underneath it (even if the condition isn't met) until it finds a `break` or reaches the end of the switch block.
 
->Note: It's important to avoid calling a function within the switch statement itself, as it will be called for each condition until a match is found. Instead, the result of the function should be cached in a variable beforehand.
+> [!NOTE]
+> For performance reasons, you should avoid using switch statements when possible.
 
-```haxe
+```ruby
 switch (Var) {
     case 2,
         print("Var is 2")
@@ -282,12 +283,15 @@ switch (Var) {
         print("Var is 3")
         break
 
+    case 4,
+        print("Var is 4") # Will fall through to the default case as well
+
     default,
         print("Var is not 2 or 3")
 }
 ```
 <details>
-    <summary>Same example written with if statements</summary>
+    <summary>Equivalent code using if statements</summary>
 
 ```ruby
 if(Var == 2) {
@@ -295,6 +299,9 @@ if(Var == 2) {
 } elseif(Var == 3) {
     print("Var is 3")
 } else {
+    if(Var == 4) {
+        print("Var is 4")
+    }
     print("Var is not 2 or 3")
 }
 ```
@@ -304,16 +311,19 @@ if(Var == 2) {
 <br>
 <br>
 
-## [Loops](#loops)
+## Loops
 ### `for`
-The `for` loop consists of three numbers: the first represents the current iteration count, the second represents the iteration count at which the loop should end, and the optional third number represents the increment value at each iteration.
-> Note: If you don't need to keep track of the iteration count in a for loop, you can omit the variable assignment and directly provide the starting value.
+The `for` loop consists of three numbers: the first represents the current iteration count, the second represents the iteration count at which the loop should end, and the optional third number represents the optional increment *step* value at each iteration. By default, the *step* count is 1.
+
 ```ruby
-#This will call the code 5 times (1 - 5 inclusive) with an optional (step) parameter being the third number
+#This will call the code 5 times (1 - 5 inclusive). In this case, the third argument is redundant.
 for (I = 1, 5, 1) {
     ...
 }
 ```
+
+> [!NOTE]
+> If you don't need to keep track of the iteration count in a for loop, you can discard the iteration variable to save a bit of performance.
 
 <br>
 
@@ -327,8 +337,8 @@ while (perf(80)){
 
 <br>
 
-### `dowhile`
-A `dowhile` loop is similar to a `while` loop, but it will always execute its block of code at least once. It checks the condition at the end of each iteration to determine whether to continue or exit the loop.
+### `do while`
+A `do while` loop is similar to a `while` loop, but it will always execute its block of code at least once. It checks the condition at the end of each iteration to determine whether to continue or exit the loop.
 ```ts
 do {
     ...
