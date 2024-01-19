@@ -32,7 +32,7 @@ Once they are registered, every time the event fires, **only the code inside of 
 
 ## ⏲️ Timers
 > [!NOTE]
-> A timer replacement and function objects are coming *very* soon. Stay tuned for its release in the forseeable future.
+> [A timer replacement with lambdas is coming *very* soon](https://github.com/wiremod/wire/pull/2843). Stay tuned for its release in the forseeable future.
 
 If you've come here looking for a replacement for `interval(n)`, and `timer(sn)`, unfortunately, there is no replacement as of yet.  
 The plan is to add functions similar to Javascript's `setTimeout` and `setInterval` functions that take functions as parameters and call them.  
