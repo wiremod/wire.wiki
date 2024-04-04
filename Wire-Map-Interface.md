@@ -142,6 +142,6 @@ This is the official example map, so you can take it apart to see how it is used
 
 You don't have to ask for any permissions, you can always use parts or everything of the example map for everything you want. The *.vmf source file is included.
 
-[Download gm_wiremapinterface.7z](http://www.solidfiles.com/d/36928e878f/)
+[Download gm_wiremapinterface.7z (Dropbox)](https://www.dropbox.com/scl/fi/egiq468byuxgh8kazusj3/gm_wiremapinterface.7z?rlkey=57xdrgcnn9crch647bps1zmpp&dl=1)
 
 **Happy mapping and wiring!**
