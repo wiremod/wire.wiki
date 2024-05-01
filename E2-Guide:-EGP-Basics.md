@@ -2,7 +2,7 @@
 Original author: Adosikas
 Current maintainer: Denneisk
 -->
-
+- [Introduction](#introduction)
 - 🟢 [Basic Usage](#basic-usage)
 - 🟢 [Touchscreen](#touchscreen)
 - 🟨 [Advanced Touchscreen](#advanced-touchscreen)
@@ -86,7 +86,7 @@ function draw() {
     if(EGP) { # Same setup as above
         EGP:egpClear()
     
-        EGPBox = EGP:egpBox(1, vec2(256, 256), vec2(200, 50))
+        EGPBox = EGP:egpBox(1, vec2(256, 256), vec2(200, 50)) # Note these are now globals
         EGPBox:setColor(vec(240, 60, 60))
 
         EGPText = EGP:egpTextLayout(2, table(
@@ -116,14 +116,13 @@ event input(Input:string) {
                 EGPText:setText(User:name() + " clicked inside the box!") # Change text of the text object
             }
             else { # not inside => outside
-              EGPText:setText(User:name() + " clicked outside the box!")
+              EGPText["text"] = User:name() + " clicked outside the box!" # We can also use array indexing to change the text
             }
         }
     } else {
         draw() # Redraw if the screen changed
     }
 }
-
 ```
 
 This example is sufficient for a few "buttons", but it might quickly get complicated as you add more buttons to the screen. Let's look below to try a different approach that's more flexible.
