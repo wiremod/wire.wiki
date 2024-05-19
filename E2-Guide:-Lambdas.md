@@ -24,7 +24,7 @@ print(IncrementFromOne()[number]) # prints 3
 ```
 So, what just happened here? We called `MakeIncrementer` which returns a function that uses the *X* parameter of `MakeIncrementer`. Because the scope of the returned anonymous function contained *X*, it was able to access it, much like accessing a global variable in a normal function.
 
-You can depend on this behavior being isolated across two different calls of `MakeIncrementer`. Consider if we wanted two "incremeneters" starting from different numbers. Conventional logic may think that one will overwrite the other, but you'll be pleasantly surprised to find that's not the case.
+You can depend on this behavior being isolated across two different calls of `MakeIncrementer`. Consider if we wanted two "incrementers" starting from different numbers. Conventional logic may think that one will overwrite the other, but you'll be pleasantly surprised to find that's not the case.
 ```ruby
 let IncrementFromZero = MakeIncrementer(0)[function]
 
