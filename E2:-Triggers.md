@@ -1,6 +1,7 @@
 > [!WARNING] 
 > *BEFORE YOU READ THIS!*  
-> The trigger system is being replaced with the `event` system. The transition is not completely finished, so you may view this page if you need to make use of `interval` and `timer`. Otherwise, see [the events page](https://github.com/wiremod/wire/wiki/Expression-2-Events) instead!
+> The trigger system is replaced with the `event` system for the most part.  
+> You may view this page if you need to make use of `interval` and `timer`. Otherwise, we strongly advice you to see [the events page](https://github.com/wiremod/wire/wiki/Expression-2-Events) instead!
 
 # Table of Contents
 
