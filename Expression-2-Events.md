@@ -31,11 +31,7 @@ All events you write in the code are registered at compile time *once*. So you s
 Once they are registered, every time the event fires, **only the code inside of the event will run**. You can think of them as functions you give to lua.
 
 ## ⏲️ Timers
-> [!NOTE]
-> [A timer replacement with lambdas is coming *very* soon](https://github.com/wiremod/wire/pull/2843). Stay tuned for its release in the forseeable future.
-
-If you've come here looking for a replacement for `interval(n)`, and `timer(sn)`, unfortunately, there is no replacement as of yet.  
-The plan is to add functions similar to Javascript's `setTimeout` and `setInterval` functions that take functions as parameters and call them.  
+For simplicity and efficiency, timers work on a different system than events. See [[E2: Timers]].
 
 # 📖 List of Events
 
