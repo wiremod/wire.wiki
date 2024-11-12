@@ -207,7 +207,7 @@ Expression2 supports the following operators in the order of precedence (from hi
 | 10 | Less Than or Equal to | `A <= B` | if `A`'s value is less than or equal to `B` |
 | 11 | Equals | `A == B` | if `A`'s value equals `B`'s value |
 | 11 | NOT Equals | `A != B` | if `A` doesn't equal the value of `B` |
-| 12 | Binary XOR | `A ^^ B` | Returns the bianry XOR of `A` and `B`. |
+| 12 | Binary XOR | `A ^^ B` | Returns the binary XOR of `A` and `B`. |
 | 13 | Binary AND | `A && B` | Note that this is reversed with the "classical" `&` operator |
 | 14 | Binary OR | `A \|\| B` | Note that this is reversed with the "classical" `\|` operator |
 | 15 | Logical AND | `A & B` | Note that this is reversed with the "classical" `&&` operator |
