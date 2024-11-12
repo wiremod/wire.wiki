@@ -180,8 +180,8 @@ X = "Hello!"
 Expression2 supports the following operators in the order of precedence (from highest to lowest priority):
 | Priority | Operator | Syntax | Description |
 | --- | --- | --- | --- |
-| 1 | Increment | `Var++` | Causes the Var to increase by 1 |
-| 1 | Decrement | `Var--` | Causes the Var to decrease by 1 |
+| 1 | Increment | `Var++` | Causes `Var` to increase by 1 |
+| 1 | Decrement | `Var--` | Causes `Var` to decrease by 1 |
 | 2 | Literals |  | Hardcoded numbers/strings |
 | 2 | Trigger | `~Input` | Outputs `1` if the following input caused the current execution |
 | 2 | Delta | `$Var` | Outputs the change in `Var` since the last call of `$Var` |
@@ -190,8 +190,8 @@ Expression2 supports the following operators in the order of precedence (from hi
 | 3 | Function Calls | `function(Var)` | Calls said function with given `Var` |
 | 4 | Method Calls | `Var:method(...)` | calls the `method()` function on the given `Var` |
 | 4 | Indexing | `Var[Value,type]` | Will attempt to locate the provided `Value` with the provided `type` within the provided `Var` |
-| 5 | Unary positivation | `+Var` | Will make the attached `Var` positive |
-| 5 | Unary negation | `-Var` | will make the attached `Var` negative |
+| 5 | Unary plus | `+Var` | Returns the identity (same value) of `Var` |
+| 5 | Unary minus | `-Var` | Negates the value of `Var` |
 | 5 | Logical NOT | `!Var` | if something returns true, attaching this operator will make it return false |
 | 6 | Exponentiation | `A ^ B` | Raised `A` to the power of `B` |
 | 7 | Multiplication | `A * B` | Multiplies `A` by `B` |
@@ -207,7 +207,7 @@ Expression2 supports the following operators in the order of precedence (from hi
 | 10 | Less Than or Equal to | `A <= B` | if `A`'s value is less than or equal to `B` |
 | 11 | Equals | `A == B` | if `A`'s value equals `B`'s value |
 | 11 | NOT Equals | `A != B` | if `A` doesn't equal the value of `B` |
-| 12 | Binary XOR | `A ^^ B` | ... |
+| 12 | Binary XOR | `A ^^ B` | Returns the bianry XOR of `A` and `B`. |
 | 13 | Binary AND | `A && B` | Note that this is reversed with the "classical" `&` operator |
 | 14 | Binary OR | `A \|\| B` | Note that this is reversed with the "classical" `\|` operator |
 | 15 | Logical AND | `A & B` | Note that this is reversed with the "classical" `&&` operator |
