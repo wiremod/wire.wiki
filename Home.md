@@ -25,4 +25,6 @@ If you discover a bug, an exploit, or a crash, [please report it to the github p
 ## 🤝 Contributing
 The wiki is vastly underdeveloped. Most tools and gates aren't documented. This is due to the unfortunate demise of the original Wiremod Wiki. If you want to see a tool, or gate documented here, please contribute by logging in to your Github account and editing pages as you see fit. This is a community based wiki.
 
+If you want to add a new article, please read the [Contributing Guide](/wiremod/wire/wiki/Misc:-Wiki-Contribution-Guide) first. These rules help keep the wiki clean and orderly.
+
 *[Here's the archive for the old wiki](http://web.archive.org/web/20160325002344/http://wiki.wiremod.com/wiki/Main_Page_)*
