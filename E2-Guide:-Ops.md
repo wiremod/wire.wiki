@@ -30,17 +30,19 @@ print(I)
 By combining `perf()` with timers, you can use it to split a loop among multiple executions.
 
 ```ruby
-if(clk("iter")) {
-    for(I = Index, Max) { # Note with some ingenuity you can also use foreach with perf.
-        Index++ # Some persistent variable Index to track position.
+let Index = 1 # An upvalue to track position between runs.
+timer("iter", 0, 0, function() { # Run a timer to process the above code in a perf-safe way
+    for(I = Index, Max) {
         if(perf()) {
             # ... code
-        } else { break }
+        } else { 
+            Index = I
+            break
+        }
     }
-    if(Index != Max) {
-        timer("iter", tickInterval()*1000)
-    } else { 
+    if(Index >= Max) { # Check if the loop ended because it reached the end
+        stoptimer("iter")
         # Trigger some signal/timer to indicate the loop is finished
     }
-}
+})
 ```
