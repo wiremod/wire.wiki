@@ -67,7 +67,9 @@ Take this example for instance:
 E = propSpawn("some/custom/model.mdl", entity():pos(), 1)
 E:applyForce( vec(10000, 0, 0) )
 ```
-If the server doesn't have `"some/custom/model.mdl"`, you'll end up with an invalid entity stored in `E`.  
-Without `@strict`, this silently fails and tries to carry on like nothing happened, but WITH `@strict`, it will throw a hard error and shut down the E2 if not handled in a [try/catch](https://github.com/wiremod/wire/wiki/Expression-2-Syntax#exception-handling) block.
+If the server doesn't have `"some/custom/model.mdl"`, you'll end up with an invalid entity stored in `E`.
+
+Without `@strict`, this silently fails and tries to carry on like nothing happened.  
+However, WITH `@strict`, it will throw a **hard error** and **shut down the E2** if not handled in a [try/catch](https://github.com/wiremod/wire/wiki/Expression-2-Syntax#exception-handling) block.
 
 This directive is especially useful for debugging, and it's recommended to leave it on for new E2s.
