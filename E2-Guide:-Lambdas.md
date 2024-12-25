@@ -2,10 +2,10 @@ This articles covers in-depth usage of *lambdas*, E2's function objects. If you 
 
 ## Table of Contents
 **[Introduction](#introduction)**  
-   [Closures](#closures)
+  •  [Closures](#closures)
 
 **[Examples](#examples)**  
-   [Chat Command Look-Up Table](#chat-command-look-up-table)
+  •  [Chat Command Look-Up Table](#chat-command-look-up-table)
 
 # Introduction
 The ability to create variables and store things in them is a vital component of many programming languages.  The ability to create functions that take arguments is also rather paradigm.  But what if you encounter a scenario where you yearn to do both in the same feature?
