@@ -1,5 +1,3 @@
-* [Home](https://github.com/wiremod/wire/wiki) 🏠
-
 ## [Expression 2](https://github.com/wiremod/wire/wiki/Expression-2) ⚙️
 ### Getting Started 🕊
 * [Syntax](https://github.com/wiremod/wire/wiki/Expression-2-Syntax) 🔣
@@ -16,10 +14,6 @@
 * [EGP Basics](/wiremod/wire/wiki/E2-Guide:-EGP-Basics) 📈
 * [Lambdas](https://github.com/wiremod/wire/wiki/E2-Guide:-Lambdas) λ
 * [Tips & Tricks](https://github.com/wiremod/wire/wiki/E2:-Tips-and-Tricks) 📘
-
-### Extras
-* [Guides & Tooling](https://github.com/wiremod/wire/wiki/Expression-2-Guides-&-Tooling)
-
 
 ## Tools 🛠️
 
@@ -264,3 +258,6 @@ TBD
 -->
 
 </details>
+
+## Extras
+* [Legacy Guides & Tooling](https://github.com/wiremod/wire/wiki/Expression-2-Guides-&-Tooling)
