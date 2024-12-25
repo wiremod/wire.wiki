@@ -1,12 +1,24 @@
 This articles covers in-depth usage of *lambdas*, E2's function objects. If you haven't already seen [basic usage in the syntax guide](/wiremod/wire/wiki/Expression-2-Syntax#lambda-functions), you should do so before reading ahead.
 
-- 🔰 [Closures](#closures)
-<!--- 🔰 [Timers](#timers)-->
-- 🟢 [Example: Chat Command Look-Up Table](#example-chat-command-look-up-table)
+## Table of Contents
+**[Introduction](#introduction)**  
+   [Closures](#closures)
 
+**[Examples](#examples)**  
+   [Chat Command Look-Up Table](#chat-command-look-up-table)
+
+# Introduction
+The ability to create variables and store things in them is a vital component of many programming languages.  The ability to create functions that take arguments is also rather paradigm.  But what if you encounter a scenario where you yearn to do both in the same feature?
+
+If you want to do any of the following...
+- Store a function in a variable
+- Pass a function to another function
+- Store a function on a table/entity
+- Store state inside a function
+
+Lambdas are your solution!
 
 ## Closures
-> 🔰 Beginner
 
 [Closures](https://en.wikipedia.org/wiki/Closure_(computer_programming)) are a feature in programming that allow functions to pass local values to new functions. Consider the following scenario, where we have a function that inputs a number, and returns a function that uses that input, without being passed the input directly.
 ```ruby
@@ -137,8 +149,8 @@ Timers are restricted to a minimum of `0.01` delay. Anything lower will be clamp
 > }
 > ```
 -->
-
-## Example: Chat Command Look-up Table
+# Examples
+## Chat Command Look-up Table
 > 🟢 Easy
 
 If you're familiar with [using look-up tables in E2](/wiremod/wire/wiki/E2:-Tips-and-Tricks#lookup-tables), you can use function lambdas to create a chat command processor that you can easily extend and modify.
