@@ -1,8 +1,6 @@
 # Directives
 Directives allow you to control important properties about E2 chips, such as their name, inputs, outputs, and more.
 
-***
-
 ## ``@name``
 Define the name of the E2 chip to show when hovering over it.
 
