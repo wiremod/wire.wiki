@@ -1,19 +1,6 @@
-Here are some projects/guides made for Expression 2 by the community.
-Feel free to add your own projects here.
+## Legacy Guides
 
-## Guides
-If you make a guide related to E2, please feel free to add it to this list!
-
-### Wiki Guides
-- **[EGP Basics](/wiremod/wire/wiki/E2-Guide:-EGP-Basics)** - Examples on using EGPs
-- **[Find Functions](/wiremod/wire/wiki/E2:-Find-Functions)** - How to use the *find* extension
-- **[Lambdas](/wiremod/wire/wiki/E2-Guide:-Lambdas)** - In-depth examples on using lambdas
-- **[Ops](/wiremod/wire/wiki/E2-Guide:-Ops)** - Understand the ops system
-- **[Physics](/wiremod/wire/wiki/E2:-Physics)** - Moving entities using vanilla E2
-
-### External Guides
-
-Note that most of these are outdated and no longer reflect good E2 coding practices.
+Please note that any guides covering Expression 2 in this list are likely outdated.  They may showcase wrong or archaic methods of doing things.
 
 * [Expression 2 Guide](https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index0548-2.html)
 * [Expression 2 Examples](https://www.maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/index3edb.html)
@@ -33,7 +20,7 @@ Check out the [tutorial list](https://web.archive.org/web/20160324213016/http://
 Still can't find the tutorial you need?
 Ask a question in [the subreddit](https://www.reddit.com/r/wiremod) or the [Discord server](https://discord.gg/cqJ45CT).
 
-## Tooling
+## Expression 2 Tooling
 * [Expression 2 syntax highlighting for Notepad++](https://web.archive.org/web/20160521002143/http://www.wiremod.com/forum/expression-2-discussion-help/11698-e2-highlighting-notepad.html)
 * [E2Edit, a stand alone expression 2 editor. By itsbth](https://web.archive.org/web/20130313203732/http://www.wiremod.com/forum/expression-1-2/19467-e2edit-write-e2-anywhere.html)
 * [Expression2 Syntax Highlighting for VSCode](https://github.com/Vurv78/Expression-LS)
