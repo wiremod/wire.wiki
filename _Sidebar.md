@@ -259,5 +259,5 @@ TBD
 
 </details>
 
-## Extras
+## Extras 🔭
 * [Legacy Guides & Tooling](https://github.com/wiremod/wire/wiki/Expression-2-Guides-&-Tooling)
