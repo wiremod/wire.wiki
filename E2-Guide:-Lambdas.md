@@ -169,11 +169,11 @@ if(Functions:exists(Command)) {
 
 If we were to run this now, we'll just keep getting the unknown command error because, of course, we haven't made any commands yet. So, let's see how simple it is to add new ones. I'll define some basic ones. At the top of our code, right after where we initialized `Functions`, we can add new functions just like so:
 ```ruby
-Functions["ping"] = function(_:array) {
+Functions["ping", function] = function(_:array) {
     print("Pong!")
 }
 
-Functions["hurt"] = function(Args:array) {
+Functions["hurt", function] = function(Args:array) {
     let Name = Args[1, string]
     let Player = findPlayerByName(Name)
     if(Player) {
