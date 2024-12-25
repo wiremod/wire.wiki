@@ -1,13 +1,13 @@
-## Expression 2 ⚙️
-* [Home](https://github.com/wiremod/wire/wiki/Expression-2) 🏠
+## [Expression 2](https://github.com/wiremod/wire/wiki/Expression-2) ⚙️
+### Getting Started 🕊
 * [Syntax](https://github.com/wiremod/wire/wiki/Expression-2-Syntax) 🔣
 * [Directives](https://github.com/wiremod/wire/wiki/Expression-2-Directives) 🎛️
 * [Editor](https://github.com/wiremod/wire/wiki/Expression-2-Editor) 🖥️
-* [Events](https://github.com/wiremod/wire/wiki/Expression-2-Events) 🌟 (new!)
 
-### Tutorials (In learning order) 🎓
+### Guides (In learning order) 🎓
 * [Learning & Getting Help](https://github.com/wiremod/wire/wiki/E2:-Learning-and-getting-help) 📚
 * [Triggers](https://github.com/wiremod/wire/wiki/E2:-Triggers) ⏲️
+* [Events](https://github.com/wiremod/wire/wiki/Expression-2-Events)
 * [Tips & Tricks](https://github.com/wiremod/wire/wiki/E2:-Tips-and-Tricks) 📘
 * [Find Functions](https://github.com/wiremod/wire/wiki/E2:-Find-Functions) 🔍
 * [Physics](https://github.com/wiremod/wire/wiki/E2:-Physics) 🚀
