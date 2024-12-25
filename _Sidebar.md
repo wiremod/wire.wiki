@@ -1,4 +1,4 @@
-## Expression 2 ⚛️
+## Expression 2 ⚙️
 * [Home](https://github.com/wiremod/wire/wiki/Expression-2) 🏠
 * [Syntax](https://github.com/wiremod/wire/wiki/Expression-2-Syntax) 🔣
 * [Directives](https://github.com/wiremod/wire/wiki/Expression-2-Directives) 🎛️
@@ -90,7 +90,7 @@
 * 🟧 [Sound Emitter](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Sound_Emitter)
 * 🟧 [Text Screen](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Text_Screen)
 
-### Render
+### Render 🖌
 * 🟩 [Cam Controller](https://github.com/wiremod/wire/wiki/Tool:-Cam-Controller)
 * 🟧 [Colorer](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Colorer)
 * 🟧 [FX Emitter](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Wire_FX_Emitter)
@@ -164,7 +164,7 @@
 * 🟥 [Simulate Data](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Simulate_Data&action=edit&redlink=1)
 * 🟩 [Wiring](https://github.com/wiremod/wire/wiki/Tool:-Wiring)
 
-### RFID
+### RFID 💳
 * 🟥 [Beam Reader](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Beam_Reader&action=edit&redlink=1)
 * 🟥 [Implanter](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Implanter&action=edit&redlink=1)
 * 🟥 [Reader](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Reader&action=edit&redlink=1)
