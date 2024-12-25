@@ -1,19 +1,23 @@
+* [Home](https://github.com/wiremod/wire/wiki) 🏠
+
 ## [Expression 2](https://github.com/wiremod/wire/wiki/Expression-2) ⚙️
 ### Getting Started 🕊
 * [Syntax](https://github.com/wiremod/wire/wiki/Expression-2-Syntax) 🔣
 * [Directives](https://github.com/wiremod/wire/wiki/Expression-2-Directives) 🎛️
 * [Editor](https://github.com/wiremod/wire/wiki/Expression-2-Editor) 🖥️
+* [Ops](https://github.com/wiremod/wire/wiki/E2-Guide:-Ops) 📊
 
 ### Guides (In learning order) 🎓
 * [Learning & Getting Help](https://github.com/wiremod/wire/wiki/E2:-Learning-and-getting-help) 📚
 * [Triggers](https://github.com/wiremod/wire/wiki/E2:-Triggers) ⏲️
-* [Events](https://github.com/wiremod/wire/wiki/Expression-2-Events)
-* [Tips & Tricks](https://github.com/wiremod/wire/wiki/E2:-Tips-and-Tricks) 📘
+* [Events](https://github.com/wiremod/wire/wiki/Expression-2-Events) 🎬
 * [Find Functions](https://github.com/wiremod/wire/wiki/E2:-Find-Functions) 🔍
 * [Physics](https://github.com/wiremod/wire/wiki/E2:-Physics) 🚀
 * [EGP Basics](/wiremod/wire/wiki/E2-Guide:-EGP-Basics) 📈
+* [Lambdas](https://github.com/wiremod/wire/wiki/E2-Guide:-Lambdas) λ
+* [Tips & Tricks](https://github.com/wiremod/wire/wiki/E2:-Tips-and-Tricks) 📘
 
-### Extras ❔
+### Extras
 * [Guides & Tooling](https://github.com/wiremod/wire/wiki/Expression-2-Guides-&-Tooling)
 
 
