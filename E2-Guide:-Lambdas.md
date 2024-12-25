@@ -18,31 +18,35 @@ If you want to do any of the following...
 
 Lambdas are your solution!
 
-## Closures
+## Closures 📦
 
 [Closures](https://en.wikipedia.org/wiki/Closure_(computer_programming)) are a feature in programming that allow functions to pass local values to new functions. Consider the following scenario, where we have a function that inputs a number, and returns a function that uses that input, without being passed the input directly.
 ```ruby
-let MakeIncrementer = function(X:number) {
+function function makeIncrementer(X:number) {
     return function() {
         X += 1
         return X
     }
 }
 
-let IncrementFromOne = MakeIncrementer(1)
+let IncrementFromOne = makeIncrementer(1)
 
 print(IncrementFromOne()[number]) # prints 2
 print(IncrementFromOne()[number]) # prints 3
 ```
-So, what just happened here? We called `MakeIncrementer` which returns a function that uses the *X* parameter of `MakeIncrementer`. Because the scope of the returned anonymous function contained *X*, it was able to access it, much like accessing a global variable in a normal function.
+So, what just happened here? 
+- We called `makeIncrementer` with an argument of `X = 1`
+- `makeIncrementer` returned a function that needs the enclosing scope it was created in to work (it relies on `X`), hence the name "closure".
+- When we call `IncrementFromOne`, it increments the captured `X` and returns the result of that.
+- Each subsequent call, `IncrementFromOne` remembers what `X` was last time and returns increasing values accordingly!
 
 You can depend on this behavior being isolated across two different calls of `MakeIncrementer`. Consider if we wanted two "incrementers" starting from different numbers. Conventional logic may think that one will overwrite the other, but you'll be pleasantly surprised to find that's not the case.
 ```ruby
-let IncrementFromZero = MakeIncrementer(0)[function]
+let IncrementFromZero = makeIncrementer(0)
 
 print(IncrementFromZero()[number]) # Prints 1
 
-let IncrementFromTen = MakeIncrementer(10)[function]
+let IncrementFromTen = makeIncrementer(10)
 
 print(IncrementFromTen()[number]) # Prints 11
 print(IncrementFromZero()[number]) # Prints 2
@@ -50,43 +54,43 @@ print(IncrementFromTen()[number]) # Prints 12
 ```
 So, what we see here is that if we define a function, all the local variables (called *upvalues*) inside that function can be used as though they were its own, even if they aren't defined globally or in the function itself.
 
-### Closure Warnings
-Be careful when using objects, tables, and arrays within a closure. They won't act like you expect them to do. Consider the following example, where we pass a table and then modify it.
+### ⚠️ BUT!
+Be careful about what kinds of objects you try to capture with closures.  If they aren't *primitives* (numbers or strings), you'll end up capturing a reference to the object rather than a true copy of it!  This may lead to maddening "wtf is happening" kinds of behavior!
 ```ruby
-let Closure = function(T:table) {
+function function makeEvilIncrementer(T:table) {
     return function() {
-        print(T[1, number])
+        T["x", number] = ["x", number] + 1
+        return T["x", number]
     }
 }
 
-let Table = table(12345, 67890)
+let NumberInATable = table("x" = 1)
 
-let Func1 = Closure(Table)[function]
+let EvilIncrementer1 = makeEvilIncrementer(NumberInATable)
+let EvilIncrementer2 = makeEvilIncrementer(NumberInATable)
 
-Func1() # Prints 12345
+print(EvilIncrementer1()[number]) # Prints 2
+print(EvilIncrementer2()[number]) # Prints 3 (????)
 
-Table[1] = 100
+NumberInATable["x", number] = -1
 
-let Func2 = Closure(Table)[function]
-
-Func1() # Prints 100
-Func2() # Prints 100
+print(EvilIncrementer2()[number]) # 0 (???????)
 ```
-As you see, both `Func1` and `Func2` are outputting the modified *Table*, despite `Func1` being created before it was modified. This is because tables are passed *by reference*, which means that when you call a function with a table, you're getting the same table, not a copy of it. Any modifications to the table inside the function are applied to the same table, and any closure that uses that table is using that same table, too. What can be done to fix this? Well, we can simply clone the table or create a new table.
+The closure's upvalue is only a reference to the original `NumberInATable`, and NOT a reference to a copy.  For non-primitive values, making a copy is your responsibility!
+
+So how do we fix the above behavior?
+Tables have a convenient method called `:clone()` that makes copying them easy:
 ```ruby
-let Table = table(12345, 67890)
-
-let Func1 = Closure(Table)[function]
-
-Func1() # Prints 12345
-
-Table = table(100) # Creates a new table and replaces *Table*'s reference to it
-
-let Func2 = Closure(Table)[function]
-
-Func1() # Prints 12345
-Func2() # Prints 100
+function function makeLessEvilIncrementer(T:table) {
+    T = T:clone()       # redefine the upvalue as a copy of itself
+    return function() { # now carry on as usual
+        T["x", number] = ["x", number] + 1
+        return T["x", number]
+    }
+}
 ```
+Careful using this method as a bandaid fix though—deep copying a table can get expensive fast!
+
 
 <!--
 ## Timers
