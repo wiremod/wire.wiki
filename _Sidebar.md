@@ -260,4 +260,4 @@ TBD
 </details>
 
 ## Extras 🔭
-* [Legacy Guides & Tooling](https://github.com/wiremod/wire/wiki/Expression-2-Guides-&-Tooling)
+* [Legacy Guides & Tooling](https://github.com/wiremod/wire/wiki/Legacy-Guides-&-Expression-2-Tooling)
