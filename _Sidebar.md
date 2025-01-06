@@ -261,3 +261,4 @@ TBD
 
 ## Extras 🔭
 * [Legacy Guides & Tooling](https://github.com/wiremod/wire/wiki/Legacy-Guides-&-Expression-2-Tooling)
+* [Lua Patterns Viewer](https://gitspartv.github.io/lua-patterns/)
