@@ -6,7 +6,7 @@ This articles covers how to find entities in the world using E2's find functions
     * [Filters](#find-filters)  
         * _[Example](#example)_
         * _[Filter Flowchart](#filter-flowchart)_
-    * [2. Actual Find Operation](#2-actual-find-operation)
+    * [Queries](#find-queries)
     * [3. Clipping](#3-clipping)
     * [4. Results](#4-results)
 * [Examples](#examples)
@@ -27,7 +27,7 @@ By default, the rate limit is **20 per second** with a burst limit of up to 10 p
 Pretty much all remaining find functions can be divided into 4 groups and only work correctly when used in order:
 
 1. If applicable, define your [find filters](#find-filters).
-2. Make **one** [query](#2-actual-find-operation)
+2. Make **one** [query](#find-queries)
 3. If you want, [clip the results](#3-clipping) and/or `sortByDistance` (and you can do this **as often** as you want!)
 4. [Retrieve the results](#4-results) (else it was all for nothing, right?)
 5. You **may** now go back to *any* previous point and continue again from there. Black/whitelist and last results are stored until you change them again (or reset the E2).
@@ -70,11 +70,11 @@ This whitelist will allow any entities that fit **ANY** (but at least one) of th
   <img src="https://github.com/user-attachments/assets/f2cbdab8-afb0-4866-a132-313c6c4a18e6" width="600" alt="Expression 2 Find Flowchart">
 </p>
 
-## 2. Actual Find Operation
+## Find Queries
 
-These are the functions that will actually search and filter for the entities, and the only ones that actually count against the quota. They are just proxies for lua functions, so check those out for more in-depth information.
+These are the functions that actually prompt the engine to look for entities.  These all count towards the [find quota](#rate-limits).
 
-All these function return the **number of entities found**, see [below](#4-results) on how to get actual entities to use in E2.
+These functions return the **number of entities found**. &nbsp;See [below](#4-results) for retrieving the actual entities.
 
 | Function | Parameters | Explaination | Lua backend|
 |-:|:-|:-|-:|
@@ -84,6 +84,9 @@ All these function return the **number of entities found**, see [below](#4-resul
 |findInSphere|vector Center, number Radius| finds all entities with the radius around the center | [ents.findInSphere](https://wiki.facepunch.com/gmod/ents.FindInSphere)
 |findInBox|vector min, vector max| finds all entities inside the world-axis aligned box (`min <= pos <= max` for X, Y and Z) | [ents.findInBox](https://wiki.facepunch.com/gmod/ents.FindInBox)
 |findInCone|vector tip, vector direction, number length, number degree | See below | custom implementation
+
+> [!Important]
+> findByModel and findByClass do NOT use Lua patterns, unlike their filter counterparts.
 
 `findInCone` is a complicated one, it finds all entities which are within a certain angle from the direction and within the length.  
 It is much easier to just show an example usecase:
