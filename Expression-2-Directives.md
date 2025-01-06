@@ -60,7 +60,11 @@ Note:
 * If you for some reason need to get an old version of your E2 from a dupe, you will have to temporarily change the name of your E2 so that the autoupdate feature doesn't find the file. Then it'll silently fail and leave you with the old code.
 
 ## ``@strict``
-This makes E2 throw [runtime errors](https://github.com/wiremod/wire/wiki/Expression-2-Syntax#exception-handling) on edge cases, unsafe practices, and other things that might be the source of bugs.
+> [!NOTE]
+> It is STRONGLY suggested to always leave the strict directive in your e2.
+> At this point, some compiler features are only available with strict mode, thus non-strict mode is only left to support backwards compability.
+
+This makes E2 throw [runtime errors](https://github.com/wiremod/wire/wiki/Expression-2-Syntax#exception-handling) on edge cases, unsafe practices, and other things that might be the source of bugs. (But also brings a lot of new features and optimizations)
 
 Take this example for instance:
 ```golo
@@ -71,5 +75,3 @@ If the server doesn't have `"some/custom/model.mdl"`, you'll end up with an inva
 
 Without `@strict`, this silently fails and tries to carry on like nothing happened.  
 However, WITH `@strict`, it will throw a **hard error** and **shut down the E2** if not handled in a [try/catch](https://github.com/wiremod/wire/wiki/Expression-2-Syntax#exception-handling) block.
-
-This directive is especially useful for debugging, and it's recommended to leave it on for new E2s.
