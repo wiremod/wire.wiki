@@ -7,8 +7,8 @@ This articles covers how to find entities in the world using E2's find functions
         * _[Example](#example)_
         * _[Filter Flowchart](#filter-flowchart)_
     * [Queries](#find-queries)
-    * [3. Clipping](#3-clipping)
-    * [4. Results](#4-results)
+    * [Clipping](#3-clipping)
+    * [Results](#4-results)
 * [Examples](#examples)
 
 # Important: Rate Limits
@@ -97,7 +97,7 @@ See the [wiremod source](https://github.com/wiremod/wire/blob/master/lua/entitie
 
 Note that the E2 will never find itself or certain "weird" entities from the [hardcoded blacklist](https://github.com/wiremod/wire/blob/master/lua/entities/gmod_wire_expression2/core/find.lua#L46), like spawnpoints or the physgun beam.
 
-## 3. Clipping
+## Clipping
 
 After a find operation the results are stored internally, and can efficiently be filtered by lua using the `findClipFrom*` (to exclude something) and `findClipTo*` (to exclude everything else).  
 You won't need these for most things, so feel free to skip this section.
@@ -115,7 +115,7 @@ Internally it checks if the direction from `Origin` to the entity is within 90 d
 Note that there is no `findClipFromRegion`, as you just have to negate the direction vector to get the opposite side of the plane.
 Again a practical example: `(Player:shootPos(), vec(0,0,1))` would mean everything "above" (but **not just** straight above) the players eye position.  
 
-## 4. Results
+## Results
 
 `findSortByDistance(vector position)` doesn't strictly fit in this phase, but it is quite useful. It will sort all entities in the result list by their distance from the given position from near to far and also return the number of entities in the list.
 
