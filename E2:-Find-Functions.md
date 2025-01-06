@@ -1,89 +1,74 @@
-Table of Contents
-=================
+This articles covers how to find entities in the world using E2's find functions.
 
-   * [Quota](#quota)
-   * [Usage](#usage)
-      * [1. Whitelist and Blacklist](#1-whitelist-and-blacklist)
-         * [Filters](#filters)
-         * [Whitelist](#whitelist)
-         * [Example](#example)
-         * [Blacklist](#blacklist)
-      * [2. Actual Find Operation](#2-actual-find-operation)
-      * [3. Clipping](#3-clipping)
-      * [4. Results](#4-results)
-   * [Examples](#examples)
+## Table of Contents
+* **[Important: Rate Limits](#rate-limits)**
+* **[Usage](#usage)**  
+    * [Filters](#find-filters)  
+        * _[Example](#example)_
+        * _[Filter Flowchart](#filter-flowchart)_
+    * [2. Actual Find Operation](#2-actual-find-operation)
+    * [3. Clipping](#3-clipping)
+    * [4. Results](#4-results)
+* [Examples](#examples)
 
+# Important: Rate Limits
+To prevent players from crashing or lagging servers, E2 limits the rate you can perform find queries with.  
+These queries are any find functions that return one or more entities, _including_ the `findPlayerBy` functions.  
+By default, the rate limit is **20 per second** with a burst limit of up to 10 per tick.
 
-# Quota
-There is a limit to how many find operations you can do over time.  
-By default this is **up to 10 operations per chip**, which regenerate at a rate of 20 per second.
+**If you exceed either, your find results will come back empty until you're under the limit again!**
 
-This means you can run up to 10 operations at once, and it will take 500ms to completely fill the qouta back up.  
-You could also constantly run one operation every 50ms (about once every 4 ticks).
+`findCanQuery()` will return if you can currently query at least once, and `findCount()` will tell you how many queries you have left.  
+`findMax()` and `findUpdateRate()` will get you the burst limit and regeneration interval (time in seconds to regenerate by one) respectively.
 
-`findCanQuery()` will return if you can currently query at least once, `findCount()` will get you the currently remaining calls.  
-`findMax()` and `findUpdateRate()` will get you the max find amount and regeneration rate (time in seconds to regenerate by one) respectively.
-
-Note: `findPlayerBy*` work seperately from the filter systems, but **share the same quota**, so make sure to use these functions as sparingly as possible and cache the results.
 
 # Usage
 
 Pretty much all remaining find functions can be divided into 4 groups and only work correctly when used in order:
 
-* 1: First you **can** [setup a whitelist and/or blacklist](#1-whitelist-and-blacklist).
-* 2: Then you **have** to call **one** [find operation](#2-actual-find-operation)
-* 3: Now you **can** [clip the results](#3-clipping) **as often** as you want, and/or `sortByDistance`
-* 4: Finally you **should** [retrieve the results](#4-results) (else it was all for nothing, right?)
-* (5:) You **may** now go back to *any* previous point and continue again from there. Black/whitelist and last results are stored until you change them again (or reset the E2).
+1. If applicable, define your [find filters](#find-filters).
+2. Make **one** [query](#2-actual-find-operation)
+3. If you want, [clip the results](#3-clipping) and/or `sortByDistance` (and you can do this **as often** as you want!)
+4. [Retrieve the results](#4-results) (else it was all for nothing, right?)
+5. You **may** now go back to *any* previous point and continue again from there. Black/whitelist and last results are stored until you change them again (or reset the E2).
 
-## 1. Whitelist and Blacklist
+## Find Filters
+These are what I always see people (including myself) get wrong the most often. &nbsp;And I don't blame them either, the find blacklist & whitelist are rather poorly documented in the e2helper.
 
-### Filters
+- `findInclude` functions add stuff to the whitelist
+- `findDisallow` functions block things that would otherwise pass due to the whitelist
+- `findExclude` functions add stuff to the blacklist
+- `findAllow` functions allow things that would otherwise be blocked by the blacklist
 
-Filters you can use in the whitelist and blacklist are:
-
+These "prefixes" can be combined with the following filter types for a wide variety of use-cases:
 |Filter | Input | Info |
-|-:|:-|:-|
-|Class | string | Uses lua patterns, see note below |
-|Model | string | Uses lua patterns, see note below |
-|Entity | entity | |
-|Entities | array (of entities) | same list as Entity |
-|PlayerProps | entity (player) | props owned by that player|
+|:-|:-|:-|
+|`class` | string | Uses Lua patterns, see note below |
+|`model` | string | Uses Lua patterns, see note below |
+|`entity` | entity | |
+|`entities` | array (of entities) | same list as Entity |
+|`playerProps` | entity (player) | props owned by that player|
 
 > [!Note]
-> Class and Model filters will use Luas `string.match` to check if the class/model matches a whitelist entry, which uses [patterns](https://www.lua.org/pil/20.2.html), which are similar to RegEx, but less powerful.  
-> This means that if you put just "prop", it will match as long as "prop" *anywhere* in the class/model. See the examples below for some common usecases.
-
-Below those filters are replaced with `*`, so `findInclude*` refers to `findIncludeClass/findIncludeModel/...`
-
-All these function have no return value.
-
-### Whitelist
-
-`findInclude*` will add a filter to the whitelist, that **all following** find operations will obey.
-You can add as many filter criteriums as you want, but they will be **additive**, so all entites that fit any of the filters will be allowed.
-
-If you leave a filter type empty it will allow everything by default. You can clear the whitelist with `findClearWhitelist()` or `findClearWhite*List()`.
-
-To remove a specific filter from the whitelist you can use `findDisallow*`. This has to match an existing filter entry to work.
-
-The Whitelist will stays as you set it up until you change it again or reset the E2. It **persists through executions**, so make sure to clear it if you want to use a different filter set..
+> Class and Model filters will use Lua's `string.match` (which uses [patterns](https://www.lua.org/pil/20.2.html)) to check if the class/model matches.  
+> This means that if you put just "prop", it will match as long as "prop" *anywhere* in the class/model. See the examples below for some common usecases.  
 
 ### Example
 
 ```
 findIncludeClass("prop") # All entites whose class contains "prop", ie "prop_physics" or "prop_vehicle"
-findIncludeClass("^prop_physics$") # Matching exactly "prop_physics", ie not "physics_prop_entity" 
+findIncludeClass("^prop_physics$") # Matching exactly "prop_physics", ie not "prop_physics_entity" 
 findIncludeClass("^gmod_wire_[eh]") # Class begins with "gmod_wire_e" or "gmod_wire_h" (Using lua patterns)
 findIncludeEntity(entity():isWeldedTo()) # Entity the E2 is placed on
 findIncludePlayerProps(owner()) # All props owned by E2 owner
 ```
-This whitelist will allow any entities that fit **ANY** (but at least one) of the above filters, so all your things, the entity the E2 is placed on as well as any entities which fit one of the class filters.
+This whitelist will allow any entities that fit **ANY** (but at least one) of the above filters, so all your things, the entity the E2 is placed on as well as any entities which fit one of the class filters.  The blacklist works in a similar way.
 
-### Blacklist
+### Filter Flowchart
 
-The blacklist works identical to the whitelist, except it will block props that match one it's filters instead of allowing only those. As above, a empty filter type will allow anything.
-The functions are `findExclude*` to add, `findAllow*` to remove, as well as `findClearBlacklist()` and `findClearBlack*List()`.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f2cbdab8-afb0-4866-a132-313c6c4a18e6" width="600" alt="Expression 2 Find Flowchart">
+</p>
 
 ## 2. Actual Find Operation
 
