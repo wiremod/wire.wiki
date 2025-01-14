@@ -13,6 +13,7 @@
 * [Physics](https://github.com/wiremod/wire/wiki/E2:-Physics) 🚀
 * [EGP Basics](/wiremod/wire/wiki/E2-Guide:-EGP-Basics) 📈
 * [Lambdas](https://github.com/wiremod/wire/wiki/E2-Guide:-Lambdas) λ
+* [Lambda Timers](https://github.com/wiremod/wire/wiki/E2-Guide:-Lambda-Timers) λ⏲️
 * [Tips & Tricks](https://github.com/wiremod/wire/wiki/E2:-Tips-and-Tricks) 📘
 
 ## Tools 🛠️
