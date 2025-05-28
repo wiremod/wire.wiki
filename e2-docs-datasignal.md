@@ -1,428 +1,486 @@
-[Jump to table of contents](#table-of-contents)
+[Jump to table of contents](#default-extensions)
 
 # Datasignal
 
-dsSend[Direct](SignalName:string, SignalGroup:string, [SignalScope:number], ...)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), Tracedata)
-
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Matrix4](Type-Matrix4.png "Matrix4"))
-
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![WireLink](Type-WireLink.png "WireLink"))
-
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), Stcontrol)
-
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Vector2](Type-Vector2.png "Vector2"))
-
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), Effect)
-
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Number](Type-Number.png "Number"))
-
- (10 ops)
-
 ### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Bone](Type-Bone.png "Bone"))
 
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![RangerData](Type-RangerData.png "RangerData"))
-
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Matrix](Type-Matrix.png "Matrix"))
-
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), Ftrace)
-
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
-
- (10 ops)
+ (20 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Matrix4](Type-Matrix2.png "Matrix2"))
 
- (10 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Entity](Type-Entity.png "Entity"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![RangerData](Type-RangerData.png "RangerData"))
 
- (10 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Angle](Type-Angle.png "Angle"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![WireLink](Type-WireLink.png "WireLink"))
 
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![String](Type-String.png "String"))
-
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Array](Type-Array.png "Array"))
-
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Quaternion](Type-Quaternion.png "Quaternion"))
-
- (10 ops)
-
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Vector4](Type-Vector4.png "Vector4"))
-
- (10 ops)
+ (20 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Vector](Type-Vector.png "Vector"))
 
- (10 ops)
+ (20 ops)
+
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Vector2](Type-Vector2.png "Vector2"))
+
+ (20 ops)
+
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
+
+ (20 ops)
+
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Matrix](Type-Matrix.png "Matrix"))
+
+ (20 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Table](Type-Table.png "Table"))
 
- (10 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Bone](Type-Bone.png "Bone"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Angle](Type-Angle.png "Angle"))
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Number](Type-Number.png "Number"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), Usercmd)
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Matrix4](Type-Matrix4.png "Matrix4"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), Collision)
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Quaternion](Type-Quaternion.png "Quaternion"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Quaternion](Type-Quaternion.png "Quaternion"))
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Array](Type-Array.png "Array"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), Effect)
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), Tracedata)
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Matrix4](Type-Matrix4.png "Matrix4"))
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Angle](Type-Angle.png "Angle"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Array](Type-Array.png "Array"))
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Vector](Type-Vector.png "Vector"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), Egpobject)
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Matrix](Type-Matrix.png "Matrix"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Entity](Type-Entity.png "Entity"))
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), Ftrace)
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Vector4](Type-Vector4.png "Vector4"))
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Matrix4](Type-Matrix2.png "Matrix2"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![Number](Type-Number.png "Number"))
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), Damage)
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Entity](Type-Entity.png "Entity"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), Function)
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![String](Type-String.png "String"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), ![String](Type-String.png "String"))
 
- (15 ops)
+ (20 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![WireLink](Type-WireLink.png "WireLink"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"), Movedata)
 
- (15 ops)
+ (20 ops)
+
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), Collision)
+
+ (25 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Vector4](Type-Vector4.png "Vector4"))
 
- (15 ops)
+ (25 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), Effect)
 
- (15 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Vector2](Type-Vector2.png "Vector2"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), Usercmd)
 
- (15 ops)
+ (25 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Table](Type-Table.png "Table"))
 
- (15 ops)
+ (25 ops)
+
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), Egpobject)
+
+ (25 ops)
+
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Vector2](Type-Vector2.png "Vector2"))
+
+ (25 ops)
+
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Array](Type-Array.png "Array"))
+
+ (25 ops)
+
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), Damage)
+
+ (25 ops)
+
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Quaternion](Type-Quaternion.png "Quaternion"))
+
+ (25 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![RangerData](Type-RangerData.png "RangerData"))
 
- (15 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), Stcontrol)
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
 
- (15 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Quaternion](Type-Quaternion.png "Quaternion"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), Movedata)
 
- (20 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), Effect)
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![WireLink](Type-WireLink.png "WireLink"))
 
- (20 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Table](Type-Table.png "Table"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), Function)
 
- (20 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Array](Type-Array.png "Array"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![String](Type-String.png "String"))
 
- (20 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Entity](Type-Entity.png "Entity"))
 
- (20 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), Tracedata)
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Number](Type-Number.png "Number"))
 
- (20 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Vector2](Type-Vector2.png "Vector2"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Matrix4](Type-Matrix2.png "Matrix2"))
 
- (20 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Angle](Type-Angle.png "Angle"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Matrix4](Type-Matrix4.png "Matrix4"))
 
- (20 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![WireLink](Type-WireLink.png "WireLink"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Vector](Type-Vector.png "Vector"))
 
- (20 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![RangerData](Type-RangerData.png "RangerData"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Bone](Type-Bone.png "Bone"))
 
- (20 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Vector4](Type-Vector4.png "Vector4"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Matrix](Type-Matrix.png "Matrix"))
 
- (20 ops)
+ (25 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Bone](Type-Bone.png "Bone"))
+### ![Number](Type-Number.png "Number") = dsSendDirect(![String](Type-String.png "String"), ![Array](Type-Array.png "Array"), ![Angle](Type-Angle.png "Angle"))
 
- (20 ops)
-
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), Stcontrol)
-
- (20 ops)
-
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), Ftrace)
-
- (20 ops)
-
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Matrix4](Type-Matrix2.png "Matrix2"))
-
- (20 ops)
-
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"))
-
- (20 ops)
+ (25 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![String](Type-String.png "String"))
 
- (20 ops)
+ (30 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Matrix4](Type-Matrix4.png "Matrix4"))
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), Effect)
 
- (20 ops)
+ (30 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Matrix](Type-Matrix.png "Matrix"))
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Bone](Type-Bone.png "Bone"))
 
- (20 ops)
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), Function)
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![WireLink](Type-WireLink.png "WireLink"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), Movedata)
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Vector4](Type-Vector4.png "Vector4"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![RangerData](Type-RangerData.png "RangerData"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
+
+ (30 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Entity](Type-Entity.png "Entity"))
 
- (20 ops)
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Quaternion](Type-Quaternion.png "Quaternion"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Table](Type-Table.png "Table"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Matrix4](Type-Matrix4.png "Matrix4"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Angle](Type-Angle.png "Angle"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), Egpobject)
+
+ (30 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Vector](Type-Vector.png "Vector"))
 
- (20 ops)
+ (30 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Entity](Type-Entity.png "Entity"))
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), Collision)
 
- (20 ops)
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Vector2](Type-Vector2.png "Vector2"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Array](Type-Array.png "Array"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Matrix4](Type-Matrix2.png "Matrix2"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Matrix](Type-Matrix.png "Matrix"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), Damage)
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), Usercmd)
+
+ (30 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
 
- (20 ops)
-
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), Tracedata)
-
- (20 ops)
+ (30 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
 
- (20 ops)
+ (30 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), Stcontrol)
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), Usercmd)
 
- (20 ops)
-
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Vector2](Type-Vector2.png "Vector2"))
-
- (20 ops)
-
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Table](Type-Table.png "Table"))
-
- (20 ops)
-
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![String](Type-String.png "String"))
-
- (20 ops)
+ (30 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![RangerData](Type-RangerData.png "RangerData"))
 
- (20 ops)
-
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Matrix4](Type-Matrix2.png "Matrix2"))
-
- (20 ops)
-
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), Effect)
-
- (20 ops)
-
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Matrix4](Type-Matrix4.png "Matrix4"))
-
- (20 ops)
-
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), Ftrace)
-
- (20 ops)
-
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Quaternion](Type-Quaternion.png "Quaternion"))
-
- (20 ops)
+ (30 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![WireLink](Type-WireLink.png "WireLink"))
 
- (20 ops)
+ (30 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Angle](Type-Angle.png "Angle"))
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Vector2](Type-Vector2.png "Vector2"))
 
- (20 ops)
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Table](Type-Table.png "Table"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), Movedata)
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Matrix4](Type-Matrix2.png "Matrix2"))
+
+ (30 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Matrix](Type-Matrix.png "Matrix"))
 
- (20 ops)
+ (30 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Vector4](Type-Vector4.png "Vector4"))
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Matrix4](Type-Matrix4.png "Matrix4"))
 
- (20 ops)
+ (30 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Bone](Type-Bone.png "Bone"))
 
- (20 ops)
+ (30 ops)
 
-### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Vector](Type-Vector.png "Vector"))
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), Damage)
 
- (20 ops)
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Vector4](Type-Vector4.png "Vector4"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Entity](Type-Entity.png "Entity"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![String](Type-String.png "String"))
+
+ (30 ops)
+
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Angle](Type-Angle.png "Angle"))
+
+ (30 ops)
 
 ### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Array](Type-Array.png "Array"))
 
- (20 ops)
+ (30 ops)
 
-### ![Matrix4](Type-Matrix4.png "Matrix4") = dsGetMatrix4()
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), Egpobject)
 
-Returns the received matrix4 (5 ops)
+ (30 ops)
 
-### ![Matrix4](Type-Matrix2.png "Matrix2") = dsGetMatrix2()
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), Function)
 
-Returns the received matrix2 (5 ops)
+ (30 ops)
 
-### ![Vector4](Type-Vector4.png "Vector4") = dsGetVector4()
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Quaternion](Type-Quaternion.png "Quaternion"))
 
-Returns the received vector4 (5 ops)
+ (30 ops)
 
-### ![String](Type-String.png "String") = dsGetString()
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), Collision)
 
-Returns the received string (5 ops)
+ (30 ops)
 
-### ![Vector](Type-Vector.png "Vector") = dsGetVector()
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), ![Vector](Type-Vector.png "Vector"))
 
-Returns the received vector (5 ops)
+ (30 ops)
 
-### ![Number](Type-Number.png "Number") = dsGetNumber()
+### ![Number](Type-Number.png "Number") = dsSend(![String](Type-String.png "String"), ![String](Type-String.png "String"), ![Number](Type-Number.png "Number"), Effect)
 
-Returns the received number (5 ops)
-
-### Ftrace = dsGetFtrace()
-
-Returns the received ftrace (5 ops)
-
-### ![WireLink](Type-WireLink.png "WireLink") = dsGetWirelink()
-
-Returns the received wirelink (5 ops)
-
-### ![Entity](Type-Entity.png "Entity") = dsGetEntity()
-
-Returns the received entity (5 ops)
+ (30 ops)
 
 ### ![Bone](Type-Bone.png "Bone") = dsGetBone()
 
-Returns the received bone (5 ops)
+Returns the received bone (15 ops)
 
-### ![RangerData](Type-RangerData.png "RangerData") = dsGetRanger()
+### ![Number](Type-Number.png "Number") = dsGetNumber()
 
-Returns the received ranger (5 ops)
+Returns the received number (15 ops)
 
-### ![Table](Type-Table.png "Table") = dsGetTable()
+### ![Vector](Type-Vector.png "Vector") = dsGetVector()
 
-Returns the received table (5 ops)
+Returns the received vector (15 ops)
 
-### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = dsGetComplex()
+### ![Matrix4](Type-Matrix4.png "Matrix4") = dsGetMatrix4()
 
-Returns the received complex (5 ops)
+Returns the received matrix4 (15 ops)
 
-### ![Matrix](Type-Matrix.png "Matrix") = dsGetMatrix()
+### ![WireLink](Type-WireLink.png "WireLink") = dsGetWirelink()
 
-Returns the received matrix (5 ops)
+Returns the received wirelink (15 ops)
 
-### ![Vector2](Type-Vector2.png "Vector2") = dsGetVector2()
+### ![String](Type-String.png "String") = dsGetString()
 
-Returns the received vector2 (5 ops)
+Returns the received string (15 ops)
 
-### Stcontrol = dsGetStcontrol()
+### Damage = dsGetDamage()
 
-Returns the received stcontrol (5 ops)
+Returns the received damage (15 ops)
+
+### ![Matrix4](Type-Matrix2.png "Matrix2") = dsGetMatrix2()
+
+Returns the received matrix2 (15 ops)
+
+### ![Vector4](Type-Vector4.png "Vector4") = dsGetVector4()
+
+Returns the received vector4 (15 ops)
+
+### Movedata = dsGetMovedata()
+
+Returns the received movedata (15 ops)
 
 ### ![Quaternion](Type-Quaternion.png "Quaternion") = dsGetQuaternion()
 
-Returns the received quaternion (5 ops)
+Returns the received quaternion (15 ops)
 
-### ![Angle](Type-Angle.png "Angle") = dsGetAngle()
+### Egpobject = dsGetEgpobject()
 
-Returns the received angle (5 ops)
+Returns the received egpobject (15 ops)
 
-### Tracedata = dsGetTracedata()
+### ![RangerData](Type-RangerData.png "RangerData") = dsGetRanger()
 
-Returns the received tracedata (5 ops)
+Returns the received ranger (15 ops)
 
-### Effect = dsGetEffect()
+### ![Entity](Type-Entity.png "Entity") = dsGetEntity()
 
-Returns the received effect (5 ops)
+Returns the received entity (15 ops)
+
+### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = dsGetComplex()
+
+Returns the received complex (15 ops)
+
+### ![Vector2](Type-Vector2.png "Vector2") = dsGetVector2()
+
+Returns the received vector2 (15 ops)
+
+### Collision = dsGetCollision()
+
+Returns the received collision (15 ops)
 
 ### ![Array](Type-Array.png "Array") = dsGetArray()
 
-Returns the received array (5 ops)
+Returns the received array (15 ops)
+
+### Function = dsGetFunction()
+
+Returns the received function (15 ops)
+
+### ![Table](Type-Table.png "Table") = dsGetTable()
+
+Returns the received table (15 ops)
+
+### Usercmd = dsGetUsercmd()
+
+Returns the received usercmd (15 ops)
+
+### ![Matrix](Type-Matrix.png "Matrix") = dsGetMatrix()
+
+Returns the received matrix (15 ops)
+
+### Effect = dsGetEffect()
+
+Returns the received effect (15 ops)
+
+### ![Angle](Type-Angle.png "Angle") = dsGetAngle()
+
+Returns the received angle (15 ops)
 
 ### dsClearGroups()
 

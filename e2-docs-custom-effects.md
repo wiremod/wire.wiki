@@ -1,4 +1,4 @@
-[Jump to table of contents](#table-of-contents)
+[Jump to table of contents](#default-extensions)
 
 # Custom/effects
 
@@ -16,7 +16,7 @@ Sets the start of the effect (1 ops)
 
 ### Effect = Effect:setMagnitude(![Number](Type-Number.png "Number") Mag)
 
-Sets the magnitude of the effect (1 ops)
+Sets the magnitude of the effect, Magnitude is the amount of particles you will be emitting. (1 ops)
 
 ### Effect = Effect:setAngles(![Angle](Type-Angle.png "Angle") Ang)
 
@@ -24,7 +24,7 @@ Sets the angle of the effect (1 ops)
 
 ### Effect = Effect:setScale(![Number](Type-Number.png "Number") Scale)
 
-Sets the scale of the effect (1 ops)
+Sets the scale of the effect, scale is the thickness of your effect. (1 ops)
 
 ### Effect = Effect:setEntity(![Entity](Type-Entity.png "Entity") Ent)
 
@@ -32,7 +32,7 @@ Sets the entity of the effect (1 ops)
 
 ### Effect = Effect:setNormal(![Vector](Type-Vector.png "Vector") Norm)
 
-Sets the normalized direction vector of the effect (1 ops)
+Sets the normalized direction vector of the effect, aka direction. (1 ops)
 
 ### Effect = Effect:setSurfaceProp(![Number](Type-Number.png "Number") Prop)
 
@@ -40,7 +40,7 @@ Sets the surface property index of the effect (1 ops)
 
 ### Effect = Effect:setRadius(![Number](Type-Number.png "Number") Radius)
 
-Sets the radius of the effect (1 ops)
+Sets the radius aka size of the effect (1 ops)
 
 ### Effect = Effect:setMaterialIndex(![Number](Type-Number.png "Number") Index)
 
@@ -73,3 +73,11 @@ Creates new attachment ID for the effect (1 ops)
 ### Effect:play(![String](Type-String.png "String") Name)
 
 Plays the effect with given name (eg. watersplash) (1 ops)
+
+### ![Number](Type-Number.png "Number") = effectCanPlay()
+
+Returns whether you can play an effect (or 0 if you've hit the burst limit) (1 ops)
+
+### ![Number](Type-Number.png "Number") = effectCanPlay(![String](Type-String.png "String") Name)
+
+Same as effectCanPlay(), but also checks if the specific effect is not allowed (1 ops)

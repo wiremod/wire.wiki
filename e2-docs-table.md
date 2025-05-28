@@ -1,4 +1,4 @@
-[Jump to table of contents](#table-of-contents)
+[Jump to table of contents](#default-extensions)
 
 # Table
 
@@ -8,7 +8,7 @@
 
 ### ![Table](Type-Table.png "Table"):clear()
 
-Clears the table (1 ops)
+Clears the table (3 ops)
 
 ### ![Number](Type-Number.png "Number") = ![Table](Type-Table.png "Table"):count()
 
@@ -42,13 +42,13 @@ Returns a new table with the typeids of the table (5 ops)
 
 Removes the specified entry from the array-part and returns 1 if removed (5 ops)
 
-### ![Number](Type-Number.png "Number") = ![Table](Type-Table.png "Table"):unset(![String](Type-String.png "String") Index)
-
-Force removes the specified entry from the table-part, without moving subsequent entries down and returns 1 if removed (5 ops)
-
 ### ![Number](Type-Number.png "Number") = ![Table](Type-Table.png "Table"):remove(![String](Type-String.png "String") Index)
 
 Removes the specified entry from the table-part and returns 1 if removed (5 ops)
+
+### ![Number](Type-Number.png "Number") = ![Table](Type-Table.png "Table"):unset(![String](Type-String.png "String") Index)
+
+Force removes the specified entry from the table-part, without moving subsequent entries down and returns 1 if removed (5 ops)
 
 ### ![Number](Type-Number.png "Number") = ![Table](Type-Table.png "Table"):unset(![Number](Type-Number.png "Number") Index)
 
@@ -64,7 +64,11 @@ Removes all entries of the specified type (5 ops)
 
 ### ![Table](Type-Table.png "Table") = ![Table](Type-Table.png "Table"):clone()
 
-Returns a copy of the table (10 ops)
+Returns a deep copy of the table. All sub-tables and arrays will be duplicated (10 ops)
+
+### ![Table](Type-Table.png "Table") = ![Table](Type-Table.png "Table"):copy()
+
+Returns a shallow copy of the table. All sub-tables and arrays will point to the same reference (10 ops)
 
 ### ![String](Type-String.png "String") = ![Table](Type-Table.png "Table"):id()
 
@@ -166,506 +170,578 @@ Returns an array with the keys of the table (5 ops)
 
 Returns an array with the values of the table (tables and arrays, which arrays do not support, are discarded) (5 ops)
 
-### ![Bone](Type-Bone.png "Bone") = ![Table](Type-Table.png "Table"):removeBone(![String](Type-String.png "String"))
+### Egpobject = ![Table](Type-Table.png "Table"):removeEgpobject(![String](Type-String.png "String"))
 
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### Effect = ![Table](Type-Table.png "Table"):removeEffect(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = ![Table](Type-Table.png "Table"):removeComplex(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![Matrix4](Type-Matrix4.png "Matrix4") = ![Table](Type-Table.png "Table"):removeMatrix4(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![Angle](Type-Angle.png "Angle") = ![Table](Type-Table.png "Table"):removeAngle(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![Quaternion](Type-Quaternion.png "Quaternion") = ![Table](Type-Table.png "Table"):removeQuaternion(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![Table](Type-Table.png "Table") = ![Table](Type-Table.png "Table"):removeTable(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### Stcontrol = ![Table](Type-Table.png "Table"):removeStcontrol(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![String](Type-String.png "String") = ![Table](Type-Table.png "Table"):removeString(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![Matrix](Type-Matrix.png "Matrix") = ![Table](Type-Table.png "Table"):removeMatrix(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![Matrix4](Type-Matrix2.png "Matrix2") = ![Table](Type-Table.png "Table"):removeMatrix2(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### Tracedata = ![Table](Type-Table.png "Table"):removeTracedata(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![Vector2](Type-Vector2.png "Vector2") = ![Table](Type-Table.png "Table"):removeVector2(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### Ftrace = ![Table](Type-Table.png "Table"):removeFtrace(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![WireLink](Type-WireLink.png "WireLink") = ![Table](Type-Table.png "Table"):removeWirelink(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![Entity](Type-Entity.png "Entity") = ![Table](Type-Table.png "Table"):removeEntity(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![Vector4](Type-Vector4.png "Vector4") = ![Table](Type-Table.png "Table"):removeVector4(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![Number](Type-Number.png "Number") = ![Table](Type-Table.png "Table"):removeNumber(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![RangerData](Type-RangerData.png "RangerData") = ![Table](Type-Table.png "Table"):removeRanger(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
-
-### ![Array](Type-Array.png "Array") = ![Table](Type-Table.png "Table"):removeArray(![String](Type-String.png "String"))
-
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
 
 ### ![Vector](Type-Vector.png "Vector") = ![Table](Type-Table.png "Table"):removeVector(![String](Type-String.png "String"))
 
-Removes the variable at the specified string index, with the specified type, and returns it (8 ops)
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
 
-### Effect = ![Table](Type-Table.png "Table"):removeEffect(![Number](Type-Number.png "Number"))
+### ![Matrix4](Type-Matrix2.png "Matrix2") = ![Table](Type-Table.png "Table"):removeMatrix2(![String](Type-String.png "String"))
 
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![Matrix4](Type-Matrix4.png "Matrix4") = ![Table](Type-Table.png "Table"):removeMatrix4(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### Damage = ![Table](Type-Table.png "Table"):removeDamage(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![Vector2](Type-Vector2.png "Vector2") = ![Table](Type-Table.png "Table"):removeVector2(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### Function = ![Table](Type-Table.png "Table"):removeFunction(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![Angle](Type-Angle.png "Angle") = ![Table](Type-Table.png "Table"):removeAngle(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![Array](Type-Array.png "Array") = ![Table](Type-Table.png "Table"):removeArray(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![Table](Type-Table.png "Table") = ![Table](Type-Table.png "Table"):removeTable(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![Vector4](Type-Vector4.png "Vector4") = ![Table](Type-Table.png "Table"):removeVector4(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![Number](Type-Number.png "Number") = ![Table](Type-Table.png "Table"):removeNumber(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![Entity](Type-Entity.png "Entity") = ![Table](Type-Table.png "Table"):removeEntity(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![String](Type-String.png "String") = ![Table](Type-Table.png "Table"):removeString(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### Collision = ![Table](Type-Table.png "Table"):removeCollision(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### Usercmd = ![Table](Type-Table.png "Table"):removeUsercmd(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![WireLink](Type-WireLink.png "WireLink") = ![Table](Type-Table.png "Table"):removeWirelink(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![Matrix](Type-Matrix.png "Matrix") = ![Table](Type-Table.png "Table"):removeMatrix(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = ![Table](Type-Table.png "Table"):removeComplex(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### Movedata = ![Table](Type-Table.png "Table"):removeMovedata(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![RangerData](Type-RangerData.png "RangerData") = ![Table](Type-Table.png "Table"):removeRanger(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![Quaternion](Type-Quaternion.png "Quaternion") = ![Table](Type-Table.png "Table"):removeQuaternion(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### ![Bone](Type-Bone.png "Bone") = ![Table](Type-Table.png "Table"):removeBone(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
+
+### Effect = ![Table](Type-Table.png "Table"):removeEffect(![String](Type-String.png "String"))
+
+Removes the variable at the specified string index, with the specified type, and returns it (18 ops)
 
 ### ![Angle](Type-Angle.png "Angle") = ![Table](Type-Table.png "Table"):removeAngle(![Number](Type-Number.png "Number"))
 
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
-### ![Number](Type-Number.png "Number") = ![Table](Type-Table.png "Table"):removeNumber(![Number](Type-Number.png "Number"))
+### Usercmd = ![Table](Type-Table.png "Table"):removeUsercmd(![Number](Type-Number.png "Number"))
 
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
-
-### ![Table](Type-Table.png "Table") = ![Table](Type-Table.png "Table"):removeTable(![Number](Type-Number.png "Number"))
-
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
-
-### ![Vector4](Type-Vector4.png "Vector4") = ![Table](Type-Table.png "Table"):removeVector4(![Number](Type-Number.png "Number"))
-
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
-
-### ![Vector](Type-Vector.png "Vector") = ![Table](Type-Table.png "Table"):removeVector(![Number](Type-Number.png "Number"))
-
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
-
-### ![Quaternion](Type-Quaternion.png "Quaternion") = ![Table](Type-Table.png "Table"):removeQuaternion(![Number](Type-Number.png "Number"))
-
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
 ### ![Vector2](Type-Vector2.png "Vector2") = ![Table](Type-Table.png "Table"):removeVector2(![Number](Type-Number.png "Number"))
 
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
-### Stcontrol = ![Table](Type-Table.png "Table"):removeStcontrol(![Number](Type-Number.png "Number"))
+### ![Quaternion](Type-Quaternion.png "Quaternion") = ![Table](Type-Table.png "Table"):removeQuaternion(![Number](Type-Number.png "Number"))
 
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
-### Ftrace = ![Table](Type-Table.png "Table"):removeFtrace(![Number](Type-Number.png "Number"))
+### ![Vector4](Type-Vector4.png "Vector4") = ![Table](Type-Table.png "Table"):removeVector4(![Number](Type-Number.png "Number"))
 
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
-### ![String](Type-String.png "String") = ![Table](Type-Table.png "Table"):removeString(![Number](Type-Number.png "Number"))
+### Effect = ![Table](Type-Table.png "Table"):removeEffect(![Number](Type-Number.png "Number"))
 
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
-
-### ![Bone](Type-Bone.png "Bone") = ![Table](Type-Table.png "Table"):removeBone(![Number](Type-Number.png "Number"))
-
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
-
-### ![Matrix4](Type-Matrix4.png "Matrix4") = ![Table](Type-Table.png "Table"):removeMatrix4(![Number](Type-Number.png "Number"))
-
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
-
-### ![RangerData](Type-RangerData.png "RangerData") = ![Table](Type-Table.png "Table"):removeRanger(![Number](Type-Number.png "Number"))
-
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
-
-### ![Matrix4](Type-Matrix2.png "Matrix2") = ![Table](Type-Table.png "Table"):removeMatrix2(![Number](Type-Number.png "Number"))
-
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
-
-### Tracedata = ![Table](Type-Table.png "Table"):removeTracedata(![Number](Type-Number.png "Number"))
-
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
 ### ![WireLink](Type-WireLink.png "WireLink") = ![Table](Type-Table.png "Table"):removeWirelink(![Number](Type-Number.png "Number"))
 
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
-### ![Entity](Type-Entity.png "Entity") = ![Table](Type-Table.png "Table"):removeEntity(![Number](Type-Number.png "Number"))
+### Damage = ![Table](Type-Table.png "Table"):removeDamage(![Number](Type-Number.png "Number"))
 
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
-### ![Array](Type-Array.png "Array") = ![Table](Type-Table.png "Table"):removeArray(![Number](Type-Number.png "Number"))
+### ![Bone](Type-Bone.png "Bone") = ![Table](Type-Table.png "Table"):removeBone(![Number](Type-Number.png "Number"))
 
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
+
+### ![Matrix4](Type-Matrix4.png "Matrix4") = ![Table](Type-Table.png "Table"):removeMatrix4(![Number](Type-Number.png "Number"))
+
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
+
+### ![String](Type-String.png "String") = ![Table](Type-Table.png "Table"):removeString(![Number](Type-Number.png "Number"))
+
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
+
+### Movedata = ![Table](Type-Table.png "Table"):removeMovedata(![Number](Type-Number.png "Number"))
+
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
 ### ![Matrix](Type-Matrix.png "Matrix") = ![Table](Type-Table.png "Table"):removeMatrix(![Number](Type-Number.png "Number"))
 
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
+
+### ![Matrix4](Type-Matrix2.png "Matrix2") = ![Table](Type-Table.png "Table"):removeMatrix2(![Number](Type-Number.png "Number"))
+
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
+
+### ![Table](Type-Table.png "Table") = ![Table](Type-Table.png "Table"):removeTable(![Number](Type-Number.png "Number"))
+
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
+
+### Collision = ![Table](Type-Table.png "Table"):removeCollision(![Number](Type-Number.png "Number"))
+
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
+
+### Egpobject = ![Table](Type-Table.png "Table"):removeEgpobject(![Number](Type-Number.png "Number"))
+
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
+
+### ![Number](Type-Number.png "Number") = ![Table](Type-Table.png "Table"):removeNumber(![Number](Type-Number.png "Number"))
+
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
+
+### ![Array](Type-Array.png "Array") = ![Table](Type-Table.png "Table"):removeArray(![Number](Type-Number.png "Number"))
+
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
 ### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = ![Table](Type-Table.png "Table"):removeComplex(![Number](Type-Number.png "Number"))
 
-Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (8 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
-### ![Table](Type-Table.png "Table"):pushWirelink(![WireLink](Type-WireLink.png "WireLink"))
+### ![Entity](Type-Entity.png "Entity") = ![Table](Type-Table.png "Table"):removeEntity(![Number](Type-Number.png "Number"))
 
-Adds the variable to the end of the table (10 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
-### ![Table](Type-Table.png "Table"):pushArray(![Array](Type-Array.png "Array"))
+### ![RangerData](Type-RangerData.png "RangerData") = ![Table](Type-Table.png "Table"):removeRanger(![Number](Type-Number.png "Number"))
 
-Adds the variable to the end of the table (10 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
-### ![Table](Type-Table.png "Table"):pushTracedata(Tracedata)
+### Function = ![Table](Type-Table.png "Table"):removeFunction(![Number](Type-Number.png "Number"))
 
-Adds the variable to the end of the table (10 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
-### ![Table](Type-Table.png "Table"):pushRanger(![RangerData](Type-RangerData.png "RangerData"))
+### ![Vector](Type-Vector.png "Vector") = ![Table](Type-Table.png "Table"):removeVector(![Number](Type-Number.png "Number"))
 
-Adds the variable to the end of the table (10 ops)
+Removes the variable at the specified numerical index, with the specified type, and returns it. All sequential keys will be moved down to fill the gap (18 ops)
 
-### ![Table](Type-Table.png "Table"):pushTable(![Table](Type-Table.png "Table"))
+### ![Table](Type-Table.png "Table"):pushCollision(Collision)
 
-Adds the variable to the end of the table (10 ops)
+Adds the variable to the end of the table (20 ops)
 
 ### ![Table](Type-Table.png "Table"):pushEffect(Effect)
 
-Adds the variable to the end of the table (10 ops)
+Adds the variable to the end of the table (20 ops)
 
-### ![Table](Type-Table.png "Table"):pushVector4(![Vector4](Type-Vector4.png "Vector4"))
+### ![Table](Type-Table.png "Table"):pushWirelink(![WireLink](Type-WireLink.png "WireLink"))
 
-Adds the variable to the end of the table (10 ops)
-
-### ![Table](Type-Table.png "Table"):pushStcontrol(Stcontrol)
-
-Adds the variable to the end of the table (10 ops)
-
-### ![Table](Type-Table.png "Table"):pushString(![String](Type-String.png "String"))
-
-Adds the variable to the end of the table (10 ops)
-
-### ![Table](Type-Table.png "Table"):pushComplex(![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
-
-Adds the variable to the end of the table (10 ops)
-
-### ![Table](Type-Table.png "Table"):pushFtrace(Ftrace)
-
-Adds the variable to the end of the table (10 ops)
-
-### ![Table](Type-Table.png "Table"):pushNumber(![Number](Type-Number.png "Number"))
-
-Adds the variable to the end of the table (10 ops)
-
-### ![Table](Type-Table.png "Table"):pushMatrix4(![Matrix4](Type-Matrix4.png "Matrix4"))
-
-Adds the variable to the end of the table (10 ops)
-
-### ![Table](Type-Table.png "Table"):pushBone(![Bone](Type-Bone.png "Bone"))
-
-Adds the variable to the end of the table (10 ops)
-
-### ![Table](Type-Table.png "Table"):pushEntity(![Entity](Type-Entity.png "Entity"))
-
-Adds the variable to the end of the table (10 ops)
-
-### ![Table](Type-Table.png "Table"):pushVector(![Vector](Type-Vector.png "Vector"))
-
-Adds the variable to the end of the table (10 ops)
-
-### ![Table](Type-Table.png "Table"):pushMatrix2(![Matrix4](Type-Matrix2.png "Matrix2"))
-
-Adds the variable to the end of the table (10 ops)
-
-### ![Table](Type-Table.png "Table"):pushQuaternion(![Quaternion](Type-Quaternion.png "Quaternion"))
-
-Adds the variable to the end of the table (10 ops)
-
-### ![Table](Type-Table.png "Table"):pushAngle(![Angle](Type-Angle.png "Angle"))
-
-Adds the variable to the end of the table (10 ops)
+Adds the variable to the end of the table (20 ops)
 
 ### ![Table](Type-Table.png "Table"):pushVector2(![Vector2](Type-Vector2.png "Vector2"))
 
-Adds the variable to the end of the table (10 ops)
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushString(![String](Type-String.png "String"))
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushRanger(![RangerData](Type-RangerData.png "RangerData"))
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushFunction(Function)
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushNumber(![Number](Type-Number.png "Number"))
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushComplex(![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushVector4(![Vector4](Type-Vector4.png "Vector4"))
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushEgpobject(Egpobject)
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushDamage(Damage)
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushBone(![Bone](Type-Bone.png "Bone"))
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushMatrix2(![Matrix4](Type-Matrix2.png "Matrix2"))
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushEntity(![Entity](Type-Entity.png "Entity"))
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushTable(![Table](Type-Table.png "Table"))
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushUsercmd(Usercmd)
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushAngle(![Angle](Type-Angle.png "Angle"))
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushMatrix4(![Matrix4](Type-Matrix4.png "Matrix4"))
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushVector(![Vector](Type-Vector.png "Vector"))
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushMovedata(Movedata)
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushArray(![Array](Type-Array.png "Array"))
+
+Adds the variable to the end of the table (20 ops)
+
+### ![Table](Type-Table.png "Table"):pushQuaternion(![Quaternion](Type-Quaternion.png "Quaternion"))
+
+Adds the variable to the end of the table (20 ops)
 
 ### ![Table](Type-Table.png "Table"):pushMatrix(![Matrix](Type-Matrix.png "Matrix"))
 
-Adds the variable to the end of the table (10 ops)
-
-### ![String](Type-String.png "String") = ![Table](Type-Table.png "Table"):popString()
-
-Removes and returns the last variable (10 ops)
-
-### ![WireLink](Type-WireLink.png "WireLink") = ![Table](Type-Table.png "Table"):popWirelink()
-
-Removes and returns the last variable (10 ops)
-
-### ![Matrix4](Type-Matrix2.png "Matrix2") = ![Table](Type-Table.png "Table"):popMatrix2()
-
-Removes and returns the last variable (10 ops)
-
-### ![Matrix4](Type-Matrix4.png "Matrix4") = ![Table](Type-Table.png "Table"):popMatrix4()
-
-Removes and returns the last variable (10 ops)
-
-### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = ![Table](Type-Table.png "Table"):popComplex()
-
-Removes and returns the last variable (10 ops)
-
-### ![Bone](Type-Bone.png "Bone") = ![Table](Type-Table.png "Table"):popBone()
-
-Removes and returns the last variable (10 ops)
-
-### Effect = ![Table](Type-Table.png "Table"):popEffect()
-
-Removes and returns the last variable (10 ops)
-
-### ![Angle](Type-Angle.png "Angle") = ![Table](Type-Table.png "Table"):popAngle()
-
-Removes and returns the last variable (10 ops)
-
-### Tracedata = ![Table](Type-Table.png "Table"):popTracedata()
-
-Removes and returns the last variable (10 ops)
-
-### ![Matrix](Type-Matrix.png "Matrix") = ![Table](Type-Table.png "Table"):popMatrix()
-
-Removes and returns the last variable (10 ops)
-
-### ![Vector](Type-Vector.png "Vector") = ![Table](Type-Table.png "Table"):popVector()
-
-Removes and returns the last variable (10 ops)
+Adds the variable to the end of the table (20 ops)
 
 ### ![Quaternion](Type-Quaternion.png "Quaternion") = ![Table](Type-Table.png "Table"):popQuaternion()
 
-Removes and returns the last variable (10 ops)
+Removes and returns the last variable (20 ops)
 
-### ![Table](Type-Table.png "Table") = ![Table](Type-Table.png "Table"):popTable()
+### Movedata = ![Table](Type-Table.png "Table"):popMovedata()
 
-Removes and returns the last variable (10 ops)
+Removes and returns the last variable (20 ops)
 
 ### ![RangerData](Type-RangerData.png "RangerData") = ![Table](Type-Table.png "Table"):popRanger()
 
-Removes and returns the last variable (10 ops)
+Removes and returns the last variable (20 ops)
 
 ### ![Entity](Type-Entity.png "Entity") = ![Table](Type-Table.png "Table"):popEntity()
 
-Removes and returns the last variable (10 ops)
+Removes and returns the last variable (20 ops)
+
+### ![Vector](Type-Vector.png "Vector") = ![Table](Type-Table.png "Table"):popVector()
+
+Removes and returns the last variable (20 ops)
 
 ### ![Vector4](Type-Vector4.png "Vector4") = ![Table](Type-Table.png "Table"):popVector4()
 
-Removes and returns the last variable (10 ops)
+Removes and returns the last variable (20 ops)
 
-### ![Array](Type-Array.png "Array") = ![Table](Type-Table.png "Table"):popArray()
+### ![Matrix4](Type-Matrix4.png "Matrix4") = ![Table](Type-Table.png "Table"):popMatrix4()
 
-Removes and returns the last variable (10 ops)
+Removes and returns the last variable (20 ops)
+
+### Damage = ![Table](Type-Table.png "Table"):popDamage()
+
+Removes and returns the last variable (20 ops)
+
+### ![WireLink](Type-WireLink.png "WireLink") = ![Table](Type-Table.png "Table"):popWirelink()
+
+Removes and returns the last variable (20 ops)
+
+### ![Matrix4](Type-Matrix2.png "Matrix2") = ![Table](Type-Table.png "Table"):popMatrix2()
+
+Removes and returns the last variable (20 ops)
+
+### ![Bone](Type-Bone.png "Bone") = ![Table](Type-Table.png "Table"):popBone()
+
+Removes and returns the last variable (20 ops)
+
+### Usercmd = ![Table](Type-Table.png "Table"):popUsercmd()
+
+Removes and returns the last variable (20 ops)
+
+### ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber") = ![Table](Type-Table.png "Table"):popComplex()
+
+Removes and returns the last variable (20 ops)
+
+### ![Angle](Type-Angle.png "Angle") = ![Table](Type-Table.png "Table"):popAngle()
+
+Removes and returns the last variable (20 ops)
+
+### Function = ![Table](Type-Table.png "Table"):popFunction()
+
+Removes and returns the last variable (20 ops)
+
+### Effect = ![Table](Type-Table.png "Table"):popEffect()
+
+Removes and returns the last variable (20 ops)
 
 ### ![Number](Type-Number.png "Number") = ![Table](Type-Table.png "Table"):popNumber()
 
-Removes and returns the last variable (10 ops)
-
-### Stcontrol = ![Table](Type-Table.png "Table"):popStcontrol()
-
-Removes and returns the last variable (10 ops)
+Removes and returns the last variable (20 ops)
 
 ### ![Vector2](Type-Vector2.png "Vector2") = ![Table](Type-Table.png "Table"):popVector2()
 
-Removes and returns the last variable (10 ops)
+Removes and returns the last variable (20 ops)
 
-### Ftrace = ![Table](Type-Table.png "Table"):popFtrace()
+### ![Matrix](Type-Matrix.png "Matrix") = ![Table](Type-Table.png "Table"):popMatrix()
 
-Removes and returns the last variable (10 ops)
+Removes and returns the last variable (20 ops)
 
-### ![Table](Type-Table.png "Table"):insertVector2(![Number](Type-Number.png "Number"), ![Vector2](Type-Vector2.png "Vector2"))
+### Egpobject = ![Table](Type-Table.png "Table"):popEgpobject()
 
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
+Removes and returns the last variable (20 ops)
+
+### Collision = ![Table](Type-Table.png "Table"):popCollision()
+
+Removes and returns the last variable (20 ops)
+
+### ![String](Type-String.png "String") = ![Table](Type-Table.png "Table"):popString()
+
+Removes and returns the last variable (20 ops)
+
+### ![Array](Type-Array.png "Array") = ![Table](Type-Table.png "Table"):popArray()
+
+Removes and returns the last variable (20 ops)
+
+### ![Table](Type-Table.png "Table") = ![Table](Type-Table.png "Table"):popTable()
+
+Removes and returns the last variable (20 ops)
 
 ### ![Table](Type-Table.png "Table"):insertQuaternion(![Number](Type-Number.png "Number"), ![Quaternion](Type-Quaternion.png "Quaternion"))
 
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):insertFtrace(![Number](Type-Number.png "Number"), Ftrace)
-
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):insertBone(![Number](Type-Number.png "Number"), ![Bone](Type-Bone.png "Bone"))
-
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
 
 ### ![Table](Type-Table.png "Table"):insertMatrix(![Number](Type-Number.png "Number"), ![Matrix](Type-Matrix.png "Matrix"))
 
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):insertVector4(![Number](Type-Number.png "Number"), ![Vector4](Type-Vector4.png "Vector4"))
-
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):insertTracedata(![Number](Type-Number.png "Number"), Tracedata)
-
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):insertMatrix2(![Number](Type-Number.png "Number"), ![Matrix4](Type-Matrix2.png "Matrix2"))
-
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
 
 ### ![Table](Type-Table.png "Table"):insertWirelink(![Number](Type-Number.png "Number"), ![WireLink](Type-WireLink.png "WireLink"))
 
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
 
-### ![Table](Type-Table.png "Table"):insertMatrix4(![Number](Type-Number.png "Number"), ![Matrix4](Type-Matrix4.png "Matrix4"))
+### ![Table](Type-Table.png "Table"):insertUsercmd(![Number](Type-Number.png "Number"), Usercmd)
 
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):insertAngle(![Number](Type-Number.png "Number"), ![Angle](Type-Angle.png "Angle"))
-
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):insertStcontrol(![Number](Type-Number.png "Number"), Stcontrol)
-
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):insertString(![Number](Type-Number.png "Number"), ![String](Type-String.png "String"))
-
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):insertEffect(![Number](Type-Number.png "Number"), Effect)
-
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):insertNumber(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
-
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
 
 ### ![Table](Type-Table.png "Table"):insertVector(![Number](Type-Number.png "Number"), ![Vector](Type-Vector.png "Vector"))
 
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
 
-### ![Table](Type-Table.png "Table"):insertComplex(![Number](Type-Number.png "Number"), ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
+### ![Table](Type-Table.png "Table"):insertAngle(![Number](Type-Number.png "Number"), ![Angle](Type-Angle.png "Angle"))
 
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
 
-### ![Table](Type-Table.png "Table"):insertRanger(![Number](Type-Number.png "Number"), ![RangerData](Type-RangerData.png "RangerData"))
+### ![Table](Type-Table.png "Table"):insertCollision(![Number](Type-Number.png "Number"), Collision)
 
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
 
-### ![Table](Type-Table.png "Table"):insertArray(![Number](Type-Number.png "Number"), ![Array](Type-Array.png "Array"))
+### ![Table](Type-Table.png "Table"):insertFunction(![Number](Type-Number.png "Number"), Function)
 
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertString(![Number](Type-Number.png "Number"), ![String](Type-String.png "String"))
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertMatrix2(![Number](Type-Number.png "Number"), ![Matrix4](Type-Matrix2.png "Matrix2"))
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
 
 ### ![Table](Type-Table.png "Table"):insertTable(![Number](Type-Number.png "Number"), ![Table](Type-Table.png "Table"))
 
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertVector2(![Number](Type-Number.png "Number"), ![Vector2](Type-Vector2.png "Vector2"))
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertNumber(![Number](Type-Number.png "Number"), ![Number](Type-Number.png "Number"))
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertBone(![Number](Type-Number.png "Number"), ![Bone](Type-Bone.png "Bone"))
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertVector4(![Number](Type-Number.png "Number"), ![Vector4](Type-Vector4.png "Vector4"))
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertComplex(![Number](Type-Number.png "Number"), ![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertArray(![Number](Type-Number.png "Number"), ![Array](Type-Array.png "Array"))
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertDamage(![Number](Type-Number.png "Number"), Damage)
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertEffect(![Number](Type-Number.png "Number"), Effect)
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertRanger(![Number](Type-Number.png "Number"), ![RangerData](Type-RangerData.png "RangerData"))
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertEgpobject(![Number](Type-Number.png "Number"), Egpobject)
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
 
 ### ![Table](Type-Table.png "Table"):insertEntity(![Number](Type-Number.png "Number"), ![Entity](Type-Entity.png "Entity"))
 
-Inserts the variable at the specified position. Moves all other indexes up one step to compensate (10 ops)
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertMovedata(![Number](Type-Number.png "Number"), Movedata)
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):insertMatrix4(![Number](Type-Number.png "Number"), ![Matrix4](Type-Matrix4.png "Matrix4"))
+
+Inserts the variable at the specified position. Moves all other indexes up one step to compensate (20 ops)
 
 ### ![Table](Type-Table.png "Table"):unshiftMatrix(![Matrix](Type-Matrix.png "Matrix"))
 
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
 
-### ![Table](Type-Table.png "Table"):unshiftArray(![Array](Type-Array.png "Array"))
+### ![Table](Type-Table.png "Table"):unshiftFunction(Function)
 
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftVector4(![Vector4](Type-Vector4.png "Vector4"))
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftRanger(![RangerData](Type-RangerData.png "RangerData"))
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftMatrix4(![Matrix4](Type-Matrix4.png "Matrix4"))
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftEntity(![Entity](Type-Entity.png "Entity"))
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftVector(![Vector](Type-Vector.png "Vector"))
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftMatrix2(![Matrix4](Type-Matrix2.png "Matrix2"))
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftNumber(![Number](Type-Number.png "Number"))
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftStcontrol(Stcontrol)
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftFtrace(Ftrace)
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftTracedata(Tracedata)
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftAngle(![Angle](Type-Angle.png "Angle"))
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftTable(![Table](Type-Table.png "Table"))
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftComplex(![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftBone(![Bone](Type-Bone.png "Bone"))
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
-
-### ![Table](Type-Table.png "Table"):unshiftVector2(![Vector2](Type-Vector2.png "Vector2"))
-
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
 
 ### ![Table](Type-Table.png "Table"):unshiftWirelink(![WireLink](Type-WireLink.png "WireLink"))
 
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
 
-### ![Table](Type-Table.png "Table"):unshiftString(![String](Type-String.png "String"))
+### ![Table](Type-Table.png "Table"):unshiftArray(![Array](Type-Array.png "Array"))
 
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
 
-### ![Table](Type-Table.png "Table"):unshiftEffect(Effect)
+### ![Table](Type-Table.png "Table"):unshiftBone(![Bone](Type-Bone.png "Bone"))
 
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftComplex(![ComplexNumber](Type-ComplexNumber.png "ComplexNumber"))
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftRanger(![RangerData](Type-RangerData.png "RangerData"))
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftMatrix2(![Matrix4](Type-Matrix2.png "Matrix2"))
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftDamage(Damage)
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftVector2(![Vector2](Type-Vector2.png "Vector2"))
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftVector4(![Vector4](Type-Vector4.png "Vector4"))
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
 
 ### ![Table](Type-Table.png "Table"):unshiftQuaternion(![Quaternion](Type-Quaternion.png "Quaternion"))
 
-Adds the data to the beginning of the table. Will move all other entries up one step to compensate (10 ops)
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftEgpobject(Egpobject)
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftCollision(Collision)
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftMatrix4(![Matrix4](Type-Matrix4.png "Matrix4"))
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftNumber(![Number](Type-Number.png "Number"))
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftString(![String](Type-String.png "String"))
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftVector(![Vector](Type-Vector.png "Vector"))
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftEntity(![Entity](Type-Entity.png "Entity"))
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftTable(![Table](Type-Table.png "Table"))
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftAngle(![Angle](Type-Angle.png "Angle"))
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftUsercmd(Usercmd)
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftMovedata(Movedata)
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)
+
+### ![Table](Type-Table.png "Table"):unshiftEffect(Effect)
+
+Adds the data to the beginning of the table. Will move all other entries up one step to compensate (20 ops)

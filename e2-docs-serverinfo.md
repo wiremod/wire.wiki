@@ -1,4 +1,4 @@
-[Jump to table of contents](#table-of-contents)
+[Jump to table of contents](#default-extensions)
 
 # Serverinfo
 
@@ -73,3 +73,7 @@ Returns the angular speed limit (1 ops)
 ### ![Number](Type-Number.png "Number") = tickInterval()
 
 Returns the time (in seconds) between each server tick (1 ops)
+
+### ![Number](Type-Number.png "Number") = tickRealInterval()
+
+Returns the current time (in seconds) between each server tick (1 ops)

@@ -551,4 +551,3 @@ Gets the name of the bone (5 ops)
 ### ![Array](Type-Array.png "Array") = ![Entity](Type-Entity.png "Entity"):getModelBones()
 
 Gets a 0-indexed array of all bones and their names. Note these are different from E2 bones (50 ops)
-

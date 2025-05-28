@@ -1,4 +1,4 @@
-[Jump to table of contents](#table-of-contents)
+[Jump to table of contents](#default-extensions)
 
 # Http
 
@@ -12,7 +12,7 @@ Returns whether you can make a new request (delay has been met or previous reque
 
 ### ![Number](Type-Number.png "Number") = httpClk()
 
-Returns whether the execution was run because of a completed request (5 ops)
+DEPRECATED. Use 'event httpLoaded(Body:string, Size:number, Url:string)' and 'event httpErrored(Error:string, Url:string)' instead! Returns whether the execution was run because of a completed request (5 ops)
 
 ### ![String](Type-String.png "String") = httpData()
 
@@ -36,4 +36,4 @@ Returns decoded URL data (5 ops)
 
 ### runOnHTTP(![Number](Type-Number.png "Number") Rohttp)
 
-Sets whether to run the expression when a request finishes (5 ops)
+DEPRECATED. Use 'event httpLoaded(Body:string, Size:number, Url:string)' and 'event httpErrored(Error:string, Url:string)' instead! Sets whether to run the expression when a request finishes (5 ops)

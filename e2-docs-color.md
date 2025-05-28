@@ -1,4 +1,4 @@
-[Jump to table of contents](#table-of-contents)
+[Jump to table of contents](#default-extensions)
 
 # Color
 
@@ -49,6 +49,14 @@ Returns the player's model color as a vector (R,G,B) (2 ops)
 ### ![Vector](Type-Vector.png "Vector") = ![Entity](Type-Entity.png "Entity"):getWeaponColor()
 
 Returns the player's weapon color as a vector (R,G,B) (2 ops)
+
+### ![Entity](Type-Entity.png "Entity"):setWeaponColor(![Vector](Type-Vector.png "Vector") C)
+
+ (2 ops)
+
+### ![Entity](Type-Entity.png "Entity"):setPlayerColor(![Vector](Type-Vector.png "Vector") C)
+
+ (2 ops)
 
 ### ![Vector](Type-Vector.png "Vector") = hsv2rgb(![Vector](Type-Vector.png "Vector") Hsv)
 

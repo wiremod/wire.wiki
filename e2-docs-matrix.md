@@ -1,4 +1,4 @@
-[Jump to table of contents](#table-of-contents)
+[Jump to table of contents](#default-extensions)
 
 # Matrix
 
@@ -337,3 +337,11 @@ Returns a 4x4 reference frame matrix as described by the angle A. Multiplying by
 ### ![Matrix4](Type-Matrix4.png "Matrix4") = matrix4(![Angle](Type-Angle.png "Angle") Ang, ![Vector](Type-Vector.png "Vector") Pos)
 
 Returns a 4x4 reference frame matrix as described by the angle A and the position V. Multiplying by this matrix will be the same as rotating by the given angle and offsetting by the given vector (5 ops)
+
+### ![Angle](Type-Angle.png "Angle") = ![Matrix4](Type-Matrix4.png "Matrix4"):toAngle()
+
+ (5 ops)
+
+### ![Matrix](Type-Matrix.png "Matrix") = ![Matrix4](Type-Matrix4.png "Matrix4"):rotationMatrix()
+
+ (5 ops)

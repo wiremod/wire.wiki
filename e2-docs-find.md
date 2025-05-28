@@ -1,4 +1,4 @@
-[Jump to table of contents](#table-of-contents)
+[Jump to table of contents](#default-extensions)
 
 # Find
 
@@ -90,13 +90,13 @@ Exclude entities with this class (or partial class name) from future finds (10 o
 
 Remove all entities in array from the blacklist (10 ops)
 
-### findAllowPlayer(![Entity](Type-Entity.png "Entity") Ent)
-
-Remove specified player from the entity blacklist (10 ops)
-
 ### findAllowEntity(![Entity](Type-Entity.png "Entity") Ent)
 
 Remove entity from the blacklist (10 ops)
+
+### findAllowPlayer(![Entity](Type-Entity.png "Entity") Ent)
+
+Remove specified player from the entity blacklist (10 ops)
 
 ### findAllowPlayer(![String](Type-String.png "String") Name)
 
@@ -154,13 +154,13 @@ Include entities with this class (or partial class name) in future finds, and re
 
 Remove all entities in array from the whitelist (10 ops)
 
-### findDisallowEntity(![Entity](Type-Entity.png "Entity") Ent)
-
-Remove entity from the whitelist (10 ops)
-
 ### findDisallowPlayer(![Entity](Type-Entity.png "Entity") Ent)
 
 Remove specified player from the entity whitelist (10 ops)
+
+### findDisallowEntity(![Entity](Type-Entity.png "Entity") Ent)
+
+Remove entity from the whitelist (10 ops)
 
 ### findDisallowPlayer(![String](Type-String.png "String") Name)
 

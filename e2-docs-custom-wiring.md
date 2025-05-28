@@ -1,4 +1,4 @@
-[Jump to table of contents](#table-of-contents)
+[Jump to table of contents](#default-extensions)
 
 # Custom/wiring
 
@@ -25,3 +25,19 @@
 ### ![WireLink](Type-WireLink.png "WireLink") = ![Entity](Type-Entity.png "Entity"):wirelink()
 
  (5 ops)
+
+### ![WireLink](Type-WireLink.png "WireLink") = ![Entity](Type-Entity.png "Entity"):createWirelink()
+
+ (5 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):linkTo(![Entity](Type-Entity.png "Entity") Ent2)
+
+ (10 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):unlinkFrom(![Entity](Type-Entity.png "Entity") Ent2)
+
+ (10 ops)
+
+### ![Entity](Type-Entity.png "Entity"):clearLinks()
+
+ (10 ops)

@@ -1,4 +1,4 @@
-[Jump to table of contents](#table-of-contents)
+[Jump to table of contents](#default-extensions)
 
 # Constraint
 
@@ -6,7 +6,7 @@
 
 Returns an array with all entities directly or indirectly constrained to E, except E itself. Deprecated, use E:getConnectedEntities(...) instead. (20 ops)
 
-### ![Array](Type-Array.png "Array") = ![Entity](Type-Entity.png "Entity"):getConnectedEntities(... This)
+### ![Array](Type-Array.png "Array") = ![Entity](Type-Entity.png "Entity"):getConnectedEntities(...)
 
 Returns an array with all entities directly or indirectly constrained or parented to E, including E itself. (20 ops)
 

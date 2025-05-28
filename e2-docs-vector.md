@@ -1,4 +1,4 @@
-[Jump to table of contents](#table-of-contents)
+[Jump to table of contents](#default-extensions)
 
 # Vector
 
@@ -44,31 +44,31 @@ Returns a random vector between V1 and V2 (5 ops)
 
 ### ![Number](Type-Number.png "Number") = ![Vector](Type-Vector.png "Vector"):length()
 
-Gets the length of the vector (5 ops)
+Gets the length of the vector (2 ops)
 
 ### ![Number](Type-Number.png "Number") = ![Vector](Type-Vector.png "Vector"):length2()
 
-Gets the squared length of the vector (5 ops)
+Gets the squared length of the vector (2 ops)
 
 ### ![Number](Type-Number.png "Number") = ![Vector](Type-Vector.png "Vector"):distance(![Vector](Type-Vector.png "Vector") Other)
 
-Gets the distance between vectors (5 ops)
+Gets the distance between vectors (2 ops)
 
 ### ![Number](Type-Number.png "Number") = ![Vector](Type-Vector.png "Vector"):distance2(![Vector](Type-Vector.png "Vector") Other)
 
-Gets the squared distance between vectors (5 ops)
+Gets the squared distance between vectors (2 ops)
 
 ### ![Vector](Type-Vector.png "Vector") = ![Vector](Type-Vector.png "Vector"):normalized()
 
-Gets the normalized vector (5 ops)
+Gets the normalized vector (2 ops)
 
 ### ![Number](Type-Number.png "Number") = ![Vector](Type-Vector.png "Vector"):dot(![Vector](Type-Vector.png "Vector") Other)
 
-Gets the vector dot (scalar) product (5 ops)
+Gets the vector dot (scalar) product (2 ops)
 
 ### ![Vector](Type-Vector.png "Vector") = ![Vector](Type-Vector.png "Vector"):cross(![Vector](Type-Vector.png "Vector") Other)
 
-Gets the vector cross product (5 ops)
+Gets the vector cross product (2 ops)
 
 ### ![Matrix](Type-Matrix.png "Matrix") = ![Vector](Type-Vector.png "Vector"):outerProduct(![Vector](Type-Vector.png "Vector") Other)
 
@@ -154,11 +154,11 @@ Rounds XYZ down to the nearest integer (6 ops)
 
 Rounds XYZ down to argument 2's decimal precision (6 ops)
 
-### ![Vector](Type-Vector.png "Vector") = min(![Vector](Type-Vector.png "Vector") Rv1, ![Vector](Type-Vector.png "Vector") Rv2)
+### ![Vector](Type-Vector.png "Vector") = min(![Vector](Type-Vector.png "Vector") Vec1, ![Vector](Type-Vector.png "Vector") Vec2)
 
 Returns the vector with the smallest length (10 ops)
 
-### ![Vector](Type-Vector.png "Vector") = max(![Vector](Type-Vector.png "Vector") Rv1, ![Vector](Type-Vector.png "Vector") Rv2)
+### ![Vector](Type-Vector.png "Vector") = max(![Vector](Type-Vector.png "Vector") Vec1, ![Vector](Type-Vector.png "Vector") Vec2)
 
 Returns the vector with the greatest length (10 ops)
 
@@ -182,11 +182,19 @@ Returns the remainder after the components of vector 1 have been divided by the 
 
 Clamps vector 1's XYZ between the XYZ of vector 2(min) and vector 3(max) (10 ops)
 
-### ![Vector](Type-Vector.png "Vector") = mix(![Vector](Type-Vector.png "Vector") Vec1, ![Vector](Type-Vector.png "Vector") Vec2, ![Number](Type-Number.png "Number") Ratio)
+### ![Vector](Type-Vector.png "Vector") = lerp(![Vector](Type-Vector.png "Vector") From, ![Vector](Type-Vector.png "Vector") To, ![Number](Type-Number.png "Number") Fraction)
+
+Performs linear interpolation. Returns a new value between 'from' and 'to', based on a 0-1 percentage ('fraction') (10 ops)
+
+### ![Vector](Type-Vector.png "Vector") = mix(![Vector](Type-Vector.png "Vector") To, ![Vector](Type-Vector.png "Vector") From, ![Number](Type-Number.png "Number") Fraction)
 
 Combines vector 1's XYZ with vector 2's XYZ by a proportion given by argument 3 (between 0 and 1) (10 ops)
 
-### ![Vector](Type-Vector.png "Vector") = bezier(![Vector](Type-Vector.png "Vector") Startvec, ![Vector](Type-Vector.png "Vector") Control, ![Vector](Type-Vector.png "Vector") Endvec, ![Number](Type-Number.png "Number") Ratio)
+### ![Vector](Type-Vector.png "Vector") = bezier(![Vector](Type-Vector.png "Vector") Startvec, ![Vector](Type-Vector.png "Vector") Tangent, ![Vector](Type-Vector.png "Vector") Endvec, ![Number](Type-Number.png "Number") Ratio)
+
+Returns the 3D vector position on the bezier curve between the starting and ending 3D vector, given by the ratio (value between 0 and 1) (10 ops)
+
+### ![Vector](Type-Vector.png "Vector") = bezier(![Vector](Type-Vector.png "Vector") Startvec, ![Vector](Type-Vector.png "Vector") Tangent1, ![Vector](Type-Vector.png "Vector") Tangent2, ![Vector](Type-Vector.png "Vector") Endvec, ![Number](Type-Number.png "Number") Ratio)
 
 Returns the 3D vector position on the bezier curve between the starting and ending 3D vector, given by the ratio (value between 0 and 1) (10 ops)
 

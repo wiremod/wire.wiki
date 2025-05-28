@@ -1,14 +1,14 @@
-[Jump to table of contents](#table-of-contents)
+[Jump to table of contents](#default-extensions)
 
 # Serialization
-
-### ![String](Type-String.png "String") = vonEncode(![Array](Type-Array.png "Array") Data)
-
-Encodes an array into a string using vON (10 ops)
 
 ### ![String](Type-String.png "String") = vonEncode(![Table](Type-Table.png "Table") Data)
 
 Encodes a table into a string using vON (10 ops)
+
+### ![String](Type-String.png "String") = vonEncode(![Array](Type-Array.png "Array") Data)
+
+Encodes an array into a string using vON (10 ops)
 
 ### ![Array](Type-Array.png "Array") = vonDecode(![String](Type-String.png "String") Data)
 
