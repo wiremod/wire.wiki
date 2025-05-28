@@ -34,6 +34,10 @@ Gets the name of a player (5 ops)
 
 Gets the class of an entity (5 ops)
 
+### ![String](Type-String.png "String") = ![Entity](Type-Entity.png "Entity"):getClass()
+
+ (5 ops)
+
 ### ![String](Type-String.png "String") = ![Entity](Type-Entity.png "Entity"):model()
 
 Gets the model of an entity (5 ops)
@@ -42,9 +46,29 @@ Gets the model of an entity (5 ops)
 
 Gets the owner of an entity (5 ops)
 
+### ![Array](Type-Array.png "Array") = entities()
+
+Returns an array containing all entities on the map (100 ops)
+
 ### ![Table](Type-Table.png "Table") = ![Entity](Type-Entity.png "Entity"):keyvalues()
 
 Returns the keyvalue table of an entity (20 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):setEditProperty(![String](Type-String.png "String") Key, ![String](Type-String.png "String") Value)
+
+Sets an editable property to the string-encoded value. Returns 1 if it succeeded (20 ops)
+
+### ![String](Type-String.png "String") = ![Entity](Type-Entity.png "Entity"):getEditProperty(![String](Type-String.png "String") Key)
+
+Returns a string encoding of the editable property (20 ops)
+
+### ![Table](Type-Table.png "Table") = ![Entity](Type-Entity.png "Entity"):getEditData()
+
+Returns a look-up table of editable values on an editable entity (30 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):isEditable()
+
+Returns 1 if the entity has editable properties (1 ops)
 
 ### ![Vector](Type-Vector.png "Vector") = ![Entity](Type-Entity.png "Entity"):pos()
 
@@ -69,6 +93,10 @@ Gets the velocity of the entity (5 ops)
 ### ![Vector](Type-Vector.png "Vector") = ![Entity](Type-Entity.png "Entity"):velL()
 
 Gets the local velocity of the entity (5 ops)
+
+### ![Vector](Type-Vector.png "Vector") = ![Entity](Type-Entity.png "Entity"):velAtPoint(![Vector](Type-Vector.png "Vector") Worldposition)
+
+Gets the world velocity of a point in world coordinates attached to the entity (5 ops)
 
 ### ![Angle](Type-Angle.png "Angle") = ![Entity](Type-Entity.png "Entity"):angVel()
 
@@ -174,6 +202,14 @@ Is the entity a player? (10 ops)
 
 Is the entity a NPC? (10 ops)
 
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):isNextBot()
+
+Is the entity a NextBot? (10 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):isRagdoll()
+
+Is the entity a ragdoll? (10 ops)
+
 ### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):isVehicle()
 
 Is the entity a vehicle? (10 ops)
@@ -263,6 +299,18 @@ Is the entity a weapon? (10 ops)
 ### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):isFrozen()
 
 Is the entity frozen? (10 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):isAsleep()
+
+Is the entity asleep? (10 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):isGravityEnabled()
+
+Is gravity enabled for the entity? (10 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):isPenetrating()
+
+Is the entity penetrating another entity? (10 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):applyForce(![Vector](Type-Vector.png "Vector") Force)
 
@@ -362,15 +410,35 @@ Converts entity to string (5 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):removeTrails()
 
-Removes the trail from E (5 ops)
+Removes the trail from E (50 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):setTrails(![Number](Type-Number.png "Number") Startsize, ![Number](Type-Number.png "Number") Endsize, ![Number](Type-Number.png "Number") Length, ![String](Type-String.png "String") Material, ![Vector](Type-Vector.png "Vector") Color, ![Number](Type-Number.png "Number") Alpha)
 
-StartSize, EndSize, Length, Material, Color (RGB), Alpha. Adds a trail to E with the specified attributes (30 ops)
+StartSize, EndSize, Length, Material, Color (RGB), Alpha. Sets entity's trails with the specified attributes (75 ops)
+
+### ![Entity](Type-Entity.png "Entity"):setTrails(![Number](Type-Number.png "Number") Startsize, ![Number](Type-Number.png "Number") Endsize, ![Number](Type-Number.png "Number") Length, ![String](Type-String.png "String") Material, ![Vector4](Type-Vector4.png "Vector4") Color)
+
+StartSize, EndSize, Length, Material, Color (RGBA). Sets entity's trails with the specified attributes (75 ops)
+
+### ![Entity](Type-Entity.png "Entity"):setTrails(![Number](Type-Number.png "Number") Startsize, ![Number](Type-Number.png "Number") Endsize, ![Number](Type-Number.png "Number") Length, ![String](Type-String.png "String") Material)
+
+StartSize, EndSize, Length, Material. Sets entity's trails with the specified attributes (75 ops)
 
 ### ![Entity](Type-Entity.png "Entity"):setTrails(![Number](Type-Number.png "Number") Startsize, ![Number](Type-Number.png "Number") Endsize, ![Number](Type-Number.png "Number") Length, ![String](Type-String.png "String") Material, ![Vector](Type-Vector.png "Vector") Color, ![Number](Type-Number.png "Number") Alpha, ![Number](Type-Number.png "Number") Attachmentid, ![Number](Type-Number.png "Number") Additive)
 
-StartSize, EndSize, Length, Material, Color (RGB), Alpha, AttachmentID, Additive. Adds a trail to E with the specified attributes (30 ops)
+StartSize, EndSize, Length, Material, Color (RGB), Alpha, AttachmentID, Additive. Sets entity's trails with the specified attributes (75 ops)
+
+### ![Number](Type-Number.png "Number") = trailsLeft()
+
+Returns how many more entities can have trails (2 ops)
+
+### ![Number](Type-Number.png "Number") = trailsCount()
+
+Returns how many entities currently have trails (2 ops)
+
+### ![Number](Type-Number.png "Number") = trailsMax()
+
+Returns the maximum amount of entities that can have trails at the same time (Beware, the limit is shared between different chips!) (1 ops)
 
 ### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):lookupAttachment(![String](Type-String.png "String") Attachmentname)
 
@@ -399,3 +467,88 @@ Returns array of attachment names of the entity (20 ops)
 ### ![Vector](Type-Vector.png "Vector") = ![Entity](Type-Entity.png "Entity"):nearestPoint(![Vector](Type-Vector.png "Vector") Point)
 
 Returns the closest point on the edge of the entity's bounding box to the given vector (15 ops)
+
+### ![Entity](Type-Entity.png "Entity"):ignite()
+
+Ignites an entity for 360 seconds (same as C menu). Requires wire_expression2_entity_ignite_enabled (15 ops)
+
+### ![Entity](Type-Entity.png "Entity"):ignite(![Number](Type-Number.png "Number") Length)
+
+Ignites an entity for the given length in seconds. Requires wire_expression2_entity_ignite_enabled (15 ops)
+
+### ![Entity](Type-Entity.png "Entity"):ignite(![Number](Type-Number.png "Number") Length, ![Number](Type-Number.png "Number") Radius)
+
+Creates a fire at an entity with given radius and length in seconds. Requires wire_expression2_entity_ignite_enabled (15 ops)
+
+### ![Entity](Type-Entity.png "Entity"):extinguish()
+
+Extinguishes an entity granted you have permission. Does not work inside of entityDamage event if the attacker is the fire itself (15 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):getCollisionGroup()
+
+Returns the collision group of the entity (15 ops)
+
+### ![Entity](Type-Entity.png "Entity"):setCollisionGroup(![Number](Type-Number.png "Number") Group)
+
+Sets the collision group of the entity. Does not work on players. Use one of the _COLLISION_GROUP constants (15 ops)
+
+### ![Entity](Type-Entity.png "Entity"):noCollideAll(![Number](Type-Number.png "Number") State)
+
+ (15 ops)
+
+### ![Array](Type-Array.png "Array") = ![Entity](Type-Entity.png "Entity"):getFlexBounds(![Number](Type-Number.png "Number") Flex)
+
+ (5 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):getFlexCount()
+
+Gets the number of flexes on the entity (5 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):getFlexID(![String](Type-String.png "String") Flex)
+
+Gets the flex ID of the given name or -1 if it doesn't exist (5 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):getFlexScale()
+
+Gets the flex scale of the entity (5 ops)
+
+### ![String](Type-String.png "String") = ![Entity](Type-Entity.png "Entity"):getFlexName(![Number](Type-Number.png "Number") Id)
+
+Gets the name of the flex (5 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):getFlexWeight(![Number](Type-Number.png "Number") Flex)
+
+ (5 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):hasFlexes()
+
+Returns 1 if the entity has flexes (5 ops)
+
+### ![Array](Type-Array.png "Array") = ![Entity](Type-Entity.png "Entity"):getFlexBounds(![String](Type-String.png "String") Flex)
+
+ (15 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):getFlexWeight(![String](Type-String.png "String") Flex)
+
+ (15 ops)
+
+### ![Array](Type-Array.png "Array") = ![Entity](Type-Entity.png "Entity"):getFlexes()
+
+Gets a 0-indexed array of all flexes and their names (50 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):getModelBoneCount()
+
+Gets the number of bones on the entity's model. Note these are different from E2 bones (5 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):getModelBoneIndex(![String](Type-String.png "String") Bone_name)
+
+Gets the bone index of the given name or -1 if it doesn't exist (5 ops)
+
+### ![Number](Type-Number.png "Number") = ![Entity](Type-Entity.png "Entity"):getModelBoneName(![Number](Type-Number.png "Number") Bone_index)
+
+Gets the name of the bone (5 ops)
+
+### ![Array](Type-Array.png "Array") = ![Entity](Type-Entity.png "Entity"):getModelBones()
+
+Gets a 0-indexed array of all bones and their names. Note these are different from E2 bones (50 ops)
+
