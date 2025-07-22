@@ -190,17 +190,25 @@ When specifying a targetname in Hammer I/O you may also use special targetnames 
 
 **Side Note:** Classnames instead of targetnames are supported too.
 
-|Targetname|Hammer Input Description|Hammer Output Description
+|Targetname|Hammer input|Hammer output
 |---|---|---|
-|`!null`|Nothing, no entity| _same as input_ |
-|`!self`|The Wire Map Interface entity| _same as input_ |
-|`!player`|All players| _same as input_ |
+|`!null`|Nothing, no entity|_same as input_|
+|`!self`|The Wire Map Interface entity|_same as input_|
+|`!player`|All players|_same as input_ 
 |`!caller`|The entity calling the input, e.g. a trigger brush|_same as `!self`_|
 |`!activator`|The entity triggering `!caller`, e.g. a player/npc touching the trigger brush|The map entity a wire signal was triggered in to, e.g a wired key pad of a door|
 |`!input`|_same as `!activator` output_|_same as input_|
 |`!device`|The entity where the input data was from, e.g. a Wiremod button|_same as input_|
 |`!owner`|The owner of `!device`, e.g. the player who spawned the Wiremod button|_same as input_|
 
+<br>
+
+This screenshots shows an example of a trigger brush passing player/NPC as an entity to use in Wiremod. Note as it uses `!null` to reset the entity output to null again, because passing an empty string will not always be applicable.
+
+<img width="600" alt="Inputs with special targetnames" src="https://github.com/user-attachments/assets/6fb6b54c-463c-4184-9eed-a84e2a085a2b" />
+
+<br>
+<br>
 
 # The example map
 
