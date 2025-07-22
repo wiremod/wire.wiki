@@ -146,6 +146,8 @@ The WMI will block setups that would run Lua code or add Hammer I/O from user in
 
 **Warning:** Attepting to bypass that protection is concerned as malicious map design. You have been warned!
 
+![Blocked input warning](https://github.com/user-attachments/assets/e3fc2b80-0f90-4f30-b59c-782c132de1d4)
+
 
 ### Old input code
 
