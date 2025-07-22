@@ -30,8 +30,6 @@ You can control the use of the WMI by disabling or enabling it using the ConVar 
 - `sv_wire_mapinterface_min_trigger_time 0-1` - Sets minimum time between Wiremod input triggers per Wire Map Interface entity and Wiremod input. Default: 0.01
 - `sv_wire_mapinterface_max_sub_entities 1-128` - Sets maximum count of sub entities per Wire Map Interface entity that can get wire ports. Default: 32
 
-----------------
-
 # For mappers
 
 ## The *.fgd-file
@@ -96,13 +94,6 @@ Valid inputs are: (\<N\> is the number):
 |Toggle|Toggle the above status.|Void|
 
 
-### Note
-
-Keep in mind that the **adding and removing of port entities is asynchronous**, because of performance and networking reasons. While the interface is adding or removing ports entities, it can't accept orders that change the list of entities!
-
-You have to wait till the entity Hammer output `OnWireEntsReady` got fired, before you can use it again.
-
-
 ## The spawnflags 
 
 I think this screenshot should explain enough. These are for built-in entity protecting, removal behavior and wire rendering
@@ -110,7 +101,7 @@ I think this screenshot should explain enough. These are for built-in entity pro
 ![Entity outputs](http://i.imgur.com/TKVKg8e.png)
 
 
-### Connectivity with `lua_run` entities.
+## Connectivity with `lua_run` entities.
 
 The WMI can Trigger `lua_run` entities. Its Lua code will know about the WMI globals when it was triggered by `info_wiremapinterface` entities.
 These globals are listed below:
@@ -139,7 +130,7 @@ This table shows some Lua methods of the interface:
 |Entity:SetWiredEntities|Table|\<Nothing\>|Removes the wire ports from all the interface's entities and then adds wire ports to all entities in the given table.|
 
 
-#### Security rules
+### Security rules
 
 To prevent any nasty stuff from happening, such as players running arbitrarily server side lua code, you must follow these rules when designing maps.
 
@@ -153,7 +144,7 @@ The WMI will block setups that would run Lua code or add Hammer I/O from user in
 **Warning:** Attepting to bypass that protection is concerned as malicious map design. You have been warned!
 
 
-#### Old input code
+### Old input code
 
 To prevent abuse, the Wire Map Interface can no long supports running lua from `Wire Input <N> Code` / `input<N>_lua` fields.
 These field have been removed. Attempting to use them will print a warning message.
@@ -161,7 +152,7 @@ These field have been removed. Attempting to use them will print a warning messa
 To migrate from old map logic, you can just copy paste the used lua code into a `lua_run` entity and trigger it.
 
 
-#### Important Note when using `lua_run` entities
+### Important Note when using `lua_run` entities
 
 **Warning:** Be **very careful** when you put Lua code a `lua_run` entity. There is a **limit of 512 chars** for the code and you have to **avoid double quotation marks (")** and replace them with single quotation marks ('). There is no way around, it's a problem of the Hammer editor! **Carelessness may corrupt the map!**
 
@@ -183,7 +174,7 @@ The WMI supports all common data types. This is a table of all supported data ty
 |8|ARRAY|Table|Spit string values are separated by spaces.|Put values into a string and separate them by spaces.|
 
 
-## The example map
+# The example map
 
 This is the official example map, so you can take it apart to see how it is used.
 
