@@ -41,7 +41,10 @@ Before you can use the WMI in the Hammer Editor you have to load the file `wirem
 
 If your editor successfully loaded the *.fgd-file and you should be able create a `info_wiremapinterface` entity easily. If you open its properties menu then you should see this:
 
-![Entity properties](https://github.com/user-attachments/assets/38b2d1f6-48c8-4130-aa0a-b95216959e7b)
+<img width="600" alt="Entity properties" src="https://github.com/user-attachments/assets/38b2d1f6-48c8-4130-aa0a-b95216959e7b" />
+
+<br>
+<br>
 
 This following table explains the key names: (\<N\> is the number).
 
@@ -62,9 +65,10 @@ This following table explains the key names: (\<N\> is the number).
 
 Setting of names and types of entities and ports alone will not work. You have to also connect the interface's Hammer outputs to other entities. What Hammer inputs you connect them is your choice. In this screenshot I connected them to a door:
 
-![Entity outputs](https://github.com/user-attachments/assets/b024b3f2-29f6-4c1a-8368-298fcf269b05)
+<img width="600" alt="Entity outputs" src="https://github.com/user-attachments/assets/b024b3f2-29f6-4c1a-8368-298fcf269b05" />
 
-
+<br>
+<br>
 
 Valid outputs are: (\<N\> is the number):
 
@@ -101,8 +105,10 @@ Valid inputs are: (\<N\> is the number):
 
 I think this screenshot should explain enough. These are for built-in entity protecting, removal behavior and wire rendering
 
-![Entity spawnflags](https://github.com/user-attachments/assets/65180768-fbb4-4bf0-a8dc-193540d6c98a)
+<img width="600" alt="Entity spawnflags" src="https://github.com/user-attachments/assets/65180768-fbb4-4bf0-a8dc-193540d6c98a" />
 
+<br>
+<br>
 
 ## Connectivity with `lua_run` entities.
 
