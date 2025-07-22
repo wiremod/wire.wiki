@@ -2,11 +2,11 @@
 
 About the Wire Map Interface (WMI).
 
-The WMI is a bridge between the map and Wiremod, it is an entity (`info_wiremapinterface`) that is able to give other entities wire ports. E2 Wirelinks are supported, but not Highspeed/Memory wire ports. E2 Wirelinks only work when accually wired, not with `E:wirelink()`
+The WMI is a bridge between the map and Wiremod, it is an entity (`info_wiremapinterface`) that is able to give other entities wire ports. E2 wirelinks are supported. Highspeed or memory wire ports are not supported. E2 wirelinks only work when actually wired, not when using `E:wirelink()`
 
-This point entity is made for the use in the Valve Hammer Editor and is invisible in-game. It supports all popular data types (see at the bottom), it is easy to use and it is shipped with Wiremod.
+This point entity is made for the use in the Valve Hammer Editor and is invisible in-game. It supports all popular data types and it is easy to use. It is shipped with Wiremod.
 
-If Wiremod is not installed/loaded, the entity will be not loaded, there will be a message in the console that `info_wiremapinterface` was not found and that it will be ignored. The map will run just fine, beside that you can't use the wire ports of course.
+If Wiremod is not installed, the entity will be not loaded, there will be a message in the console that `info_wiremapinterface` was not found and that it will be ignored. The map will run just fine, beside that you can't use the wire ports of course.
 
 
 # What you have to know
@@ -52,7 +52,7 @@ This following table explains the key names: (\<N\> is the number).
 |---|---|---|---|---|
 |Name|targetname|The name of the interface entity.|String (entity name)|\<none\>|
 |Wire Entity|wire_entity_name|The interface gives up to 32 entities with this targetname wire ports.|String (entity name)|\<none\>|
-|Minimum Trigger Time|min_trigger_time|The minimum time in seconds between two in-/output triggers. It's usefull to prevent lags.|Floating Number|0.01|
+|Minimum Trigger Time|min_trigger_time|The minimum time in seconds between two in-/output triggers. It's useful to prevent lags.|Floating Number|0.01|
 |Wire Input \<N\> Name|input\<N\>_name|The name of the Nth input.|String|\<none\>|
 |Wire Input \<N\> Type|input\<N\>_type|The type of the Nth input. See data type section!|int number (choices)|0 (Normal)|
 |Wire Input \<N\> Description|input\<N\>_desc|The description of the Nth input. It's shown behind the input name in-game.|String|\<none\>|
