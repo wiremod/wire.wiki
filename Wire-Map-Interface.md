@@ -183,7 +183,9 @@ The *.vmf source file is included.
 
 You have full permission to use, modify and release/reupload the map, its source or any part of it when ever you like.
 
-[gm_wiremapinterface_v1-1.zip (Current version, June 2025)](https://github.com/user-attachments/files/21374211/gm_wiremapinterface_v1-1.zip)
-[gm_wiremapinterface.zip (Legacy version, January 2012)](https://github.com/user-attachments/files/21374234/gm_wiremapinterface.zip)
+## Downloads
+- [gm_wiremapinterface_v1-1.zip (Current version, June 2025)](https://github.com/user-attachments/files/21374211/gm_wiremapinterface_v1-1.zip)
+- [gm_wiremapinterface.zip (Legacy version, January 2012)](https://github.com/user-attachments/files/21374234/gm_wiremapinterface.zip)
+
 
 **Happy mapping and wiring!**
