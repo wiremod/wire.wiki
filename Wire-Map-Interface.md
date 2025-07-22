@@ -185,6 +185,23 @@ The WMI supports all common data types. This is a table of all supported data ty
 |8|ARRAY|Table|Spit string values are separated by spaces.|Put values into a string and separate them by spaces.|
 
 
+## Supported special targetnames.
+When specifying a targetname in Hammer I/O you may also use special targetnames starting with an exclamation mark (`!`) to find target entities dynamically.
+
+**Side Note:** Classnames instead of targetnames are supported too.
+
+|Targetname|Hammer Input Description|Hammer Output Description
+|---|---|---|
+|`!null`|Nothing, no entity| _same as input_ |
+|`!self`|The Wire Map Interface entity| _same as input_ |
+|`!player`|All players| _same as input_ |
+|`!caller`|The entity calling the input, e.g. a trigger brush|_same as `!self`_|
+|`!activator`|The entity triggering `!caller`, e.g. a player/npc touching the trigger brush|The map entity a wire signal was triggered in to, e.g a wired key pad of a door|
+|`!input`|_same as `!activator` output_|_same as input_|
+|`!device`|The entity where the input data was from, e.g. a Wiremod button|_same as input_|
+|`!owner`|The owner of `!device`, e.g. the player who spawned the Wiremod button|_same as input_|
+
+
 # The example map
 
 This is the official example map, so you can take it apart to see how it is used.
