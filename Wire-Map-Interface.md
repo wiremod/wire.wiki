@@ -103,7 +103,7 @@ I think this screenshot should explain enough. These are for built-in entity pro
 
 ## Connectivity with `lua_run` entities.
 
-The WMI can Trigger `lua_run` entities. Its Lua code will know about the WMI globals when it was triggered by `info_wiremapinterface` entities.
+The WMI can trigger `lua_run` entities. Its Lua code will know about the WMI globals when it was triggered by `info_wiremapinterface` entities.
 These globals are listed below:
 
 |Variable|Description|Type|
@@ -132,7 +132,7 @@ This table shows some Lua methods of the interface:
 
 ### Security rules
 
-To prevent any nasty stuff from happening, such as players running arbitrarily server side lua code, you must follow these rules when designing maps.
+To prevent any nasty stuff from happening, such as players running arbitrarily server side lua code, you must follow these rules when designing maps:
 
 - Never pass user input as Lua code!
 - Never use RunString or CompileString on user input! The best is to never use those at all in `lua_run` entities.
@@ -178,8 +178,12 @@ The WMI supports all common data types. This is a table of all supported data ty
 
 This is the official example map, so you can take it apart to see how it is used.
 
-You don't have to ask for any permissions, you can always use parts or everything of the example map for everything you want. The *.vmf source file is included.
+You don't have to ask for any permissions, you can always use parts or everything of the example map for everything you want.
+The *.vmf source file is included.
 
-[Download gm_wiremapinterface.7z (Dropbox)](https://www.dropbox.com/scl/fi/egiq468byuxgh8kazusj3/gm_wiremapinterface.7z?rlkey=57xdrgcnn9crch647bps1zmpp&dl=1)
+You have full permission to use, modify and release/reupload the map, its source or any part of it when ever you like.
+
+[gm_wiremapinterface_v1-1.zip (Current version, June 2025)](https://github.com/user-attachments/files/21374211/gm_wiremapinterface_v1-1.zip)
+[gm_wiremapinterface.zip (Legacy version, January 2012)](https://github.com/user-attachments/files/21374234/gm_wiremapinterface.zip)
 
 **Happy mapping and wiring!**
