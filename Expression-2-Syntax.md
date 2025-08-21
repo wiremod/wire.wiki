@@ -213,7 +213,7 @@ Expression2 supports the following operators in the order of precedence (from hi
 | 15 | Logical AND | `A & B` | Note that this is reversed with the "classical" `&&` operator |
 | 16 | Logical OR | `A \| B` | Note that this is reversed with the "classical" `\|\|` operator |
 | 17 | Ternary Conditional | `A ? B : C` | Evaluates to `B` if `A` is truthy, otherwise `C` |
-| 17 | Binary Conditional | `A ?: B` | Equivalent to `A : A ? B` |
+| 17 | Binary Conditional | `A ?: B` | Equivalent to `A ? A : B` |
 | 18 | Assignment | `A = B` | The value of `A` now equals the value of `B` |
 
 It's important to note that some operators work with other types, such as vector arithmetic with `+`, `-`, `*`, and `/` (per-component), and string concatenation with `+` (although `format` or `concat` should be used for most concatenation operations).
