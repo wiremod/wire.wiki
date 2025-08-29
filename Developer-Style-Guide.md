@@ -17,7 +17,7 @@ In general, just fix any lints that appear from glualint in your PR.
 
 ## ⚠️ Banned Features
 
-* **DO NOT** use Garry's C-style operators (`!`, `continue`, `&&`, `||`), they're not native to Lua and break most editors.
+* **DO NOT** use Garry's C-style aliases (`&&`, `||`, `!`, `!=`, `/* */`, `//`), they're not native to Lua and break most editors.
 
 # 👨‍💻 Behavior
 
