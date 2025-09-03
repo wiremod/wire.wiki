@@ -5,9 +5,8 @@
 * [Editor](https://github.com/wiremod/wire/wiki/Expression-2-Editor) 🖥️
 * [Ops](https://github.com/wiremod/wire/wiki/E2-Guide:-Ops) 📊
 
-### Guides (In learning order) 🎓
+### Guides 🎓
 * [Learning & Getting Help](https://github.com/wiremod/wire/wiki/E2:-Learning-and-getting-help) 📚
-* [Triggers](https://github.com/wiremod/wire/wiki/E2:-Triggers) ⏲️
 * [Events](https://github.com/wiremod/wire/wiki/Expression-2-Events) 🎬
 * [Find Functions](https://github.com/wiremod/wire/wiki/E2:-Find-Functions) 🔍
 * [Physics](https://github.com/wiremod/wire/wiki/E2:-Physics) 🚀
