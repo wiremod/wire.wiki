@@ -2,7 +2,8 @@ This articles covers in-depth usage of *lambdas*, E2's function objects. If you 
 
 ## Table of Contents
 **[Introduction](#introduction)**  
-  •  [Closures](#closures)
+  •  [Functions as Data](#functions-as-data-)  
+  •  [Closures](#closures-)
 
 **[Examples](#examples)**  
   •  [Chat Command Look-Up Table](#chat-command-look-up-table)
@@ -17,6 +18,100 @@ If you want to do any of the following...
 - Store state inside a function
 
 Lambdas are your solution!
+
+## Functions as data 🧮
+A function is just a group of code that you can run whenever you want.
+If you wanted to create a function that printed out "hello" whenever you ran it, you'd create it like this:
+```ts
+function() {
+	print("Hello")
+}
+```
+This is pretty useless on its own, though, because it creates a function and doesn't store it anywhere, so we usually assign that to a variable.
+```ts
+MyFunction = function() {
+	print("Hello")
+}
+```
+Now, you can use function call syntax on *MyFunction* to call the function it's assigned to.
+```ruby
+MyFunction() # prints "Hello"
+```
+That seems cool and all, but since *MyFunction* is technically a variable, that means we can store its value to multiple other places.
+```ruby
+MyOtherFunction = MyFunction
+MyOtherFunction() # prints "Hello", too!
+MyTable[1] = MyFunction
+MyTable[1, function]() # Does what you'd expect
+```
+And finally, since it acts like a variable, we can also pass it to other functions, like `timer`.
+```ruby
+timer(1, MyFunction) # Prints "Hello" after 1 second
+```
+Now, all of that is to say, we could also just skip the part about doing `MyFunction = ` and pass the *function literal* directly to the `timer` function.
+```r
+timer(1, function() {
+	print("Hello")
+}) # This code is equivalent to MyFunction, so it's functionally the same
+```
+Lambdas are just another name for "functions without a name", like we have demonstrated here.
+
+Because of how E2 works, you should know that global variables are accessible in any scope. That means you can modify global variables in functions, too.
+```r
+@outputs Out
+timer(1, 0, function() { # The second argument here specifies repetitions. 0 means it repeats forever.
+	Out++ # Out will be incremented by 1 each second
+})
+```
+And because functions can be made anywhere, you have free reign to place them right next to the code that's most relevant to them.
+```ruby
+@inputs In
+@outputs Out
+event input(_:string) {
+	if(!In) { exit() } # Only trigger if In is active
+	if(!Out & !timerExists("auto off")) {
+		Out = 1 # Turn on the output
+		timer("auto off", 1, function() { # We use a named timer to avoid overlapping timers
+			Out = 0 #Turn off the output after 1 second
+		})
+	}
+}
+```
+If you wanted a single timer to run most of your code at a specific interval, you'd simply encapsulate all of that code in a timer.
+```ruby
+@name Mario Party Dice roller (but not RNG)
+@inputs Stop
+@outputs Out
+@trigger none
+@strict
+
+holoCreate(1)
+Out = 0
+let Value = 0
+
+timer("main", 0.05, 0, function() { # Runs every 0.05 seconds infinitely
+	Value = (Value + 1) % 100
+	Out = (Value % 10 + 1) # Value rotates from 1 - 10
+	
+	let Ang = Value / 100 * 360
+
+	let Color = hsv2rgb(Ang, 1, 1)
+	holoColor(1, Color)
+	
+	let C = Ang - 180
+	holoAng(1, ang(C, -C, 0))
+})
+
+event input(InputName:string) {
+	if(InputName == "Stop") {
+		if(Stop) {# Stops the timer when the input is on
+			timerPause("main")
+		} else {
+			timerResume("main")
+		}
+	}
+}
+```
 
 ## Closures 📦
 
