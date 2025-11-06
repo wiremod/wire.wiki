@@ -25,6 +25,7 @@
 | Ctrl+End           | Go to last line                           |
 | Ctrl+D             | Duplicate line                            |
 | Ctrl+Backspace     | Remove previous word                      |
+| Ctrl+L             | Remove and copy current line              |
 
 ## Credits
 
