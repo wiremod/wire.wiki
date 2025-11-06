@@ -37,7 +37,7 @@ Here is a table for all Expression2 Directives
 | `@persist` | Any Variable placed after this directive will stay defined between multiple chip operations |
 | `@trigger` | The trigger directive can selectively enable or disable inputs from triggering executions. |
 | `@model` | Adding the path to a prop model after this directive will cause your chip model to display as that prop. |
-| `@strict` | This makes the E2 throw runtime errors whenever an internal error occurs. Not including this directive will make the E2 fail silently 
+| `@strict` | This makes the E2 use current, more strict, execution, adds some new compiler features which aren't available on non-strict E2s, and allows you to get runtime validation errors previously unavailable, so you can quicker spot bugs in your code. (This was introduced so new compiler and function errors don't break old E2s, so don't take this directive as something optional. It's always recommended to use it!)
 | `@autoupdate` | Using `@autoupdate` will enable auto updating. What this means is that whenever you paste a duplication of an E2 with autoupdate enabled, the E2 will check your files for a new version of that E2 and upload it. |
 > [!IMPORTANT]
 > Regarding `@autoupdate`:
@@ -550,6 +550,10 @@ if (first()) {
 ```
 
 ### Exception Handling
+> [!NOTE]
+> It is STRONGLY suggested to always leave the strict directive in your e2.
+> At this point, some compiler features are only available with strict mode, thus non-strict mode is only left to support backwards compability.
+
 By default, Expression 2 does not often throw errors; instead, it will silently fail and return a default value on function calls. However, if you enable the `@strict` directive, these errors will be thrown as proper runtime errors. To handle them, you should use `try` and `catch` blocks.
 ```golo
 try { # < -- If an error occurs in this block, it will exit the block and call the catch {} block, passing the error message string.
