@@ -72,7 +72,7 @@
 ### Display 💻
 * 🟧 [7 Segment Display](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/7_Segment_Display)
 * 🟥 [Adv. Hud Indicator](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Adv._Hud_Indicator&action=edit&redlink=1)
-* 🟧 [Console Screen](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Console_Screen)
+* 🟩 [Console Screen](https://github.com/wiremod/wire/wiki/Tool:-Console-Screen)
 * 🟧 [Control Panel](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Control_Panel)
 * 🟧 [Digital Screen](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/Digital_Screen)
 * 🟧 [EGP v3](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/wiki/EGP)
