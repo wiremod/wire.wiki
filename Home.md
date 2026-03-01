@@ -27,4 +27,4 @@ The wiki is vastly underdeveloped. Most tools and gates aren't documented. This 
 
 If you want to add a new article, please read the [Contributing Guide](/wiremod/wire/wiki/Misc:-Wiki-Contribution-Guide) first. These rules help keep the wiki clean and orderly.
 
-*[Here's the archive for the old wiki](http://web.archive.org/web/20160325002344/http://wiki.wiremod.com/wiki/Main_Page_)*
+*[Here's the archive for the old wiki](http://web.archive.org/web/20160325002344/http://wiki.wiremod.com/wiki/Main_Page)*
