@@ -34,7 +34,7 @@ The objects are created and modified using functions such as `wirelink:egpBox(in
 ## Basic Usage
 > 🟢 Easy
 
-The following code demonstrates drawing to an EGP. This creates a red box at the center of the screen with a TextLayout, a text object that can be formatted, in the center of the box. Note the two different styles of initializing the EGP Objects—either method is valid, it's up to you which you prefer.
+The following code demonstrates drawing to an EGP. This creates a red box at the center of the screen with a TextLayout, a text object that can be formatted, in the center of the box. Note the two different styles of initializing the EGP Objects—either method is valid; it's up to you which you prefer.
 ```golo
 @name Colored Text
 @inputs EGP:wirelink # wire this to the screen
@@ -204,8 +204,8 @@ List = table(
 function draw() {
     EGP:egpClear()
 
-    let HeaderBox = EGP:egpBox(1, vec2(256,25), vec2(336, 40)) # width of 336 was chosen to match the text width roughly
-    HeaderBox:setColor(vec(64,64,64)) # dark grey
+    let HeaderBox = EGP:egpBox(1, vec2(256, 25), vec2(336, 40)) # width of 336 was chosen to match the text width roughly
+    HeaderBox:setColor(vec(64)) # dark grey
 
     let HeaderText = EGP:egpText(2, "Some types E2 uses:", vec2(256, 25)) # using the center of the box as position
     HeaderText:setSize(36) # change the font size
@@ -215,9 +215,9 @@ function draw() {
     
     foreach(I:number, Entry:string = List) { # do the following code for each Entry in the list (I is the index)
         
-        let Pos = vec2(10, 32 + I*50) # calculate position based on the index
+        let Pos = vec2(10, 32 + I * 50) # calculate position based on the index
         
-        EGP:egpCircle(ID, Pos, vec2(4,4)) # draw a bullet point/circle
+        EGP:egpCircle(ID, Pos, vec2(4)) # draw a bullet point/circle
         
         ID++ # Increment ID every time we make an object
         
@@ -248,7 +248,7 @@ While this is just a very basic example, here are a few ideas you could try your
 ## Selection Menu
 > 🟨 Intermediate
 
-Wrapping together all this knowledge, let's create a list that's interactive and dynamically generated. This example creates a list of some E2 types and, when pressed on, shows some details about them. Note how we use a box that contains every other button to first check if we should even consider those buttons. This is called *[bounding volume hierarchy](https://en.wikipedia.org/wiki/Bounding_volume_hierarchy)* and is an extremely useful optimization trick for more than just EGP.
+Wrapping together all this knowledge, let's create a list that's interactive and dynamically generated. This example creates a list of some E2 types and, when pressed on, shows some details about them. Note how we use a box that contains every other button to first check if we should even consider those buttons. This is called *[bounding volume hierarchy](https://en.wikipedia.org/wiki/Bounding_volume_hierarchy)* and is an extremely useful optimization trick for more than just EGP. Some more optimizations tricks are used here, such as guessing which button might be pressed.
 
 ```golo
 @name Interactive Typelist
@@ -286,16 +286,16 @@ function draw() {
     
     let Length = (List:ncount() + 1) * ListSpacing
     
-    # Set the start and end positoins of the interactable area
+    # Set the start and end positions of the interactable area
     let HalfBox = BoxSize / 2
-    ListStart = Start  - HalfBox
+    ListStart = Start - HalfBox
     ListEnd = Start + vec2(0, Length) + HalfBox
     
     let ID = 8
     
     foreach(I:number, Table:table = List) { # loop over the list
         let Name = Table[1, string] # get the name from the entry data with our index
-        let Pos = Start + vec2(0, (I - 1) * ListSpacing) # calculate vertical offset based on index-1 (so the first box is at the start pos
+        let Pos = Start + vec2(0, (I - 1) * ListSpacing) # calculate vertical offset based on index-1 (so the first box is at the start pos)
         
         let Box = EGP:egpBox(ID, Pos, BoxSize) # grey background
         Box:setColor(vec(127))
@@ -340,13 +340,13 @@ event input(Input:string) {
                 
                 if(Object:containsPoint(Cursor)) { # check if the cursor is inside that button
                     # button was pressed, first update the outputs
-                    let CurrentEntry = List[ClosestListEntry, table] # add 1 since ClosestListEntry starts at 0, not 1
+                    let CurrentEntry = List[ClosestListEntry, table]
                     ContentText:setText(CurrentEntry[2, string])
                 
                     if (CurrentlySelected) { # if something was previously selected
                         CurrentlySelected:setColor(vec(127)) # reset color of that entry
                     }
-                    Object:setColor(vec(64,127,64)) # change color of now selected entry
+                    Object:setColor(vec(64, 127, 64)) # change color of now selected entry
                     CurrentlySelected = Object
                 }
             } else { # User pressed outside, clear the selection
