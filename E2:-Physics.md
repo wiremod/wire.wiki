@@ -27,7 +27,7 @@ Notes:
 ## Simple
 
 Behavior: This starts with high acceleration but slows down as it approaches the target. Not very useful to transport something, but good for keeping stuff floating in place.  
-For the math people, this will decrease the distance by a fixed *ratio* every second, see the table below.
+For the math people, this will decrease the distance by a fixed *ratio* every tick, see the table below.
 
 ```golo
     # Compact version
@@ -41,27 +41,28 @@ For the math people, this will decrease the distance by a fixed *ratio* every se
     E:applyForce( (Acceleration+AntiGravity)*E:mass() )
 ```
 
-* `Mul` is the factor determining how fast the prop will be moving. In particular, you can calculate the distance after each second as `NewDistance = OldDistance * Ratio`, or *NewDistance=OldDistance\*Ratio<sup>N</sup>* with N being the number of seconds passed. The math people will tell you that you will never completely reach the target this way, but at some point you won't be able to notice it. The table below contains some example for `Mul`
+* `Mul` is the factor determining how fast the prop will be moving. In particular, you can calculate the distance after each tick as `NewDistance = OldDistance * Ratio`, or *NewDistance=OldDistance\*Ratio<sup>N</sup>* with N being the number of ticks passed. The distance traveled in one tick is `OldDistance * Mul * _TICKINTERVAL`, so `Ratio = 1 - Mul * _TICKINTERVAL`. The math people will tell you that you will never completely reach the target this way, but at some point you won't be able to notice it. The table below contains some example for `Mul`
 * First we get the difference between the current and target positions as vector
 * We then get the target velocity, which will just be the difference multiplied by a scaling factor.  
 You can think of this method as telling it to cover the distance to the target within 1/`Mul` seconds. However as we run continuously, the speed will decrease the closer we get.
 * Now we can get the difference between the current velocity (velocity is a vector describing direction and speed) and the target velocity (what we calculated above). This gives us the velocity we need to add to the current velocity to reach the target velocity.
 If you know some physics, you might remember that adding velocity is just called *acceleration* ( `u=u'+v` ).
 * Additionally there are external forces being applied to the prop, such as gravity (Also drag, but not nearly as much as low speed).  
-Since we run every tick, we just need to cancel out the acceleration due to gravity that would be applied in this tick to negate it completely. For that we take the gravity applied per second, invert it (since we want to push *up* to cancel it out) and multiply it by the number of seconds each tick takes (usually 1/66 s per tick)
+Since we run every tick, we just need to cancel out the acceleration due to gravity that would be applied in this tick to negate it completely. For that we take the gravity applied per second, invert it (since we want to push *up* to cancel it out) and multiply it by the number of seconds each tick takes (usually 0.015 s per tick)
 * Finally we add both "forces" together and multiply by the mass of the prop (`F=m*a` for the physics people)
 
     Some examples for `Mul`:  
-    The Ratio was measured in-game, (if you know a formula, please add it here) and "99% Passed" is how long the prop will take to travel 99% of the way (calculated via `log(0.01)/log(Ratio)`). You can also choose higher Multipliers, but it decreases accuracy/increases jitter.
+    Ratio is the ratio per tick (the formula above), RatioS is the ratio per second (`Ratio^(1 / _TICKINTERVAL)`) and "99% passed" is how long the prop will take to travel 99% of the way (calculated via `log(0.01) / log(Ratio) * _TICKINTERVAL`). You can also choose higher Multipliers, but it decreases accuracy/increases jitter.
 
-    |Mul|Ratio|99% passed|
-    |-:|:-|:-|
-    |3|0.045|1.49s|
-    |2|0.130|2.25s|
-    |1|0.363|4.54s|
-    |1/2|0.604|9.13s|
-    |1/4|0.777|18.25s|
-    |1/8|0.882|36.67s|
+    |Mul|Ratio|RatioS|99% passed|
+    |-:|:-|:-|:-|
+    |66.(6)|0.000|0.000|0.00 s|
+    |3|0.955|0.046|1.50 s|
+    |2|0.970|0.131|2.27 s|
+    |1|0.985|0.365|4.57 s|
+    |1/2|0.992|0.605|9.18 s|
+    |1/4|0.996|0.778|18.39 s|
+    |1/8|0.998|0.882|36.81 s|
 
 ## Constant speed
 
