@@ -56,13 +56,23 @@ Since we run every tick, we just need to cancel out the acceleration due to grav
 
     |Mul|Ratio|RatioS|99% passed|
     |-:|:-|:-|:-|
-    |66.(6)|0.000|0.000|0.00 s|
+    |66.(6)|**0.000**|0.000|0.00 s|
+    |33.(3)|**0.500**|0.000|0.10 s|
+    |4.45|0.933|0.010|**1.00 s**|
     |3|0.955|0.046|1.50 s|
     |2|0.970|0.131|2.27 s|
     |1|0.985|0.365|4.57 s|
+    |0.69|0.990|**0.500**|6.64 s|
     |1/2|0.992|0.605|9.18 s|
     |1/4|0.996|0.778|18.39 s|
     |1/8|0.998|0.882|36.81 s|
+
+    `Mul` defined through other columns:
+    ```
+    Mul = (1 - Ratio) / _TICKINTERVAL
+    Mul = (1 - RatioS^_TICKINTERVAL) / _TICKINTERVAL
+    Mul = (1 - 0.01^(_TICKINTERVAL / NNPassed)) / _TICKINTERVAL
+    ```
 
 ## Constant speed
 
