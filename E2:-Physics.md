@@ -31,20 +31,20 @@ For the math people, this will decrease the distance by a fixed *ratio* every ti
 
 ```golo
     # Compact version
-    E:applyForce( ( (Pos-E:pos())*Mul-E:vel() - propGravity()*tickInterval() )*E:mass() )
+    E:applyForce( ( (Pos-E:pos())*Mul/_TICKINTERVAL-E:vel() - propGravity()*_TICKINTERVAL )*E:mass() )
     
     # Detailed version
     local Difference = Pos-E:pos()
-    local TargetVel = Difference*Mul
+    local TargetVel = Difference*Mul/_TICKINTERVAL
     local Acceleration = TargetVel-E:vel()
-    local AntiGravity = propGravity()*-1*tickInterval()
+    local AntiGravity = propGravity()*-1*_TICKINTERVAL
     E:applyForce( (Acceleration+AntiGravity)*E:mass() )
 ```
 
-* `Mul` is the factor determining how fast the prop will be moving. In particular, you can calculate the distance after each tick as `NewDistance = OldDistance * Ratio`, or *NewDistance=OldDistance\*Ratio<sup>N</sup>* with N being the number of ticks passed. The distance traveled in one tick is `OldDistance * Mul * _TICKINTERVAL`, so `Ratio = 1 - Mul * _TICKINTERVAL`. The math people will tell you that you will never completely reach the target this way, but at some point you won't be able to notice it. The table below contains some example for `Mul`
+* `Mul` is the factor determining how fast the prop will be moving. In particular, you can calculate the distance after each tick as `NewDistance = OldDistance * Ratio`, or *NewDistance=OldDistance\*Ratio<sup>N</sup>* with N being the number of ticks passed. The distance traveled in one tick is `OldDistance * Mul`, so `Ratio = 1 - Mul`. The math people will tell you that you will never completely reach the target this way, but at some point you won't be able to notice it. The table below contains some example for `Mul`
 * First we get the difference between the current and target positions as vector
-* We then get the target velocity, which will just be the difference multiplied by a scaling factor.  
-You can think of this method as telling it to cover the distance to the target within 1/`Mul` seconds. However as we run continuously, the speed will decrease the closer we get.
+* We then get the target velocity in `in / tick`, which will just be the difference multiplied by a scaling factor. Convert it to `in / s` dividing it by the number of seconds each tick takes (`_TICKINTERVAL`).  
+You can think of this method as telling it to cover the distance to the target within 1/`Mul` ticks. However as we run continuously, the speed will decrease the closer we get.
 * Now we can get the difference between the current velocity (velocity is a vector describing direction and speed) and the target velocity (what we calculated above). This gives us the velocity we need to add to the current velocity to reach the target velocity.
 If you know some physics, you might remember that adding velocity is just called *acceleration* ( `u=u'+v` ).
 * Additionally there are external forces being applied to the prop, such as gravity (Also drag, but not nearly as much as low speed).  
@@ -52,26 +52,26 @@ Since we run every tick, we just need to cancel out the acceleration due to grav
 * Finally we add both "forces" together and multiply by the mass of the prop (`F=m*a` for the physics people)
 
     Some examples for `Mul`:  
-    Ratio is the ratio per tick (the formula above), RatioS is the ratio per second (`Ratio^(1 / _TICKINTERVAL)`) and "99% passed" is how long the prop will take to travel 99% of the way (calculated via `log(0.01) / log(Ratio) * _TICKINTERVAL`). You can also choose higher Multipliers, but it decreases accuracy/increases jitter.
+    Ratio is the ratio per tick (the formula above), RatioS is the ratio per second (`Ratio^(1 / _TICKINTERVAL)`) and "99% passed" is how long the prop will take to travel 99% of the way (calculated via `log(0.01) / log(Ratio) * _TICKINTERVAL`).
 
     |Mul|Ratio|RatioS|99% passed|
     |-:|:-|:-|:-|
-    |66.(6)|**0.000**|0.000|0.00 s|
-    |33.(3)|**0.500**|0.000|0.10 s|
-    |4.45|0.933|0.010|**1.00 s**|
-    |3|0.955|0.046|1.50 s|
-    |2|0.970|0.131|2.27 s|
-    |1|0.985|0.365|4.57 s|
-    |0.69|0.990|**0.500**|6.64 s|
-    |1/2|0.992|0.605|9.18 s|
-    |1/4|0.996|0.778|18.39 s|
-    |1/8|0.998|0.882|36.81 s|
+    |0.000|**0.000**|0.000|0.00 s|
+    |0.500|**0.500**|0.000|0.10 s|
+    |0.067|0.933|0.010|**1.00 s**|
+    |**0.045**|0.955|0.046|1.50 s|
+    |**0.030**|0.970|0.131|2.27 s|
+    |**0.015**|0.985|0.365|4.57 s|
+    |0.010|0.990|**0.500**|6.64 s|
+    |**1/128**|0.992|0.593|8.81 s|
+    |**1/256**|0.996|0.770|17.65 s|
+    |**1/512**|0.998|0.878|35.33 s|
 
     `Mul` defined through other columns:
     ```
-    Mul = (1 - Ratio) / _TICKINTERVAL
-    Mul = (1 - RatioS^_TICKINTERVAL) / _TICKINTERVAL
-    Mul = (1 - 0.01^(_TICKINTERVAL / NNPassed)) / _TICKINTERVAL
+    Mul = 1 - Ratio
+    Mul = 1 - RatioS^_TICKINTERVAL
+    Mul = 1 - 0.01^(_TICKINTERVAL / NnPassed)
     ```
 
 ## Constant speed
