@@ -56,7 +56,7 @@ Since we run every tick, we just need to cancel out the acceleration due to grav
 
     |Mul|Ratio|RatioS|99% passed|
     |-:|:-|:-|:-|
-    |0.000|**0.000**|0.000|0.00 s|
+    |1.000|**0.000**|0.000|0.00 s|
     |0.500|**0.500**|0.000|0.10 s|
     |0.067|0.933|0.010|**1.00 s**|
     |**0.045**|0.955|0.046|1.50 s|
@@ -105,17 +105,21 @@ To briefly explain the difference to the previous method:
 ## applyTorque
 
 ```golo
-    local Torque = E:toLocalAxis(rotationVector(quat(Ang)/quat(E)))
-    E:applyTorque((Torque*200-E:angVelVector()*20)*E:inertia())
+    local Difference = E:toLocalAxis(rotationVector(quat(Ang) / quat(E)))
+    local TargetAngularVelocity = Difference * Mul / _TICKINTERVAL
+    local AngularVelocity = TargetAngularVelocity - E:angVelVector()
+    E:applyTorque(AngularVelocity * E:inertia() / (180 / _PI / 39.3701^2))
 ```
 
 To briefly explain this:
 
 * Quaternions are a really cool way of representing angles, but quite complicated, so just take my word that `rotationVector(quat(Ang)/quat(E))` gets the rotation in X Y and Z axis that the entity has to rotate (`quat(E)` is equal to `quat(E:angles())`). To put it in simpler terms: The direction of that vector is the rotation axis, and the length describes the torque *around* that axis
 * toLocalAxis takes that rotation, which is in the global coordinate system and transforms it to the local coordinate system of the prop (accounting for the current rotation)
-* Then we multiply our calculated Torque with some factor, subtract angVel() to make it *not* keep accelerating until it passes the targe, and instead slow down before because speed is higher than what is needed to reach the target
-* Finally we multiply with per-axis inertia, because rotating props takes different amount of torque depending on the axis (think how spinning a pole along its axis is much easier than trying to flip it)
-* tune the 200 and 20 to fit your desired speed and smoothness 
+* `Difference` is the angle between the current and target angles. As a base, we want to rotate the object by this angle in one tick, so a unit of this value is `degrees / tick`. Convert it to velocity dividing it by `_TICKINTERVAL`. Now this is `degrees / s`
+* `Mul` is the same as in the applyTorque tutorial above. Tune it in range between 0 and 1 to fit your desired speed and smoothness
+* Then we subtract angVel() to make it *not* keep accelerating until it passes the targe, and instead slow down before because speed is higher than what is needed to reach the target
+* Finally we multiply with per-axis inertia, because rotating props takes different amount of torque depending on the axis (think how spinning a pole along its axis is much easier than trying to flip it). Its unit is `kg * m^2`
+* Now we need convert `kg * m^2 * degrees / s` to an applyTorque unit which is `kg * in^2 * radians / s`, dividing it by `180 / _PI / 39.3701^2` [[ref]](https://github.com/wiremod/wire/blob/d921a7c4c399e57471d43c83d4c7536291746cc2/lua/entities/gmod_wire_expression2/core/entity.lua#L741)
 
 ## applyAngForce
 
