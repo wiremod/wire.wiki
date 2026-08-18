@@ -25,7 +25,7 @@
 * 🟩 [Address Bus](https://github.com/wiremod/wire/wiki/Tool:-Address-Bus)  
 * 🟥 [Extended Bus](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Extended_Bus&action=edit&redlink=1)  
 * 🟥 [Plug/Socket](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Plug/Socket&action=edit&redlink=1)  
-* 🟥 [Port](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Port&action=edit&redlink=1)  
+* 🟩 [Port](https://github.com/wiremod/wire/wiki/Tool:-Port)  
 * 🟥 [Transfer Bus](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Transfer_Bus&action=edit&redlink=1)  
 * 🟩 [GPU](https://github.com/wiremod/wire/wiki/Tool:-ZGPU)  
 * 🟥 [Dynamic Memory](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Dynamic_Memory&action=edit&redlink=1)  
