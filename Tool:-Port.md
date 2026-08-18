@@ -2,7 +2,7 @@
 
 | Function       | Description                                                                            |
 | -------------- | -------------------------------------------------------------------------------------- |
-| Purpose        | Meant for the [ZCPU](https://github.com/wiremod/wire/wiki/Tool:-ZCPU) port input.      |
+| Purpose        | Intended for the [ZCPU](https://github.com/wiremod/wire/wiki/Tool:-ZCPU) port input.   |
 | Primary Fire   | Creates/Updates port.                                                                  |
 
 ### Inputs
