@@ -21,7 +21,7 @@
 <summary><strong>Click To Expand</strong></summary>
 
 ### Advanced
-* 🟥 [SPU](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=SPU&action=edit&redlink=1)  
+* 🟩 [SPU](https://github.com/wiremod/wire/wiki/Tool:-ZSPU)  
 * 🟩 [Address Bus](https://github.com/wiremod/wire/wiki/Tool:-Address-Bus)  
 * 🟥 [Extended Bus](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Extended_Bus&action=edit&redlink=1)  
 * 🟥 [Plug/Socket](https://web.archive.org/web/20160325034407/http://wiki.wiremod.com/w/index.php?title=Plug/Socket&action=edit&redlink=1)  
