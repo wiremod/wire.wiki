@@ -15,13 +15,13 @@
 | ![N][N] Reset   | Restore the GPU's internal RAM from ROM and restart execution.                                        |
 | ![N][N] IOBus   | Connect to Data Port (or other Hi-Speed device) to be addressable using ports.                        |
 | ![N][N] MemBus  | Connect to Hi-Speed device intended to be addressable from the end of the GPU's internal memory.      |
-| ![N][N] VideoOut| ???                                                                                                   |
+| ![N][N] VideoOut| Allows the GPU to render to the screen of another GPU, intended for the Chip memory models.           |
 
 ### Outputs
 
 | Output         | Description                                                                                           |
 | -------------- | ----------------------------------------------------------------------------------------------------- |
-| ![N][N] Memory | ???                                                                                                   |
+| ![N][N] Memory | Connect a Hi-Speed device to read/write to the GPU's internal memory.                                 |
 
 ## Description
 The ZGPU is a clientside rendering counterpart to the [ZCPU](https://github.com/wiremod/wire/wiki/Tool:-ZCPU).
