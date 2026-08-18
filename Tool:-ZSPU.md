@@ -19,7 +19,7 @@
 
 | Output         | Description                                                                                           |
 | -------------- | ----------------------------------------------------------------------------------------------------- |
-| ![N][N] Memory | The SPU's internal memory                                                                             |
+| ![N][N] Memory | Connect a Hi-Speed device to read/write to the SPU's internal memory.                                 |
 
 ## Description
 The ZSPU is a clientside sound counterpart to the [ZCPU](https://github.com/wiremod/wire/wiki/Tool:-ZCPU). Documentation can be found at [Github Pages](https://wiremod.github.io/Miscellaneous/zcpudoc.html) (contains both zcpu and zgpu and (very little zspu) docs).
