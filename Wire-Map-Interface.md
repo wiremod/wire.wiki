@@ -155,10 +155,10 @@ The WMI will block setups that would run Lua code or add Hammer I/O from user in
 
 ### Old input code
 
-To prevent abuse, the Wire Map Interface can no long supports running lua from `Wire Input <N> Code` / `input<N>_lua` fields.
+To prevent abuse, the Wire Map Interface can no longer support running lua from `Wire Input <N> Code` / `input<N>_lua` fields.
 These field have been removed. Attempting to use them will print a warning message.
 
-To migrate from old map logic, you can just copy paste the used lua code into a `lua_run` entity and trigger it.
+To migrate from old map logic, you can just copy paste the used Lua code into a `lua_run` entity and trigger it. It's the best to avoid `lua_run` entities  entirely.
 
 
 ### Important limits of using `lua_run` entities
