@@ -146,9 +146,9 @@ To prevent any nasty stuff from happening, such as players running arbitrarily s
 - Never add Hammer I/O (`AddOutput`) from user input!
 - Never attempt to override/bypass any protection logic that might disable `lua_run` or `info_wiremapinterface` entities. Expect it to happen on some servers and design fallbacks into your map accordingly.
 
-The WMI will block setups that would run Lua code or add Hammer I/O from user input. When attepted a warning message will be printed and the Hammer I/O will be deleted in game.
+The WMI will block setups that would run Lua code or add Hammer I/O from user input. When attempted a warning message will be printed and the Hammer I/O will be deleted in game.
 
-**Warning:** Attepting to bypass that protection is concerned as malicious map design. You have been warned!
+**Warning:** Attempting to bypass that protection is concerned as malicious map design. You have been warned!
 
 ![Blocked input warning](https://github.com/user-attachments/assets/e3fc2b80-0f90-4f30-b59c-782c132de1d4)
 
