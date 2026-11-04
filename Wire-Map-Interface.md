@@ -183,7 +183,7 @@ The WMI supports all common data types. This is a table of all supported data ty
 |8|ARRAY|Table|Spit string values are separated by spaces.|Put values into a string and separate them by spaces.|
 
 
-## Supported special targetnames.
+## Supported special targetnames
 When specifying a targetname in Hammer I/O you may also use special targetnames starting with an exclamation mark (`!`) to find target entities dynamically.
 
 **Side Note:** Classnames instead of targetnames are supported too.
