@@ -201,7 +201,9 @@ When specifying a targetname in Hammer I/O you may also use special targetnames 
 
 <br>
 
-This screenshots shows an example of a trigger brush passing player/NPC as an entity to use in Wiremod. Note as it uses `!null` to reset the entity output to null again, because passing an empty string will not always be applicable.
+This screenshots shows an example of a trigger brush passing player/NPC as an entity to use in Wiremod.
+
+Note as it uses `!null` to reset the entity output to null again, because passing an empty string will not always be applicable.
 
 <img width="600" alt="Inputs with special targetnames" src="https://github.com/user-attachments/assets/6fb6b54c-463c-4184-9eed-a84e2a085a2b" />
 
